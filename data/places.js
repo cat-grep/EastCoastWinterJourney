@@ -303,7 +303,13 @@ window.PLACES = {
   "ll": [
    38.8963,
    -77.0305
-  ]
+  ],
+  "photo": {
+   "src": "images/national-theatre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:National_Theatre_Washington_DC.jpg",
+   "by": "Photo: Andreas Praefcke",
+   "lic": "CC BY 3.0"
+  }
  },
  "nmaahc": {
   "name": "NMAAHC",
@@ -585,7 +591,13 @@ window.PLACES = {
   "ll": [
    40.787,
    -73.9754
-  ]
+  ],
+  "photo": {
+   "src": "images/upper-west-side.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Upper_West_Side_2007.jpg",
+   "by": "Nmattson10 at English Wikipedia",
+   "lic": "Public domain"
+  }
  },
  "broadwaytheatre": {
   "name": "Broadway Theatre",
@@ -1082,7 +1094,13 @@ window.PLACES = {
  "pqdinner": {
   "name": "Penn Quarter restaurants",
   "city": "dc",
-  "kind": "dish",
-  "q": "restaurants near National Theatre, Washington, DC"
+  "kind": "area",
+  "q": "restaurants near National Theatre, Washington, DC",
+  "photo": {
+   "src": "images/penn-quarter-chinatown.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Friendship_Archway_Washington,_D.C.jpg",
+   "by": "APK",
+   "lic": "CC BY 4.0"
+  }
  }
 };

@@ -1278,7 +1278,17 @@ window.TRIP = {
       "zh": "植物的象徵與平面化背景、灰階膚色，觀察當代肖像如何改寫傳統。",
       "en": "Symbolic plants, flat backgrounds and grisaille skin: how contemporary portraits rewrite tradition."
      },
-     "wiki": "https://en.wikipedia.org/wiki/President_Barack_Obama_(painting)"
+     "wiki": "https://en.wikipedia.org/wiki/President_Barack_Obama_(painting)",
+     "img": {
+      "src": "images/portrait-gallery.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Modern_and_Contemporary_Art_at_the_Smithsonian_American_Art_Museum.jpg",
+      "by": "Smithsonian American Art Museum",
+      "lic": "CC BY-SA 3.0"
+     },
+     "imgNote": {
+      "zh": "場館照片",
+      "en": "Venue photo"
+     }
     },
     {
      "title": {
@@ -1360,7 +1370,17 @@ window.TRIP = {
       "en": "Neon state lines, TV images and regional stereotypes; read it as thematic mapping and interactive display."
      },
      "star": true,
-     "wiki": "https://en.wikipedia.org/wiki/Electronic_Superhighway:_Continental_U.S.,_Alaska,_Hawaii"
+     "wiki": "https://en.wikipedia.org/wiki/Electronic_Superhighway:_Continental_U.S.,_Alaska,_Hawaii",
+     "img": {
+      "src": "images/portrait-gallery.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Modern_and_Contemporary_Art_at_the_Smithsonian_American_Art_Museum.jpg",
+      "by": "Smithsonian American Art Museum",
+      "lic": "CC BY-SA 3.0"
+     },
+     "imgNote": {
+      "zh": "場館照片",
+      "en": "Venue photo"
+     }
     },
     {
      "title": {
@@ -1375,7 +1395,13 @@ window.TRIP = {
       "zh": "玻璃波浪屋頂、十九世紀古典建築與現代結構；從中庭觀察人流與採光。",
       "en": "A wavy glass roof over 19th-century classical architecture; watch light and people move through the court."
      },
-     "wiki": "https://en.wikipedia.org/wiki/Old_Patent_Office_Building"
+     "wiki": "https://en.wikipedia.org/wiki/Old_Patent_Office_Building",
+     "img": {
+      "src": "images/kogod-courtyard.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Courtyard_roof_Smithsonian_American_Art_Museum.jpg",
+      "by": "Smallbones",
+      "lic": "CC0"
+     }
     }
    ]
   },
@@ -2199,7 +2225,17 @@ window.TRIP = {
       "zh": "以一致背景拍攝不同物種，便於跨物種比較；觀察沉浸式動線。",
       "en": "Every species shot on the same background for easy comparison; notice the immersive layout."
      },
-     "wiki": "https://en.wikipedia.org/wiki/The_Photo_Ark"
+     "wiki": "https://en.wikipedia.org/wiki/The_Photo_Ark",
+     "img": {
+      "src": "images/national-geographic.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:National_Geographic_Society_Administration_Building.JPG",
+      "by": "APK",
+      "lic": "CC BY-SA 3.0"
+     },
+     "imgNote": {
+      "zh": "場館照片",
+      "en": "Venue photo"
+     }
     },
     {
      "title": {
@@ -2711,7 +2747,13 @@ window.TRIP = {
      },
      "star": true,
      "wiki": "https://en.wikipedia.org/wiki/Nude_Descending_a_Staircase,_No._2",
-     "zhWiki": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E6%A8%93%E7%9A%84%E8%A3%B8%E5%A5%B3%E4%BA%8C%E8%99%9F"
+     "zhWiki": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E6%A8%93%E7%9A%84%E8%A3%B8%E5%A5%B3%E4%BA%8C%E8%99%9F",
+     "img": {
+      "src": "images/art-day-9-6.jpg",
+      "page": "https://en.wikipedia.org/wiki/File:Duchamp_-_Nude_Descending_a_Staircase.jpg",
+      "by": "Marcel Duchamp (1887-1968)",
+      "lic": "PD-US"
+     }
     },
     {
      "title": {
@@ -2727,7 +2769,13 @@ window.TRIP = {
       "en": "Readymades, naming and institutions; the transparency of glass and a miniature archive — see them during the tour."
      },
      "wiki": "https://en.wikipedia.org/wiki/The_Bride_Stripped_Bare_by_Her_Bachelors,_Even",
-     "zhWiki": "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%A8%98%E7%94%9A%E8%87%B3%E8%A2%AB%E5%85%89%E6%A3%8D%E5%80%91%E6%89%92%E5%85%89%E4%BA%86%E8%A1%A3%E6%9C%8D"
+     "zhWiki": "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%A8%98%E7%94%9A%E8%87%B3%E8%A2%AB%E5%85%89%E6%A3%8D%E5%80%91%E6%89%92%E5%85%89%E4%BA%86%E8%A1%A3%E6%9C%8D",
+     "img": {
+      "src": "images/art-day-9-7.jpg",
+      "page": "https://en.wikipedia.org/wiki/File:Duchamp_LargeGlass.jpg",
+      "by": "Marcel Duchamp (1887-1968)",
+      "lic": "PD-US"
+     }
     },
     {
      "title": {
@@ -3201,7 +3249,17 @@ window.TRIP = {
       "en": "The loneliness and brushwork of the Blue Period; compare with Cubism at MoMA."
      },
      "wiki": "https://en.wikipedia.org/wiki/Picasso%27s_Blue_Period",
-     "zhWiki": "https://zh.wikipedia.org/wiki/%E7%95%A2%E5%8D%A1%E7%B4%A2%E7%9A%84%E8%97%8D%E8%89%B2%E6%99%82%E6%9C%9F"
+     "zhWiki": "https://zh.wikipedia.org/wiki/%E7%95%A2%E5%8D%A1%E7%B4%A2%E7%9A%84%E8%97%8D%E8%89%B2%E6%99%82%E6%9C%9F",
+     "img": {
+      "src": "images/barnes-foundation.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Barnes_Foundation_(53574516274).jpg",
+      "by": "ajay_suresh",
+      "lic": "CC BY 2.0"
+     },
+     "imgNote": {
+      "zh": "場館照片",
+      "en": "Venue photo"
+     }
     }
    ]
   },
@@ -4026,7 +4084,13 @@ window.TRIP = {
      },
      "star": true,
      "wiki": "https://en.wikipedia.org/wiki/Les_Demoiselles_d%27Avignon",
-     "zhWiki": "https://zh.wikipedia.org/wiki/%E4%BA%9E%E7%B6%AD%E8%BE%B2%E7%9A%84%E5%B0%91%E5%A5%B3"
+     "zhWiki": "https://zh.wikipedia.org/wiki/%E4%BA%9E%E7%B6%AD%E8%BE%B2%E7%9A%84%E5%B0%91%E5%A5%B3",
+     "img": {
+      "src": "images/art-day-13-2.jpg",
+      "page": "https://en.wikipedia.org/wiki/File:Les_Demoiselles_d%27Avignon.jpg",
+      "by": "Pablo Picasso",
+      "lic": "PD-US"
+     }
     },
     {
      "title": {
@@ -4087,7 +4151,17 @@ window.TRIP = {
       "en": "Surprisingly small; soft clocks rendered with precision create a dream."
      },
      "wiki": "https://en.wikipedia.org/wiki/The_Persistence_of_Memory",
-     "zhWiki": "https://zh.wikipedia.org/wiki/%E8%A8%98%E6%86%B6%E7%9A%84%E5%A0%85%E6%8C%81"
+     "zhWiki": "https://zh.wikipedia.org/wiki/%E8%A8%98%E6%86%B6%E7%9A%84%E5%A0%85%E6%8C%81",
+     "img": {
+      "src": "images/moma.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:MoMa_NY_USA_1.jpg",
+      "by": "hibino",
+      "lic": "CC BY 2.0"
+     },
+     "imgNote": {
+      "zh": "場館照片",
+      "en": "Venue photo"
+     }
     },
     {
      "title": {
@@ -4123,7 +4197,17 @@ window.TRIP = {
       "zh": "色域畫的邊界、視覺深度，對照量產商品的重複。",
       "en": "Edges and depth in color-field painting versus mass-produced repetition."
      },
-     "wiki": "https://en.wikipedia.org/wiki/No._10_(Rothko)"
+     "wiki": "https://en.wikipedia.org/wiki/No._10_(Rothko)",
+     "img": {
+      "src": "images/moma.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:MoMa_NY_USA_1.jpg",
+      "by": "hibino",
+      "lic": "CC BY 2.0"
+     },
+     "imgNote": {
+      "zh": "場館照片",
+      "en": "Venue photo"
+     }
     },
     {
      "title": {
@@ -5992,7 +6076,17 @@ window.TRIP = {
       "en": "Where pigments come from, organic vs. inorganic, and conservation science; ask about public displays."
      },
      "star": true,
-     "wiki": "https://en.wikipedia.org/wiki/Association_of_North_American_Graduate_Programs_in_the_Conservation_of_Cultural_Property"
+     "wiki": "https://en.wikipedia.org/wiki/Association_of_North_American_Graduate_Programs_in_the_Conservation_of_Cultural_Property",
+     "img": {
+      "src": "images/harvard-art-museums.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fogg_Art_Museum_-_Harvard_Art_Museums_(54941056523).jpg",
+      "by": "ajay_suresh",
+      "lic": "CC BY 4.0"
+     },
+     "imgNote": {
+      "zh": "場館照片",
+      "en": "Venue photo"
+     }
     },
     {
      "title": {
@@ -6347,7 +6441,17 @@ window.TRIP = {
       "en": "From inside the globe: 1935 political borders, graticule, Formosa / East Asia and colonies; viewing direction and acoustics."
      },
      "star": true,
-     "wiki": "https://en.wikipedia.org/wiki/Mapparium"
+     "wiki": "https://en.wikipedia.org/wiki/Mapparium",
+     "img": {
+      "src": "images/mapparium-postcard.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mapparium_postcard.jpg",
+      "by": "Christian Science Publishing Society",
+      "lic": "Public domain"
+     },
+     "imgNote": {
+      "zh": "歷史明信片",
+      "en": "Historic postcard"
+     }
     },
     {
      "title": {

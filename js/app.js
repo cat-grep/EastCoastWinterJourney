@@ -116,6 +116,13 @@
       if (it.type === 'food' && p.kind !== 'dish') continue;
       ph = p.photo; note = p.kind === 'dish' ? { zh: '菜色示意', en: 'Dish, illustrative' } : p.kind === 'area' ? { zh: '周邊街區', en: 'Neighbourhood' } : null; break;
     }
+    if (!ph && it.type === 'food') {
+      const venue = places.map(k => P[k]).find(p => p && p.photo);
+      if (venue) {
+        ph = venue.photo;
+        note = venue.kind === 'area' ? { zh: '用餐周邊街區', en: 'Dining neighbourhood' } : { zh: '用餐所在場館', en: 'Dining venue' };
+      }
+    }
     const stop = it._stop ? `<button type="button" class="stop" data-stop="${it._stop}" aria-label="Map ${it._stop}">${markerSVG(it.type, it._stop, 24)}</button>` : '';
     return `<article class="activity t-${it.type}" data-type="${it.type}" data-search="${search}"${it._stop ? ` data-stop="${it._stop}"` : ''}>` +
       `<div class="time"><span>${t(it.time)}</span><small>${t(type)}</small>${stop}</div>` +
@@ -126,7 +133,7 @@
   function guideHtml(day) {
     if (!day.guide) return '';
     const li = day.guide.map(g => {
-      const img = g.img ? (credit(g.img), photo(g.img, plain(g.title), null, illustration('art', 'art'), 'g-img')) : `<figure class="g-img">${illustration('art', 'art')}</figure>`;
+      const img = g.img ? (credit(g.img), photo(g.img, plain(g.title), g.imgNote, illustration('art', 'art'), 'g-img')) : `<figure class="g-img">${illustration('art', 'art')}</figure>`;
       const wiki = (g.zhWiki ? `<a class="link zh" href="${esc(g.zhWiki)}" target="_blank" rel="noopener noreferrer">維基百科 ↗</a>` : '') +
         (g.wiki ? ext(g.wiki, 'Wikipedia') : '');
       return `<li>${img}<div><h4>${g.star ? '<b class="st">★</b> ' : ''}${t(g.title)}</h4>` +
