@@ -208,11 +208,23 @@
       const o = $(`.outline a[href="#day-${sec.dataset.n}"]`); if (o) o.classList.toggle('dim', !n);
     });
     $('#result').innerHTML = t({ zh: `顯示 ${days} 天 · ${count} 項`, en: `Showing ${days} days · ${count} items` });
+    // one-line summary for the collapsed (mobile) filter bar
+    const pick = [city !== 'all' && TRIP.cities.find(c => c.id === city), type !== 'all' && TYPES[type]].filter(Boolean)
+      .map(x => ({ zh: x.zh || x.name.zh, en: x.en }));
+    if (q) pick.push({ zh: `“${fSearch.value.trim()}”`, en: `“${fSearch.value.trim()}”` });
+    $('#f-sum').innerHTML = t({ zh: (pick.length ? pick.map(p => p.zh).join(' · ') : '全部') + ` · ${count} 項`,
+      en: (pick.length ? pick.map(p => p.en).join(' · ') : 'All') + ` · ${count} items` });
+    $('#f-toggle').classList.toggle('active', pick.length > 0);
     $('#empty').hidden = count !== 0;
   }
   function setFilter(city, type) { fCity.value = city || 'all'; fType.value = type || 'all'; fSearch.value = ''; filter(); }
   [fCity, fType, fSearch].forEach(el => el.addEventListener('input', filter));
   $('#f-reset').addEventListener('click', () => setFilter());
+  $('#f-toggle').addEventListener('click', () => {
+    const open = $('#filters').classList.toggle('open');
+    $('#f-toggle').setAttribute('aria-expanded', open);
+    document.documentElement.classList.toggle('filters-open', open);
+  });
   // Links that set a filter before the browser follows the #anchor
   document.addEventListener('click', e => {
     const a = e.target.closest('[data-filter-type],[data-city-pick]');

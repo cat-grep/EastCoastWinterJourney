@@ -48,10 +48,11 @@
 
       <section class="block" id="itinerary">
         <div class="section-title"><p class="eyebrow">02 / Daily itinerary</p><h2><span class="zh">20 天每日行程</span><span class="en">20 days, hour by hour</span></h2></div>
-        <div class="filters">
+        <div class="filters" id="filters">
+          <button class="filters-toggle" id="f-toggle" type="button" aria-expanded="false" aria-controls="filters"><b><span class="zh">篩選</span><span class="en">Filter</span></b><span class="f-sum" id="f-sum"></span></button>
           <label><span class="zh">城市</span><span class="en">City</span><select id="f-city"></select></label>
           <label><span class="zh">類型</span><span class="en">Type</span><select id="f-type"></select></label>
-          <label><span class="zh">搜尋</span><span class="en">Search</span><input id="f-search" type="search" placeholder="Monet、STOMP、Amtrak…"></label>
+          <label class="f-q"><span class="zh">搜尋</span><span class="en">Search</span><input id="f-search" type="search" placeholder="Monet、STOMP、Amtrak…"></label>
           <button id="f-reset" type="button"><span class="zh">重設</span><span class="en">Reset</span></button>
         </div>
         <p class="result" id="result" aria-live="polite"></p>
