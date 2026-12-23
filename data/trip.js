@@ -236,7 +236,7 @@ window.TRIP = {
    "stay": "istreet",
    "items": [
     {
-     "time": "09:30",
+     "time": "09:30–10:00",
      "type": "transit",
      "art": "bus",
      "title": {
@@ -252,7 +252,7 @@ window.TRIP = {
      "mode": "bus"
     },
     {
-     "time": "10:00–16:30",
+     "time": "10:00–17:00",
      "type": "art",
      "art": "art",
      "title": {
@@ -260,8 +260,8 @@ window.TRIP = {
       "en": "National Gallery of Art"
      },
      "desc": {
-      "zh": "上午古典大師，下午莫內、雷諾瓦與梵谷；East Building 視時間。",
-      "en": "Old Masters in the morning; Monet, Renoir and Van Gogh after lunch; East Building if time allows."
+      "zh": "開放 10:00–17:00。上午古典大師，下午莫內、雷諾瓦與梵谷；East Building 視時間。",
+      "en": "Open 10:00–17:00. Old Masters in the morning; Monet, Renoir and Van Gogh after lunch; East Building if time allows."
      },
      "price": {
       "zh": "免費，免票",
@@ -326,7 +326,7 @@ window.TRIP = {
      ]
     },
     {
-     "time": "16:30–17:15",
+     "time": "17:00–17:45",
      "type": "transit",
      "art": "bus",
      "title": {
@@ -342,7 +342,7 @@ window.TRIP = {
      "mode": "bus"
     },
     {
-     "time": "17:15–18:45",
+     "time": "18:30–20:00",
      "type": "food",
      "art": "restaurant",
      "title": {
@@ -350,8 +350,8 @@ window.TRIP = {
       "en": "Baan Siam (Northern Thai)"
      },
      "desc": {
-      "zh": "425 I St NW。Khao Soi Gai $22、薑味鱸魚糙米 $28、青芒果沙拉 $12。提早晚餐，飯後步行約 5 分鐘到 Ford’s Theatre。",
-      "en": "425 I St NW. Khao soi gai $22, ginger sea bass with brown rice $28, green mango salad $12. Early dinner, then a 5-minute walk to Ford's Theatre."
+      "zh": "425 I St NW。Khao Soi Gai $22、薑味鱸魚糙米 $28、青芒果沙拉 $12。",
+      "en": "425 I St NW. Khao soi gai $22, ginger sea bass with brown rice $28, green mango salad $12."
      },
      "price": {
       "zh": "主餐 $21–28；預留 $30–40",
@@ -374,42 +374,6 @@ window.TRIP = {
         "en": "Reserve"
        },
        "url": "https://resy.com/cities/washington-dc/venues/baan-siam"
-      }
-     ]
-    },
-    {
-     "time": "19:30",
-     "type": "stage",
-     "art": "stage",
-     "title": {
-      "zh": "A Christmas Carol 聖誕頌歌",
-      "en": "A Christmas Carol"
-     },
-     "desc": {
-      "zh": "Ford’s Theatre 歷史劇場，19:15 前入場。",
-      "en": "Historic Ford's Theatre; be seated by 19:15."
-     },
-     "price": {
-      "zh": "約 $98 起，以官網為準",
-      "en": "From about $98; see website"
-     },
-     "tags": [
-      "optional"
-     ],
-     "places": [
-      "fords"
-     ],
-     "links": [
-      {
-       "label": {
-        "zh": "官方票",
-        "en": "Tickets"
-       },
-       "url": "https://my.fords.org/overview/13733"
-      },
-      {
-       "label": "TodayTix",
-       "url": "https://www.todaytix.com/washington-dc/shows/26861-a-christmas-carol-fords-dc"
       }
      ]
     }
@@ -676,8 +640,8 @@ window.TRIP = {
     "dc"
    ],
    "title": {
-    "zh": "美國歷史博物館與秘密花園",
-    "en": "American history and The Secret Garden"
+    "zh": "美國歷史博物館與聖誕頌歌",
+    "en": "American history and A Christmas Carol"
    },
    "stay": "istreet",
    "items": [
@@ -784,8 +748,8 @@ window.TRIP = {
       "en": "Chercher (Ethiopian)"
      },
      "desc": {
-      "zh": "扁豆、鷹嘴豆、蔬菜 injera 或牛肉 tibs。提早晚餐，18:30 叫車往 Arlington。",
-      "en": "Lentil, chickpea and vegetable injera, or beef tibs. Early dinner; ride to Arlington at 18:30."
+      "zh": "扁豆、鷹嘴豆、蔬菜 injera 或牛肉 tibs。",
+      "en": "Lentil, chickpea and vegetable injera, or beef tibs."
      },
      "price": {
       "zh": "約 $22–23",
@@ -805,44 +769,54 @@ window.TRIP = {
      ]
     },
     {
-     "time": {
-      "zh": "晚間",
-      "en": "Evening"
+     "time": "18:15–18:45",
+     "type": "transit",
+     "art": "bus",
+     "title": {
+      "zh": "前往 Ford's Theatre",
+      "en": "To Ford's Theatre"
      },
+     "desc": {
+      "zh": "公車或叫車約 15 分鐘；沒抽中就直接回 Chinatown（就在附近）。",
+      "en": "About 15 minutes by bus or ride; without a lottery win, head back to Chinatown nearby."
+     },
+     "from": "chercher",
+     "to": "fords",
+     "mode": "bus"
+    },
+    {
+     "time": "19:00",
      "type": "stage",
      "art": "stage",
      "title": {
-      "zh": "The Secret Garden 秘密花園",
-      "en": "The Secret Garden"
+      "zh": "A Christmas Carol 聖誕頌歌",
+      "en": "A Christmas Carol"
      },
      "desc": {
-      "zh": "Arlington Signature Theatre，指定場次可能有 DCBLOOM 20% 折扣；開演時間見官網，叫車約 25 分鐘。",
-      "en": "Signature Theatre, Arlington; some dates take the DCBLOOM 20% discount. Curtain time on the website; about 25 min by car."
+      "zh": "Ford’s Theatre 歷史劇場。抽到 TodayTix 數位抽籤才去，18:45 前入場。",
+      "en": "Historic Ford's Theatre. Only with a TodayTix lottery win; be seated by 18:45."
      },
      "price": {
-      "zh": "票價待查",
-      "en": "Price TBC"
+      "zh": "TodayTix 數位抽籤 $55",
+      "en": "TodayTix digital lottery $55"
      },
      "tags": [
       "optional"
      ],
      "places": [
-      "signature"
+      "fords"
      ],
      "links": [
       {
        "label": {
-        "zh": "演出",
-        "en": "Show"
+        "zh": "官方票",
+        "en": "Tickets"
        },
-       "url": "https://www.theatrewashington.org/shows/secret-garden-1"
+       "url": "https://my.fords.org/overview/13733"
       },
       {
-       "label": {
-        "zh": "折扣",
-        "en": "Discount"
-       },
-       "url": "https://washington.org/deal/20-discount-offer-secret-garden-signature-theatre"
+       "label": "TodayTix",
+       "url": "https://www.todaytix.com/washington-dc/shows/26861-a-christmas-carol-fords-dc"
       }
      ]
     }
@@ -1042,6 +1016,9 @@ window.TRIP = {
        },
        "url": "https://www.visitthecapitol.gov/visit/book-a-tour"
       }
+     ],
+     "tags": [
+      "booked"
      ]
     },
     {
@@ -1220,8 +1197,8 @@ window.TRIP = {
      "art": "stage",
      "title": "Hamilton",
      "desc": {
-      "zh": "National Theatre，12/29 或 12/30 擇一場。",
-      "en": "National Theatre; one of 12/29 or 12/30."
+      "zh": "National Theatre，12/29 或 12/30 擇一場。備案：同晚 19:30 Shakespeare Theatre《仲夏夜之夢》抽籤（Harman Hall，步行約 5 分鐘），兩邊都抽、抽中哪個看哪個。",
+      "en": "National Theatre; one of 12/29 or 12/30. Backup: enter the lottery for A Midsummer Night's Dream at Shakespeare Theatre the same night at 19:30 (Harman Hall, a 5-minute walk) and see whichever you win."
      },
      "price": {
       "zh": "Lottery $10；一般票另查",
@@ -1244,6 +1221,13 @@ window.TRIP = {
       {
        "label": "Lottery",
        "url": "https://hamiltonmusical.com/us-tour/lottery/"
+      },
+      {
+       "label": {
+        "zh": "備案：仲夏夜之夢",
+        "en": "Backup: Midsummer"
+       },
+       "url": "https://shakespearetheatre.org/events/a-midsummer-nights-dream-26-27/"
       }
      ]
     }
@@ -1494,6 +1478,9 @@ window.TRIP = {
        },
        "url": "https://nmaahc.si.edu/visit/plan-your-visit"
       }
+     ],
+     "tags": [
+      "booked"
      ]
     },
     {
@@ -1567,8 +1554,8 @@ window.TRIP = {
      "art": "stage",
      "title": "Hamilton",
      "desc": {
-      "zh": "National Theatre，與 12/29 場次擇一。",
-      "en": "National Theatre; the alternative to 12/29."
+      "zh": "National Theatre，與 12/29 場次擇一。備案：同晚 19:30 Shakespeare Theatre《仲夏夜之夢》抽籤（Harman Hall，步行約 5 分鐘），兩邊都抽、抽中哪個看哪個。",
+      "en": "National Theatre; the alternative to 12/29. Backup: enter the lottery for A Midsummer Night's Dream at Shakespeare Theatre the same night at 19:30 (Harman Hall, a 5-minute walk) and see whichever you win."
      },
      "price": {
       "zh": "Lottery $10；一般票另查",
@@ -1591,6 +1578,13 @@ window.TRIP = {
       {
        "label": "Lottery",
        "url": "https://hamiltonmusical.com/us-tour/lottery/"
+      },
+      {
+       "label": {
+        "zh": "備案：仲夏夜之夢",
+        "en": "Backup: Midsummer"
+       },
+       "url": "https://shakespearetheatre.org/events/a-midsummer-nights-dream-26-27/"
       }
      ]
     }
@@ -1798,6 +1792,9 @@ window.TRIP = {
        },
        "url": "https://moe.nationalgeographic.org/en/exhibitions-experiences"
       }
+     ],
+     "tags": [
+      "booked"
      ]
     },
     {
@@ -1874,6 +1871,9 @@ window.TRIP = {
        },
        "url": "https://www.thepeopleshouse.org/"
       }
+     ],
+     "tags": [
+      "booked"
      ]
     },
     {
@@ -2318,6 +2318,9 @@ window.TRIP = {
        },
        "url": "https://press.philamuseum.org/marcel-duchamp/"
       }
+     ],
+     "tags": [
+      "booked"
      ]
     },
     {
@@ -2361,8 +2364,8 @@ window.TRIP = {
       "en": "Marian Anderson Hall, Kimmel Center; Sarah Aldana conducts; about 1 h 50 min. A Strauss-family New Year programme: Voices of Spring, The Blue Danube, the Die Fledermaus overture, the Radetzky March, Suppé's Light Cavalry Overture and Waldteufel's España and Skaters' waltzes."
      },
      "price": {
-      "zh": "約 $40 起",
-      "en": "From about $40"
+      "zh": "Digital Community Rush $29（12/28 開賣）；一般票約 $40 起",
+      "en": "Digital Community Rush $29 (on sale 28 Dec); regular from about $40"
      },
      "places": [
       "marian"
@@ -2374,6 +2377,13 @@ window.TRIP = {
         "en": "Tickets"
        },
        "url": "https://philorch.ensembleartsphilly.org/tickets-and-events/2026-27-season/wonderful-waltzes"
+      },
+      {
+       "label": {
+        "zh": "Community Rush",
+        "en": "Community Rush"
+       },
+       "url": "https://www.ensembleartsphilly.org/tickets-and-events/ways-to-save/community-rush"
       }
      ]
     },
@@ -3256,6 +3266,9 @@ window.TRIP = {
        },
        "url": "https://www.metmuseum.org/departments/european-paintings-1250-1800"
       }
+     ],
+     "tags": [
+      "booked"
      ]
     },
     {
@@ -3666,6 +3679,9 @@ window.TRIP = {
        },
        "url": "https://www.moma.org/visit/itineraries/unmissables"
       }
+     ],
+     "tags": [
+      "booked"
      ]
     },
     {
@@ -3987,99 +4003,147 @@ window.TRIP = {
     "nyc"
    ],
    "title": {
-    "zh": "古典藝術、紐奧良爵士與魔法",
-    "en": "Ancient art, New Orleans jazz and magic"
+    "zh": "移民公寓、紐奧良爵士與魔法",
+    "en": "Tenement homes, New Orleans jazz and magic"
    },
    "stay": "hinyc",
    "items": [
     {
-     "time": "08:00–10:00",
+     "time": "08:00–10:45",
      "type": "transit",
      "art": "bus",
      "title": {
-      "zh": "前往 The Met／Rush 備案",
-      "en": "To the Met / rush backup"
+      "zh": "早餐／Harry Potter Rush 備案",
+      "en": "Breakfast / Harry Potter rush backup"
      },
      "desc": {
-      "zh": "M7 → M86-SBS；若 Harry Potter 未中，先到 Lyric Theatre 10:00 查 Rush 再赴 Met。",
-      "en": "M7 → M86-SBS. If you lost the Harry Potter lottery, check rush at the Lyric Theatre at 10:00 first."
+      "zh": "若 Harry Potter 抽籤未中，10:00 到 Lyric Theatre 票口查 Rush；否則上午在住處休息。",
+      "en": "If you lost the Harry Potter lottery, check rush at the Lyric Theatre box office at 10:00; otherwise a slow morning."
+     },
+     "places": [
+      "lyric"
+     ]
+    },
+    {
+     "time": "10:45–12:15",
+     "type": "transit",
+     "art": "bus",
+     "title": {
+      "zh": "前往 Tenement Museum",
+      "en": "To the Tenement Museum"
+     },
+     "desc": {
+      "zh": "地面公車往 Lower East Side（約 60–80 分鐘，依 Transit app），或叫車；12:15 前到 103 Orchard St 報到。",
+      "en": "Surface buses to the Lower East Side (about 60–80 min; check a transit app) or a ride; check in at 103 Orchard St by 12:15."
      },
      "from": "hinyc",
-     "to": "met",
+     "to": "tenement",
      "mode": "bus"
     },
     {
-     "time": "10:00–16:00",
-     "type": "art",
-     "art": "art",
+     "time": "12:30–13:45",
+     "type": "history",
+     "art": "history",
      "title": {
-      "zh": "The Met：埃及、亞洲與美國藝術",
-      "en": "The Met: Egyptian, Asian and American art"
+      "zh": "Tenement Museum 導覽一：Wongs & Gumpertzes",
+      "en": "Tenement Museum tour 1: the Wongs & Gumpertzes"
      },
      "desc": {
-      "zh": "Temple of Dendur、中式庭園、古希臘羅馬藝術。Rush 購票可能延後入場。",
-      "en": "Temple of Dendur, the Chinese garden court, Greek and Roman art. Buying rush tickets may delay entry."
+      "zh": "室內公寓導覽，相隔約一百年的兩個移民家庭：1870 年代德裔猶太 Gumpertz 家（97 Orchard St），與 1960–70 年代在成衣業工作的華裔 Wong 家。導覽長度以票面為準。",
+      "en": "Indoor apartment tour of two immigrant families about a century apart: the German-Jewish Gumpertzes of the 1870s (97 Orchard St) and the Chinese-American Wongs, garment workers in the 1960s–70s. Check your ticket for length."
      },
      "price": {
-      "zh": "成人參考 $30，另一天另票",
-      "en": "Adult ref. $30; separate ticket for this day"
+      "zh": "已購票",
+      "en": "Booked"
      },
      "places": [
-      "met"
+      "tenement"
      ],
      "links": [
       {
        "label": {
-        "zh": "官方票",
-        "en": "Tickets"
+        "zh": "導覽與購票",
+        "en": "Tours & tickets"
        },
-       "url": "https://www.metmuseum.org/plan-your-visit"
+       "url": "https://www.tenement.org/tours/"
       }
+     ],
+     "tags": [
+      "booked"
      ]
     },
     {
-     "time": "12:15–13:00",
+     "time": "13:45–14:35",
      "type": "food",
      "art": "cafe",
-     "title": "American Wing Café / The Eatery",
+     "title": {
+      "zh": "Lower East Side 午餐",
+      "en": "Lunch on the Lower East Side"
+     },
      "desc": {
-      "zh": "清爽蔬菜與雞肉、豆類；館外 Sweetgreen 鮭魚碗 $17.75。",
-      "en": "Light vegetables, chicken and beans; outside, Sweetgreen salmon bowl $17.75."
+      "zh": "步行可到：Russ & Daughters（179 E Houston St）燻鮭魚貝果外帶，或 Vanessa's Dumpling House（118 Eldridge St）水餃、湯麵。14:40 前回博物館。",
+      "en": "Walkable: smoked-salmon bagel to go at Russ & Daughters (179 E Houston St), or dumplings and noodle soup at Vanessa's Dumpling House (118 Eldridge St). Back by 14:40."
      },
      "price": {
-      "zh": "約 $15–22",
-      "en": "About $15–22"
+      "zh": "約 $10–25（估）",
+      "en": "About $10–25 (est.)"
      },
      "places": [
-      "met"
+      "russ"
      ],
      "links": [
       {
-       "label": {
-        "zh": "館內",
-        "en": "In-museum"
-       },
-       "url": "https://www.metmuseum.org/plan-your-visit/dining"
+       "label": "Russ & Daughters",
+       "url": "https://www.russanddaughters.com/"
       },
       {
-       "label": {
-        "zh": "館外",
-        "en": "Nearby"
-       },
-       "url": "https://www.sweetgreen.com/locations/85th-3rd/"
+       "label": "Vanessa's",
+       "url": "https://www.vanessas.com/"
       }
      ]
     },
     {
-     "time": "16:00–17:00",
+     "time": "14:45–16:00",
+     "type": "history",
+     "art": "history",
+     "title": {
+      "zh": "Tenement Museum 導覽二：Epsteins & Saez Velezes",
+      "en": "Tenement Museum tour 2: the Epsteins & Saez Velezes"
+     },
+     "desc": {
+      "zh": "室內公寓導覽（103 Orchard St）：二戰後從納粹占領下波蘭逃出的猶太難民 Epstein 家，與從波多黎各遷來的 Saez Velez 家，看兩家人怎麼在紐約重新安頓。",
+      "en": "Indoor apartment tour at 103 Orchard St: the Epsteins, Jewish refugees from Nazi-occupied Poland, and the Saez Velez family from Puerto Rico, making new homes after WWII."
+     },
+     "price": {
+      "zh": "已購票",
+      "en": "Booked"
+     },
+     "places": [
+      "tenement"
+     ],
+     "links": [
+      {
+       "label": {
+        "zh": "導覽與購票",
+        "en": "Tours & tickets"
+       },
+       "url": "https://www.tenement.org/tours/"
+      }
+     ],
+     "tags": [
+      "booked"
+     ]
+    },
+    {
+     "time": "16:00–17:15",
      "type": "transit",
      "art": "bus",
-     "title": "The Met → Birdland",
+     "title": "Tenement Museum → Birdland",
      "desc": {
-      "zh": "Fifth Ave 南行公車或叫車到 44th St & 8th Ave；路況不佳提早離館。",
-      "en": "Fifth Ave bus southbound or a ride to 44th St & 8th Ave; leave early if traffic is bad."
+      "zh": "地面公車北上 Midtown（如 M15 北行轉 M42 西行，約 50–60 分鐘），或叫車約 25–40 分鐘到 44th St & 8th Ave。",
+      "en": "Surface buses up to Midtown (e.g. M15 north, then M42 west; about 50–60 min) or a 25–40 min ride to 44th St & 8th Ave."
      },
-     "from": "met",
+     "from": "tenement",
      "to": "birdland",
      "mode": "bus"
     },
@@ -4159,178 +4223,61 @@ window.TRIP = {
    "guide": [
     {
      "title": {
-      "zh": "丹鐸神廟 The Temple of Dendur (completed ca. 10 BCE)",
-      "en": "The Temple of Dendur (completed ca. 10 BCE)"
+      "zh": "97 Orchard Street：Gumpertz 家公寓（1870 年代）",
+      "en": "97 Orchard Street: the Gumpertz apartment (1870s)"
      },
      "where": {
-      "zh": "確認：1F Gallery 131",
-      "en": "Confirmed: 1st floor Gallery 131"
+      "zh": "導覽一；97 Orchard St",
+      "en": "Tour 1; 97 Orchard St"
      },
      "note": {
-      "zh": "尼羅河神廟在現代玻璃建築內重新組裝；比較日光、反射水面與石雕。",
-      "en": "A Nile temple rebuilt inside a glass wing; daylight, reflecting pool and carved stone."
+      "zh": "博物館 1992 年最早修復開放的公寓。看狹小房間、採光與共用設施，想像一家人在這裡兼做裁縫謀生。",
+      "en": "The museum's first restored apartment (1992). Notice the small rooms, light and shared facilities, and imagine a family also sewing here for a living."
      },
      "star": true,
-     "wiki": "https://en.wikipedia.org/wiki/Temple_of_Dendur",
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/The_Temple_of_Dendur_MET_DT563.jpg/500px-The_Temple_of_Dendur_MET_DT563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Temple_of_Dendur_MET_DT563.jpg",
-      "by": "unknown",
-      "lic": "CC0"
+     "wiki": "https://en.wikipedia.org/wiki/Lower_East_Side_Tenement_Museum"
+    },
+    {
+     "title": {
+      "zh": "Wong 家：華裔成衣工人的家",
+      "en": "The Wongs: a Chinese-American garment family"
+     },
+     "where": {
+      "zh": "導覽一；103 Orchard St",
+      "en": "Tour 1; 103 Orchard St"
+     },
+     "note": {
+      "zh": "1960–70 年代唐人街成衣業與家庭生活；可對照百年前同樣在家附近做衣服的 Gumpertz 家。",
+      "en": "Chinatown's garment trade and family life in the 1960s–70s; compare with the Gumpertzes doing needlework a century earlier."
      }
     },
     {
      "title": {
-      "zh": "哈特謝普蘇特女王雕像 Statues of Hatshepsut (ca. 1479–1458 BCE)",
-      "en": "Statues of Hatshepsut (ca. 1479–1458 BCE)"
+      "zh": "Epstein 家：二戰後的猶太難民",
+      "en": "The Epsteins: postwar Jewish refugees"
      },
      "where": {
-      "zh": "確認：Egyptian Art Gallery 115（館方介紹）",
-      "en": "Confirmed: Egyptian Art Gallery 115"
+      "zh": "導覽二；103 Orchard St",
+      "en": "Tour 2; 103 Orchard St"
      },
      "note": {
-      "zh": "王權形象、跪姿與性別表現；細看雕刻材質。",
-      "en": "Royal image, kneeling pose and gender; look closely at the stone."
+      "zh": "大屠殺倖存者在紐約重建生活；看家中物件如何保存記憶。",
+      "en": "Holocaust survivors rebuilding life in New York; how objects at home carry memory."
      },
-     "wiki": "https://en.wikipedia.org/wiki/Hatshepsut",
-     "zhWiki": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%89%B9%E8%B0%A2%E6%99%AE%E8%8B%8F%E7%89%B9",
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Seated_Statue_of_Hatshepsut_MET_Hatshepsut2012_%28cropped%29.jpg/500px-Seated_Statue_of_Hatshepsut_MET_Hatshepsut2012_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Seated_Statue_of_Hatshepsut_MET_Hatshepsut2012_(cropped).jpg",
-      "by": "unknown",
-      "lic": "CC0"
-     }
+     "star": true
     },
     {
      "title": {
-      "zh": "埃及墓葬模型 Models from the Tomb of Meketre",
-      "en": "Models from the Tomb of Meketre"
+      "zh": "Saez Velez 家：波多黎各移民",
+      "en": "The Saez Velez family: Puerto Rican migrants"
      },
      "where": {
-      "zh": "Egyptian Art，1F；候選",
-      "en": "Egyptian Art, 1st floor; tentative"
+      "zh": "導覽二；103 Orchard St，1960 年代客廳",
+      "en": "Tour 2; 103 Orchard St, 1960s living room"
      },
      "note": {
-      "zh": "微縮建築、河運、農業與日常工作場景；以空間模型角度看。",
-      "en": "Miniature buildings, boats, farming and daily work: spatial and social models."
-     },
-     "wiki": "https://en.wikipedia.org/wiki/Meketre",
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Model_Paddling_Boat_MET_20.3.5_EGDP011928.jpg/500px-Model_Paddling_Boat_MET_20.3.5_EGDP011928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Model_Paddling_Boat_MET_20.3.5_EGDP011928.jpg",
-      "by": "unknown",
-      "lic": "CC0"
-     }
-    },
-    {
-     "title": {
-      "zh": "伊曼紐爾・洛伊茲《華盛頓橫渡德拉瓦河》 Emanuel Leutze, Washington Crossing the Delaware (1851)",
-      "en": "Emanuel Leutze, Washington Crossing the Delaware (1851)"
-     },
-     "where": {
-      "zh": "確認：American Wing Gallery 760",
-      "en": "Confirmed: American Wing Gallery 760"
-     },
-     "note": {
-      "zh": "巨大歷史畫、船隊、旗幟和光線；不是事件的精確地理紀錄。",
-      "en": "Huge history painting, boats, flag and light — a constructed narrative, not accurate geography."
-     },
-     "star": true,
-     "wiki": "https://en.wikipedia.org/wiki/Washington_Crossing_the_Delaware_(1851_paintings)",
-     "zhWiki": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E7%9B%9B%E9%A1%BF%E6%A8%AA%E6%B8%A1%E7%89%B9%E6%8B%89%E5%8D%8E%E6%B2%B3",
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg/500px-Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Washington_Crossing_the_Delaware_by_Emanuel_Leutze,_MMA-NYC,_1851.jpg",
-      "by": "Emanuel Leutze",
-      "lic": "Public domain"
-     }
-    },
-    {
-     "title": {
-      "zh": "蒂芙尼彩繪玻璃 Tiffany stained glass / Autumn Landscape (1923–24)",
-      "en": "Tiffany stained glass / Autumn Landscape (1923–24)"
-     },
-     "where": {
-      "zh": "American Wing，裝飾藝術區；候選",
-      "en": "American Wing, decorative arts; tentative"
-     },
-     "note": {
-      "zh": "彩色玻璃如何以光線描繪樹木、山景和深度；連結 Boston Mapparium。",
-      "en": "How colored glass paints trees, hills and depth with light; links to the Mapparium."
-     },
-     "wiki": "https://en.wikipedia.org/wiki/Tiffany_glass",
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Magnolias_and_Irises_MET_DT280214.jpg/500px-Magnolias_and_Irises_MET_DT280214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Magnolias_and_Irises_MET_DT280214.jpg",
-      "by": "Louis Comfort Tiffany / Tiffany Studios",
-      "lic": "CC0"
-     }
-    },
-    {
-     "title": {
-      "zh": "明式中國庭園 Astor Chinese Garden Court",
-      "en": "Astor Chinese Garden Court"
-     },
-     "where": {
-      "zh": "2F Asian Art，中國庭園；確認開放再去",
-      "en": "2nd floor Asian Art, Chinese garden; check it's open"
-     },
-     "note": {
-      "zh": "假山、窗格、鋪面、庭園與書齋的借景。",
-      "en": "Rockery, lattice windows, paving, and views borrowed between garden and study."
-     },
-     "star": true,
-     "wiki": "https://en.wikipedia.org/wiki/Astor_Court_(Metropolitan_Museum_of_Art)",
-     "zhWiki": "https://zh.wikipedia.org/wiki/%E6%98%8E%E8%BD%A9",
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Astor_Court%2C_the_Met%2C_Manhattan_Oct_2017.jpg/500px-Astor_Court%2C_the_Met%2C_Manhattan_Oct_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Astor_Court,_the_Met,_Manhattan_Oct_2017.jpg",
-      "by": "Thomson200",
-      "lic": "CC0"
-     }
-    },
-    {
-     "title": {
-      "zh": "中國山水畫 Chinese landscape painting、青瓷／瓷器 Chinese ceramics、日本屏風 Japanese screens",
-      "en": "Chinese landscape painting, Chinese ceramics, Japanese screens"
-     },
-     "where": {
-      "zh": "2F Asian Art；紙本輪替、展品不預定",
-      "en": "2nd floor Asian Art; works on paper rotate"
-     },
-     "note": {
-      "zh": "山水空間不同於西方線性透視；屏風構圖與材質反光。",
-      "en": "Landscape space unlike Western linear perspective; screen composition and reflective materials."
-     },
-     "wiki": "https://en.wikipedia.org/wiki/Chinese_painting",
-     "zhWiki": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E7%94%BB",
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Huang-Quan-Xie-sheng-zhen-qin-tu.jpg/500px-Huang-Quan-Xie-sheng-zhen-qin-tu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Huang-Quan-Xie-sheng-zhen-qin-tu.jpg",
-      "by": "Huang Quan (903-965)",
-      "lic": "Public domain"
-     }
-    },
-    {
-     "title": {
-      "zh": "選配：希臘羅馬大理石雕塑 Greek and Roman sculpture；盔甲 Arms and Armor",
-      "en": "Optional: Greek and Roman sculpture; Arms and Armor"
-     },
-     "where": {
-      "zh": "1F 相應部門；依當日時段",
-      "en": "1st floor departments; time permitting"
-     },
-     "note": {
-      "zh": "雕像姿勢、古典比例或盔甲工藝；15:15 必須離館，不為補看犧牲龍蝦晚餐。",
-      "en": "Poses and classical proportion, or armor craft. Leave by 15:15 — don't trade the lobster dinner for this."
-     },
-     "wiki": "https://en.wikipedia.org/wiki/Ancient_Greek_sculpture",
-     "zhWiki": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%B8%8C%E8%87%98%E9%9B%95%E5%A1%91",
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cavalcade_south_frieze_Parthenon_BM.jpg/500px-Cavalcade_south_frieze_Parthenon_BM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Cavalcade_south_frieze_Parthenon_BM.jpg",
-      "by": "Unknown artistUnknown artist",
-      "lic": "Public domain"
+      "zh": "以美國公民身分遷入的波多黎各家庭；客廳陳設來自家族捐贈的實物。",
+      "en": "A Puerto Rican family who arrived as US citizens; the living room uses objects donated by the family."
      }
     }
    ]
@@ -4850,6 +4797,9 @@ window.TRIP = {
        },
        "url": "https://www.mfa.org/visit/map"
       }
+     ],
+     "tags": [
+      "booked"
      ]
     },
     {
@@ -5215,6 +5165,9 @@ window.TRIP = {
        },
        "url": "https://www.gardnermuseum.org/visit/gallery-resources"
       }
+     ],
+     "tags": [
+      "booked"
      ]
     },
     {

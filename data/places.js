@@ -1009,5 +1009,25 @@ window.PLACES = {
    40.759,
    -73.9897
   ]
+ },
+ "tenement": {
+  "name": "Tenement Museum",
+  "city": "nyc",
+  "kind": "place",
+  "q": "Tenement Museum, 103 Orchard St, New York, NY",
+  "ll": [
+   40.7188,
+   -73.99
+  ]
+ },
+ "russ": {
+  "name": "Russ & Daughters",
+  "city": "nyc",
+  "kind": "place",
+  "q": "Russ & Daughters, 179 E Houston St, New York, NY",
+  "ll": [
+   40.7224,
+   -73.9882
+  ]
  }
 };
