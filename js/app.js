@@ -2,6 +2,8 @@
 (function () {
   const { esc, t, plain, TYPES, illustration, markerSVG, gmSearch, gmDir, PIN, ext } = window.U;
   const TRIP = window.TRIP, P = window.PLACES;
+  // "publicOnly" items stand in for hidden ones on the public site; never shown here
+  TRIP.days.forEach(d => { d.items = d.items.filter(it => !it.publicOnly); });
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const isEn = () => document.documentElement.classList.contains('is-en');
   const CITY = Object.fromEntries(TRIP.cities.map(c => [c.id, c]));
@@ -51,7 +53,7 @@
   }
 
   /* ---------- hero, stats ---------- */
-  const STOPS = TRIP.days.reduce((n, d) => n + d.items.filter(i => i.type !== 'transit').length, 0);
+  const STOPS = TRIP.days.reduce((n, d) => n + d.items.filter(i => i.type !== 'transit' && i.type !== 'private').length, 0);
   const SHOWS = TRIP.days.reduce((n, d) => n + d.items.filter(i => i.type === 'stage').length, 0);
   $('#hero-grid').innerHTML = TRIP.cities.map(c => (credit(c.photo),
     `<a class="hero-city" href="#city-${c.id}"><img src="${esc(c.photo.src)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()"><span>${esc(c.en)}<small>${esc(c.dates)}</small></span></a>`)).join('');
@@ -96,14 +98,17 @@
   /* ---------- days ---------- */
   const INFO = {};
   function itemHtml(day, it, i) {
+    if (it.type === 'private')  // placeholder for plans kept off the public site
+      return `<article class="activity private" data-type="private" data-search="${esc(plain(it.title))}">` +
+        `<div class="time"><span>${t(it.time)}</span></div><div><h3>${t(it.title)}</h3>${it.desc ? `<p>${t(it.desc)}</p>` : ''}</div></article>`;
     const type = TYPES[it.type];
     const label = `${type.en.toUpperCase().split(' ')[0]} / ${pad(day.n)}.${pad(i + 1)}`;
     const art = illustration(it.type, it.art, label);
     const search = esc([plain(it.title), plain(it.desc), plain(it.price), type.zh, type.en].join(' '));
     if (it.type === 'transit') {
       const inter = it.mode === 'train' || it.mode === 'flight';
-      const maps = inter ? mapLink(it.from) + mapLink(it.to)
-        : ext(gmDir(P[it.from].q, P[it.to].q, it.mode === 'walk' ? 'walking' : 'transit'), PIN + t({ zh: 'Google Maps 路線', en: 'Google Maps directions' }), 'link maplink');
+      const maps = !it.from ? '' : inter ? mapLink(it.from) + mapLink(it.to)
+        : ext(gmDir(P[it.from].q, P[it.to].q, it.mode === 'walk' ? 'walking' : it.mode === 'car' ? 'driving' : 'transit'), PIN + t({ zh: 'Google Maps 路線', en: 'Google Maps directions' }), 'link maplink');
       return `<article class="activity transit" data-type="transit" data-search="${search}">` +
         `<div class="time"><span>${t(it.time)}</span></div><figure class="thumb">${art}</figure>` +
         `<div><h3>${t(it.title)} ${tagsHtml(it.tags)}</h3><p>${t(it.desc)}</p>${it.price ? `<div class="price">${t(it.price)}</div>` : ''}` +

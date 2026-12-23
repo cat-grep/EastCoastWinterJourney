@@ -7,6 +7,7 @@
     walk:  { color: '#151515', weight: 3, dashArray: '1 7', lineCap: 'round' },
     bus:   { color: '#2344ba', weight: 3, dashArray: '8 6' },
     train: { color: '#dc2520', weight: 4 },
+    car:   { color: '#151515', weight: 3, opacity: .7 },
     link:  { color: '#8a8880', weight: 2, dashArray: '2 6' },
   };
   const ok = () => !!window.L;

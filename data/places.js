@@ -18,59 +18,6 @@ window.PLACES = {
    "lic": "CC BY 4.0"
   }
  },
- "msn": {
-  "name": "Home",
-  "city": "mw",
-  "kind": "place"
- },
- "ord": {
-  "name": "O'Hare International Airport (ORD)",
-  "city": "mw",
-  "kind": "place",
-  "q": "O'Hare International Airport",
-  "ll": [
-   41.97861,
-   -87.90472
-  ],
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/O%27Hare_International_Airport_%28Iss069e037725%29_%28cropped%29.jpg/960px-O%27Hare_International_Airport_%28Iss069e037725%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:O%27Hare_International_Airport_(Iss069e037725)_(cropped).jpg",
-   "by": "NASA Johnson Space Center",
-   "lic": "Public domain"
-  }
- },
- "bwi": {
-  "name": "BWI Airport",
-  "city": "dc",
-  "kind": "place",
-  "q": "Baltimore/Washington International Airport",
-  "ll": [
-   39.17528,
-   -76.66833
-  ],
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/BWI_airport_terminal.jpg/960px-BWI_airport_terminal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:BWI_airport_terminal.jpg",
-   "by": "JGHowes",
-   "lic": "Attribution"
-  }
- },
- "bwirail": {
-  "name": "BWI Rail Station",
-  "city": "dc",
-  "kind": "place",
-  "q": "BWI Marshall Airport Rail Station",
-  "ll": [
-   39.19238,
-   -76.69465
-  ],
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2017_BWI_Rail_Station_01.jpg/960px-2017_BWI_Rail_Station_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:2017_BWI_Rail_Station_01.jpg",
-   "by": "Farragutful",
-   "lic": "CC BY-SA 4.0"
-  }
- },
  "union_dc": {
   "name": "Washington Union Station",
   "city": "dc",
@@ -165,38 +112,6 @@ window.PLACES = {
    "page": "https://commons.wikimedia.org/wiki/File:National_Museum_of_American_History_1.jpg",
    "by": "G. Edward Johnson",
    "lic": "CC BY 4.0"
-  }
- },
- "irish": {
-  "name": "Irish Channel Restaurant & Pub",
-  "city": "dc",
-  "kind": "dish",
-  "q": "Irish Channel Restaurant & Pub, 500 H St NW, Washington, DC",
-  "ll": [
-   38.8994,
-   -77.01917
-  ],
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Homerton_College_-_Shepherd%27s_pie_%28cropped%29.jpg/960px-Homerton_College_-_Shepherd%27s_pie_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Homerton_College_-_Shepherd%27s_pie_(cropped).jpg",
-   "by": "Oxfordian Kissuth",
-   "lic": "CC BY-SA 3.0"
-  }
- },
- "warner": {
-  "name": "Warner Theatre",
-  "city": "dc",
-  "kind": "place",
-  "q": "Warner Theatre, Washington, DC",
-  "ll": [
-   38.8967,
-   -77.029
-  ],
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Warner_Theatre.jpg/960px-Warner_Theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Warner_Theatre.jpg",
-   "by": "APK",
-   "lic": "CC BY-SA 4.0"
   }
  },
  "npg": {
@@ -455,38 +370,6 @@ window.PLACES = {
    "lic": "CC BY-SA 4.0"
   }
  },
- "zorbas": {
-  "name": "Zorba's Tavern",
-  "city": "phl",
-  "kind": "dish",
-  "q": "Zorba's Tavern, 2230 Fairmount Ave, Philadelphia, PA",
-  "ll": [
-   39.96711,
-   -75.17489
-  ],
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Greece_Food_Horiatiki.JPG/960px-Greece_Food_Horiatiki.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Greece_Food_Horiatiki.JPG",
-   "by": "User:Jpatokal",
-   "lic": "CC BY-SA 4.0"
-  }
- },
- "rodin": {
-  "name": "Rodin Museum",
-  "city": "phl",
-  "kind": "place",
-  "q": "Rodin Museum, Philadelphia",
-  "ll": [
-   39.9617,
-   -75.1739
-  ],
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Rodin_Museum_entrance_in_Philadelphia%2C_Pennsylvania.jpg/960px-Rodin_Museum_entrance_in_Philadelphia%2C_Pennsylvania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Rodin_Museum_entrance_in_Philadelphia,_Pennsylvania.jpg",
-   "by": "Nolabob",
-   "lic": "CC BY-SA 4.0"
-  }
- },
  "walnut": {
   "name": "Walnut Street Theatre",
   "city": "phl",
@@ -531,22 +414,6 @@ window.PLACES = {
   "photo": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Miller_Theater_%28Philadelphia%29_%2853590374088%29.jpg/960px-Miller_Theater_%28Philadelphia%29_%2853590374088%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Miller_Theater_(Philadelphia)_(53590374088).jpg",
-   "by": "ajay_suresh",
-   "lic": "CC BY 2.0"
-  }
- },
- "rtm": {
-  "name": "Reading Terminal Market",
-  "city": "phl",
-  "kind": "place",
-  "q": "Reading Terminal Market, Philadelphia",
-  "ll": [
-   39.9534,
-   -75.15901
-  ],
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Reading_Terminal_Market_%2853587020195%29.jpg/960px-Reading_Terminal_Market_%2853587020195%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Reading_Terminal_Market_(53587020195).jpg",
    "by": "ajay_suresh",
    "lic": "CC BY 2.0"
   }
@@ -1075,22 +942,6 @@ window.PLACES = {
    "lic": "CC BY 4.0"
   }
  },
- "logan": {
-  "name": "Boston Logan Airport",
-  "city": "bos",
-  "kind": "place",
-  "q": "Boston Logan International Airport",
-  "ll": [
-   42.36306,
-   -71.00639
-  ],
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Boston_Logan_International_Airport_on_Massachusetts_Bay_%28iss072e311839%29_%28cropped%29.jpg/960px-Boston_Logan_International_Airport_on_Massachusetts_Bay_%28iss072e311839%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Boston_Logan_International_Airport_on_Massachusetts_Bay_(iss072e311839)_(cropped).jpg",
-   "by": "NASA Johnson Space Center",
-   "lic": "Public domain"
-  }
- },
  "pqdinner": {
   "name": "Penn Quarter restaurants",
   "city": "dc",
@@ -1102,5 +953,61 @@ window.PLACES = {
    "by": "APK",
    "lic": "CC BY 4.0"
   }
+ },
+ "marian": {
+  "name": "Marian Anderson Hall, Kimmel Center",
+  "city": "phl",
+  "kind": "place",
+  "q": "Marian Anderson Hall, Kimmel Center, 300 S Broad St, Philadelphia, PA",
+  "ll": [
+   39.9467,
+   -75.1656
+  ],
+  "photo": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Kimmel_Center_for_the_Performing_Arts_%2853587020645%29.jpg/960px-Kimmel_Center_for_the_Performing_Arts_%2853587020645%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kimmel_Center_for_the_Performing_Arts_(53587020645).jpg",
+   "by": "ajay_suresh",
+   "lic": "CC BY 2.0"
+  }
+ },
+ "bucadoro": {
+  "name": "Buca D'oro Ristorante",
+  "city": "phl",
+  "kind": "place",
+  "q": "Buca D'oro Ristorante, 711 Locust St, Philadelphia, PA",
+  "ll": [
+   39.9474,
+   -75.1534
+  ]
+ },
+ "pfscenter": {
+  "name": "Philadelphia Film Society Center",
+  "city": "phl",
+  "kind": "place",
+  "q": "Philadelphia Film Society Center, 1412 Chestnut St, Philadelphia, PA",
+  "ll": [
+   39.9509,
+   -75.1645
+  ]
+ },
+ "madison": {
+  "name": "Library of Congress, James Madison Building",
+  "city": "dc",
+  "kind": "place",
+  "q": "Library of Congress James Madison Memorial Building, 101 Independence Ave SE, Washington, DC",
+  "ll": [
+   38.8868,
+   -77.0047
+  ]
+ },
+ "birdland": {
+  "name": "Birdland",
+  "city": "nyc",
+  "kind": "place",
+  "q": "Birdland Jazz Club, 315 W 44th St, New York, NY",
+  "ll": [
+   40.759,
+   -73.9897
+  ]
  }
 };
