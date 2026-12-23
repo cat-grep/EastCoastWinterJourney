@@ -2,7 +2,7 @@
    ll [lat, lng] (map marker; omit = no marker), photo { src, page, by, lic } }.
    kind 'dish' photos are labelled "dish, illustrative"; 'area' photos "neighbourhood". */
 window.PLACES = {
- "istreet": {
+ "stay-dc": {
   "name": "Chinatown, Washington DC",
   "city": "dc",
   "kind": "area",
@@ -290,7 +290,7 @@ window.PLACES = {
    "lic": "CC BY-SA 4.0"
   }
  },
- "apple": {
+ "stay-phl": {
   "name": "Old City, Philadelphia",
   "city": "phl",
   "kind": "area",
@@ -450,7 +450,7 @@ window.PLACES = {
    "lic": "CC0"
   }
  },
- "hinyc": {
+ "stay-nyc": {
   "name": "Upper West Side, Manhattan",
   "city": "nyc",
   "kind": "area",
@@ -702,7 +702,7 @@ window.PLACES = {
    "lic": "CC BY 4.0"
   }
  },
- "hiboston": {
+ "stay-bos": {
   "name": "Chinatown, Boston",
   "city": "bos",
   "kind": "area",
@@ -1028,6 +1028,16 @@ window.PLACES = {
   "ll": [
    40.7224,
    -73.9882
+  ]
+ },
+ "harvardyard": {
+  "name": "Harvard Yard",
+  "city": "bos",
+  "kind": "place",
+  "q": "Harvard Yard, Cambridge, MA",
+  "ll": [
+   42.3744,
+   -71.1169
   ]
  }
 };

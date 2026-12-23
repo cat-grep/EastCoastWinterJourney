@@ -18,7 +18,7 @@ window.TRIP = {
     "zh": "國家藝術、歷史、地圖",
     "en": "National art, history and maps"
    },
-   "stay": "istreet",
+   "stay": "stay-dc",
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/960px-United_States_Capitol_-_west_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg",
@@ -32,8 +32,8 @@ window.TRIP = {
      "en": "Single ride $2.25; 7-Day Regional Bus Pass $13.50"
     },
     "note": {
-     "zh": "首次刷卡啟用；12/25 啟用則用到 12/31。",
-     "en": "Starts on first tap; from 12/25 it runs through 12/31."
+     "zh": "首次刷卡啟用，連續 7 天有效；到期日依實際首次使用日而定（例：12/25 首用則用到 12/31），以卡片／App 顯示為準。",
+     "en": "Starts on first tap and runs 7 consecutive days; the end date depends on your first use (e.g. first used 12/25 → through 12/31). Check the card/app."
     },
     "url": "https://www.wmata.com/pay/pay-passes.html"
    },
@@ -52,7 +52,7 @@ window.TRIP = {
     "zh": "印象派、雕塑、建國史",
     "en": "Impressionism, sculpture, founding history"
    },
-   "stay": "apple",
+   "stay": "stay-phl",
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Philly_skyline_from_PMA.JPG/960px-Philly_skyline_from_PMA.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page": "https://commons.wikimedia.org/wiki/File:Philly_skyline_from_PMA.JPG",
@@ -91,7 +91,7 @@ window.TRIP = {
     "zh": "世界藝術、圖書館、百老匯",
     "en": "World art, libraries, Broadway"
    },
-   "stay": "hinyc",
+   "stay": "stay-nyc",
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/New_York_City_skyline_from_ferry.jpg/960px-New_York_City_skyline_from_ferry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page": "https://commons.wikimedia.org/wiki/File:New_York_City_skyline_from_ferry.jpg",
@@ -130,7 +130,7 @@ window.TRIP = {
     "zh": "收藏、古典音樂、龍蝦",
     "en": "Collections, classical music, lobster"
    },
-   "stay": "hiboston",
+   "stay": "stay-bos",
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Boston-skyline.jpg/960px-Boston-skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page": "https://commons.wikimedia.org/wiki/File:Boston-skyline.jpg",
@@ -167,7 +167,7 @@ window.TRIP = {
     "zh": "聖誕抵達華盛頓",
     "en": "Christmas arrival in Washington"
    },
-   "stay": "istreet",
+   "stay": "stay-dc",
    "items": [
     {
      "time": "18:30",
@@ -188,11 +188,11 @@ window.TRIP = {
      "art": "bus",
      "title": "Union Station → Chinatown",
      "desc": {
-      "zh": "D20 西行候選；首次使用 SmarTrip 七日券。聖誕班次或行李不便則叫車。",
-      "en": "Bus D20 westbound (tentative); first tap of the 7-day SmarTrip pass. Take a ride if holiday service or luggage makes it hard."
+      "zh": "D20 西行候選；首次刷 SmarTrip 啟用七日券，到期日依首次使用日而定。聖誕班次或行李不便則叫車。",
+      "en": "D20 westbound; the first SmarTrip tap starts the 7-day pass, so its end date depends on that day. Ride-hail if Christmas service or luggage makes it hard."
      },
      "from": "union_dc",
-     "to": "istreet",
+     "to": "stay-dc",
      "mode": "bus"
     },
     {
@@ -214,8 +214,25 @@ window.TRIP = {
       "booked"
      ],
      "places": [
-      "istreet"
+      "stay-dc"
      ]
+    },
+    {
+     "time": "19:45–20:45",
+     "type": "food",
+     "art": "cafe",
+     "title": {
+      "zh": "聖誕夜晚餐備案",
+      "en": "Christmas night dinner backups"
+     },
+     "desc": {
+      "zh": "聖誕節多數餐廳休息，依序：① Chinatown 中餐館（多數聖誕照常營業，如 Chinatown Express 746 6th St NW，出發前查營業）；② 抵達 Union Station 時先買外帶（聖誕縮短營業）；③ 自備常溫晚餐（燕麥、堅果、即食蛋白質）。",
+      "en": "Most restaurants close on Christmas. In order: (1) a Chinatown Chinese restaurant (most stay open, e.g. Chinatown Express, 746 6th St NW — check first); (2) takeout at Union Station on arrival (short holiday hours); (3) a packed shelf-stable dinner."
+     },
+     "price": {
+      "zh": "約 $12–22",
+      "en": "About $12–22"
+     }
     }
    ]
   },
@@ -233,7 +250,7 @@ window.TRIP = {
     "zh": "從文藝復興到印象派",
     "en": "From the Renaissance to Impressionism"
    },
-   "stay": "istreet",
+   "stay": "stay-dc",
    "items": [
     {
      "time": "09:30–10:00",
@@ -247,7 +264,7 @@ window.TRIP = {
       "zh": "6th/7th St 步行約 15–20 分鐘或 D40 南行。",
       "en": "Walk 15–20 min via 6th/7th St, or bus D40 southbound."
      },
-     "from": "istreet",
+     "from": "stay-dc",
      "to": "nga",
      "mode": "bus"
     },
@@ -338,7 +355,7 @@ window.TRIP = {
       "en": "Bus D40 northbound or walk; groceries on the way."
      },
      "from": "nga",
-     "to": "istreet",
+     "to": "stay-dc",
      "mode": "bus"
     },
     {
@@ -614,7 +631,7 @@ window.TRIP = {
     "zh": "私人行程",
     "en": "Private day"
    },
-   "stay": "istreet",
+   "stay": "stay-dc",
    "items": [
     {
      "time": {
@@ -643,7 +660,7 @@ window.TRIP = {
     "zh": "美國歷史博物館與聖誕頌歌",
     "en": "American history and A Christmas Carol"
    },
-   "stay": "istreet",
+   "stay": "stay-dc",
    "items": [
     {
      "time": "09:30–10:00",
@@ -657,7 +674,7 @@ window.TRIP = {
       "zh": "D40 南行至 Constitution Ave；步行到 American History Museum。",
       "en": "Bus D40 southbound to Constitution Ave; walk to the American History Museum."
      },
-     "from": "istreet",
+     "from": "stay-dc",
      "to": "nmah",
      "mode": "bus"
     },
@@ -971,23 +988,39 @@ window.TRIP = {
     "zh": "國會、地球儀與國會圖書館",
     "en": "The Capitol, a wartime globe and the Library of Congress"
    },
-   "stay": "istreet",
+   "stay": "stay-dc",
    "items": [
     {
-     "time": "08:15–09:00",
+     "time": "08:00–08:30",
      "type": "transit",
      "art": "bus",
      "title": {
-      "zh": "前往 Capitol Visitor Center",
-      "en": "To the Capitol Visitor Center"
+      "zh": "前往 Madison Building",
+      "en": "To the Madison Building"
      },
      "desc": {
-      "zh": "地面公車或步行，East Front；預留安檢。",
-      "en": "Bus or walk to the East Front; allow time for security."
+      "zh": "地面公車或叫車到 101 Independence Ave SE；入館安檢。",
+      "en": "Surface bus or a ride to 101 Independence Ave SE; security at the entrance."
      },
-     "from": "istreet",
-     "to": "capitol",
+     "from": "stay-dc",
+     "to": "madison",
      "mode": "bus"
+    },
+    {
+     "time": "09:00–09:30",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Madison Building → Capitol Visitor Center",
+      "en": "Madison Building → Capitol Visitor Center"
+     },
+     "desc": {
+      "zh": "步行約 10 分鐘到 East Front，安檢。Capitol 禁帶食物。",
+      "en": "About 10 minutes on foot to the East Front for security. No food allowed in the Capitol."
+     },
+     "from": "madison",
+     "to": "capitol",
+     "mode": "walk"
     },
     {
      "time": "09:50–11:30",
@@ -1068,7 +1101,7 @@ window.TRIP = {
      "mode": "walk"
     },
     {
-     "time": "12:30–13:00",
+     "time": "12:30–13:15",
      "type": "maps",
      "art": "globe",
      "title": {
@@ -1076,8 +1109,8 @@ window.TRIP = {
       "en": "The OSS \"President's Globe\" (Geography & Map Reading Room)"
      },
      "desc": {
-      "zh": "Madison Building 地圖部閱覽室（LM B01）。二戰期間 OSS 為羅斯福與邱吉爾製作的 50 吋地球儀，在閱覽室常設展出。",
-      "en": "Geography & Map Reading Room, Madison Building (LM B01). The 50-inch globe the OSS made for Roosevelt and Churchill during the Second World War, on permanent display in the reading room."
+      "zh": "Madison Building 地圖部閱覽室（LM B01）。二戰期間 OSS 為羅斯福與邱吉爾製作的 50 吋地球儀，在閱覽室常設展出。閱覽室規定（以現場告示為準）：入館先過安檢（X 光、金屬探測）；包包、外套放進閱覽室的免費置物櫃；室內只帶紙、鉛筆與筆記，不用原子筆、不飲食；進閱覽室需 Reader ID。",
+      "en": "Geography and Map Reading Room, Madison Building (LM B01). The 50-inch globe the OSS made for Roosevelt and Churchill in WWII is on permanent display. Rules (follow posted signs): security screening at the entrance (X-ray, metal detector); bags and coats go in the reading room's free lockers; bring only paper, pencils and notes, no pens, food or drink; a Reader ID is required."
      },
      "price": {
       "zh": "免費",
@@ -1097,10 +1130,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "13:00–13:15",
+     "time": "13:15–13:40",
      "type": "transit",
      "art": "walk",
-     "title": "Madison → Jefferson Building",
+     "title": "Madison Building → Jefferson Building",
      "desc": {
       "zh": "地下通道或過街步行約 5 分鐘。",
       "en": "About 5 minutes through the tunnel or across the street."
@@ -1110,7 +1143,7 @@ window.TRIP = {
      "mode": "walk"
     },
     {
-     "time": "13:15–15:15",
+     "time": "13:40–16:00",
      "type": "history",
      "art": "history",
      "title": {
@@ -1118,12 +1151,12 @@ window.TRIP = {
       "en": "Library of Congress: Thomas Jefferson Building"
      },
      "desc": {
-      "zh": "Great Hall 與古騰堡聖經、主閱覽室（觀景台開放時）、傑佛遜藏書室、Treasures Gallery《The Declaration's Promise》、Kislak 美洲早期展廳。約 2 小時看重點。",
-      "en": "The Great Hall and Gutenberg Bible, the Main Reading Room (overlook, when open), Thomas Jefferson's Library, The Declaration's Promise in the Treasures Gallery and the Kislak gallery of the early Americas. About two hours for the highlights."
+      "zh": "提前預約票不可用：12/29 09:00 搶當日票。Great Hall 與古騰堡聖經、傑佛遜藏書室、Treasures Gallery《The Declaration's Promise》、Kislak 美洲早期展廳。17:00 閉館。",
+      "en": "Advance tickets aren't available: grab a same-day ticket at 09:00 on 12/29. Great Hall and the Gutenberg Bible, Jefferson's Library, the Treasures Gallery (The Declaration's Promise) and the Kislak early-Americas gallery. Closes 17:00."
      },
      "price": {
-      "zh": "免費，需預約定時入館票",
-      "en": "Free; timed-entry ticket required"
+      "zh": "免費；12/29 09:00 搶當日票",
+      "en": "Free; same-day ticket released 09:00 on 12/29"
      },
      "places": [
       "loc"
@@ -1153,7 +1186,26 @@ window.TRIP = {
      ]
     },
     {
-     "time": "15:15–16:00",
+     "time": {
+      "zh": "14:00–15:00 期間",
+      "en": "Between 14:00 and 15:00"
+     },
+     "type": "maps",
+     "art": "maps",
+     "title": {
+      "zh": "Main Reading Room 五分鐘入內參觀",
+      "en": "Main Reading Room: 5-minute visit"
+     },
+     "desc": {
+      "zh": "14:00–15:00 之間可入內參觀主閱覽室約五分鐘；保持安靜，不打擾讀者。",
+      "en": "Between 14:00 and 15:00 visitors can step into the Main Reading Room for about five minutes; keep quiet and don't disturb readers."
+     },
+     "places": [
+      "loc"
+     ]
+    },
+    {
+     "time": "16:00–16:45",
      "type": "transit",
      "art": "bus",
      "title": {
@@ -1433,7 +1485,7 @@ window.TRIP = {
     "zh": "非裔美國歷史與 Hamilton",
     "en": "African American history and Hamilton"
    },
-   "stay": "istreet",
+   "stay": "stay-dc",
    "items": [
     {
      "time": "08:00–09:30",
@@ -1447,7 +1499,7 @@ window.TRIP = {
       "zh": "D40 南行至 Constitution Ave，向西步行。",
       "en": "Bus D40 southbound to Constitution Ave, then walk west."
      },
-     "from": "istreet",
+     "from": "stay-dc",
      "to": "nmaahc",
      "mode": "bus"
     },
@@ -1740,7 +1792,7 @@ window.TRIP = {
     "zh": "探險、地圖與白宮",
     "en": "Exploration, maps and the White House"
    },
-   "stay": "istreet",
+   "stay": "stay-dc",
    "items": [
     {
      "time": {
@@ -1757,7 +1809,7 @@ window.TRIP = {
       "zh": "D60／D6X 候選往 16th & M St。",
       "en": "Bus D60 / D6X (tentative) to 16th & M St."
      },
-     "from": "istreet",
+     "from": "stay-dc",
      "to": "natgeo",
      "mode": "bus"
     },
@@ -1877,7 +1929,7 @@ window.TRIP = {
      ]
     },
     {
-     "time": "16:00–18:00",
+     "time": "16:00–17:00",
      "type": "transit",
      "art": "bus",
      "title": {
@@ -1885,12 +1937,29 @@ window.TRIP = {
       "en": "Back to the lodging"
      },
      "desc": {
-      "zh": "地面公車，Safeway 補貨；七日券最後一天（若 12/25 啟用）。",
-      "en": "Bus; restock at Safeway. Last day of the 7-day pass (if started 12/25)."
+      "zh": "地面公車回 Chinatown。SmarTrip 七日券到期日依首次使用日而定（12/25 首用則今天是最後一天）。",
+      "en": "Surface bus back to Chinatown. The 7-day pass ends based on its first use (first used 12/25 → today is the last day)."
      },
      "from": "peoples",
-     "to": "istreet",
+     "to": "stay-dc",
      "mode": "bus"
+    },
+    {
+     "time": "17:00–18:00",
+     "type": "food",
+     "art": "cafe",
+     "title": {
+      "zh": "只採買換城所需食品",
+      "en": "Buy only what the travel day needs"
+     },
+     "desc": {
+      "zh": "Safeway（490 L St NW）只買 1/1 火車便餐與翌日早餐：水果、無鹽堅果、即食蛋白質。冷藏品今晚吃完，不大量採買；不去跨年人潮。",
+      "en": "Safeway (490 L St NW): only the 1/1 train meal and breakfast — fruit, unsalted nuts, ready-to-eat protein. Finish perishables tonight; no big shop, no New Year's Eve crowds."
+     },
+     "price": {
+      "zh": "約 $10–20",
+      "en": "About $10–20"
+     }
     }
    ],
    "guide": [
@@ -2070,10 +2139,13 @@ window.TRIP = {
     "zh": "元旦前往費城，晚上看 Tommy",
     "en": "New Year's Day to Philadelphia; Tommy at night"
    },
-   "stay": "apple",
+   "stay": "stay-phl",
    "items": [
     {
-     "time": "10:30–11:30",
+     "time": {
+      "zh": "約 10:30–11:30",
+      "en": "Approx. 10:30–11:30"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -2081,15 +2153,18 @@ window.TRIP = {
       "en": "To Washington Union Station"
      },
      "desc": {
-      "zh": "D20 東行候選，七日券到期另付；11:30 前後抵站。",
-      "en": "Bus D20 eastbound (tentative); 7-day pass expired, pay per ride. Arrive around 11:30."
+      "zh": "D20 東行候選；七日券若已到期（依首次使用日）需另付 $2.25；11:30 前後抵站。",
+      "en": "D20 eastbound; if the 7-day pass has expired (depends on first use), pay $2.25. Arrive around 11:30."
      },
-     "from": "istreet",
+     "from": "stay-dc",
      "to": "union_dc",
      "mode": "bus"
     },
     {
-     "time": "12:00–14:00",
+     "time": {
+      "zh": "約 12:00–14:00",
+      "en": "Approx. 12:00–14:00"
+     },
      "type": "transit",
      "art": "train",
      "title": {
@@ -2117,17 +2192,32 @@ window.TRIP = {
      ]
     },
     {
-     "time": "14:00–15:30",
+     "time": {
+      "zh": "約 14:00–15:30",
+      "en": "Approx. 14:00–15:30"
+     },
      "type": "transit",
      "art": "bus",
-     "title": "30th Street → Old City",
+     "title": {
+      "zh": "30th Street → Old City（叫車）",
+      "en": "30th Street → Old City (ride)"
+     },
      "desc": {
-      "zh": "SEPTA 21 東行候選；元旦遊行改道或行李不便叫車。",
-      "en": "SEPTA 21 eastbound (tentative); take a ride if the Mummers Parade detours buses or luggage is heavy."
+      "zh": "確定事件：元旦 Mummers Parade 9:00–19:00 在 Broad St（City Hall 至 Washington Ave）遊行，跨 Broad St 的公車（含 21）會改道。直接叫車，避開 Broad St；出發前查 SEPTA 改道公告。",
+      "en": "Confirmed: the New Year's Day Mummers Parade runs 9:00–19:00 on Broad St (City Hall to Washington Ave), so buses crossing Broad St (including the 21) detour. Take a ride and avoid Broad St; check SEPTA detour notices before leaving."
      },
      "from": "30th",
-     "to": "apple",
-     "mode": "bus"
+     "to": "stay-phl",
+     "mode": "car",
+     "links": [
+      {
+       "label": {
+        "zh": "SEPTA 改道",
+        "en": "SEPTA detours"
+       },
+       "url": "https://www.septa.org/alerts/"
+      }
+     ]
     },
     {
      "time": {
@@ -2148,17 +2238,20 @@ window.TRIP = {
       "booked"
      ],
      "places": [
-      "apple"
+      "stay-phl"
      ]
     },
     {
-     "time": "17:00–18:30",
+     "time": {
+      "zh": "約 17:00–18:00",
+      "en": "Approx. 17:00–18:00"
+     },
      "type": "food",
      "art": "restaurant",
      "title": "Heng Feng / Vietnam Restaurant",
      "desc": {
-      "zh": "紅燒牛肉麵、烤雞米粉或河粉，加青菜。依元旦營業；要看 Tommy 就 18:30 前吃完。",
-      "en": "Braised beef noodle soup, grilled chicken vermicelli or pho, plus greens. Check New Year's hours; finish by 18:30 if seeing Tommy."
+      "zh": "紅燒牛肉麵、烤雞米粉或河粉，加青菜。依元旦營業；要看 Tommy 就約 18:00 前吃完。",
+      "en": "Braised beef noodles, grilled-chicken vermicelli or pho, with greens. Check New Year's hours; finish by approx. 18:00 for Tommy."
      },
      "price": {
       "zh": "約 $13–23",
@@ -2180,13 +2273,16 @@ window.TRIP = {
      ]
     },
     {
-     "time": "18:30",
+     "time": {
+      "zh": "約 18:00–18:30",
+      "en": "Approx. 18:00–18:30"
+     },
      "type": "transit",
      "art": "walk",
      "title": "Chinatown → Film Society Center",
      "desc": {
-      "zh": "步行約 15 分鐘到 1412 Chestnut St。",
-      "en": "About a 15-minute walk to 1412 Chestnut St."
+      "zh": "步行約 15 分鐘到 1412 Chestnut St（Broad St 西側）。遊行預計 19:00 才結束，過 Broad St 可能要繞到開放路口，所以提早出發。",
+      "en": "About 15 minutes on foot to 1412 Chestnut St, west of Broad St. The parade runs until about 19:00, so crossing Broad may need a detour to an open crossing — leave early."
      },
      "from": "vietnamrest",
      "to": "pfscenter",
@@ -2247,7 +2343,7 @@ window.TRIP = {
       "en": "About a 25-minute walk or a ride; take a ride if late or snowy."
      },
      "from": "pfscenter",
-     "to": "apple",
+     "to": "stay-phl",
      "mode": "bus",
      "tags": [
       "optional"
@@ -2269,7 +2365,7 @@ window.TRIP = {
     "zh": "向日葵、杜象、圓舞曲與冰雪奇緣",
     "en": "Sunflowers, Duchamp, waltzes and Frozen"
    },
-   "stay": "apple",
+   "stay": "stay-phl",
    "items": [
     {
      "time": "09:15–09:50",
@@ -2283,7 +2379,7 @@ window.TRIP = {
       "zh": "SEPTA 48（38 候選），West Entrance 入場。",
       "en": "SEPTA 48 (38 as backup); enter at the West Entrance."
      },
-     "from": "apple",
+     "from": "stay-phl",
      "to": "pma",
      "mode": "bus"
     },
@@ -2324,7 +2420,23 @@ window.TRIP = {
      ]
     },
     {
-     "time": "13:00–13:25",
+     "time": "13:00–13:20",
+     "type": "transit",
+     "art": "bus",
+     "title": {
+      "zh": "PMA → Kimmel Center（叫車）",
+      "en": "PMA → Kimmel Center (ride)"
+     },
+     "desc": {
+      "zh": "12:50 先在 App 叫車到 West Entrance，13:00 導覽一結束就上車，約 15 分鐘。",
+      "en": "Book the ride to the West Entrance at 12:50 and leave as soon as the tour ends at 13:00; about 15 minutes."
+     },
+     "from": "pma",
+     "to": "marian",
+     "mode": "car"
+    },
+    {
+     "time": "13:20–13:45",
      "type": "food",
      "art": "cafe",
      "title": {
@@ -2332,24 +2444,11 @@ window.TRIP = {
       "en": "Packed lunch"
      },
      "desc": {
-      "zh": "攜帶簡單乾糧，出館後在館外或搭車途中吃，省下排隊時間。",
-      "en": "Bring a simple packed lunch; eat outside the museum or on the way to save time."
+      "zh": "在 Kimmel Center 大廳吃自備乾糧，13:50 前入座。",
+      "en": "Eat a packed snack in the Kimmel Center lobby; be seated by 13:50."
      },
      "places": [],
      "links": []
-    },
-    {
-     "time": "13:25–13:50",
-     "type": "transit",
-     "art": "bus",
-     "title": "PMA → Kimmel Center",
-     "desc": {
-      "zh": "叫車約 10–15 分鐘（或 SEPTA 公車），13:50 前入場。",
-      "en": "About 10–15 minutes by ride (or SEPTA bus); be seated by 13:50."
-     },
-     "from": "pma",
-     "to": "marian",
-     "mode": "bus"
     },
     {
      "time": "14:00–15:50",
@@ -2388,26 +2487,58 @@ window.TRIP = {
      ]
     },
     {
-     "time": "15:50–16:20",
+     "time": "15:50–16:45",
      "type": "transit",
      "art": "walk",
-     "title": "Kimmel Center → Washington Square West",
+     "title": "Kimmel Center → Walnut Street Theatre",
      "desc": {
-      "zh": "步行約 15 分鐘，晚餐前可在 Washington Square 散步。",
-      "en": "About a 15-minute walk; stroll around Washington Square before dinner."
+      "zh": "步行約 10 分鐘，中途可在 Washington Square 散步休息；16:45 到劇院票口。",
+      "en": "About 10 minutes on foot, with time for a walk around Washington Square; reach the box office by 16:45."
      },
      "from": "marian",
-     "to": "bucadoro",
+     "to": "walnut",
      "mode": "walk"
     },
     {
-     "time": "17:00–18:30",
+     "time": "16:45–17:05",
+     "type": "stage",
+     "art": "stage",
+     "title": {
+      "zh": "Frozen Rush（Walnut Street Theatre 票口）",
+      "en": "Frozen rush (Walnut Street Theatre box office)"
+     },
+     "desc": {
+      "zh": "僅在尚未買票時處理：17:00 起查 RUSH $40，可在票口或線上輸入 Unlock Code RUSH 購買，依餘票。若已拿到 DAY／Under 40／一般票，跳過此項；拿票後再去吃飯。",
+      "en": "Only if still without tickets: from 17:00, check $40 RUSH at the box office or online using Unlock Code RUSH, subject to availability. Skip if DAY, Under 40 or regular tickets are already secured; then go to dinner."
+     },
+     "price": {
+      "zh": "RUSH $40／DAY $55",
+      "en": "Rush $40 / DAY $55"
+     },
+     "places": [
+      "walnut"
+     ],
+     "tags": [
+      "optional"
+     ],
+     "links": [
+      {
+       "label": {
+        "zh": "折扣",
+        "en": "Discounts"
+       },
+       "url": "https://www.walnutstreettheatre.org/visit/discounts.php"
+      }
+     ]
+    },
+    {
+     "time": "17:10–18:30",
      "type": "food",
      "art": "restaurant",
      "title": "Buca D'oro Ristorante",
      "desc": {
-      "zh": "711 Locust St，義大利菜，週六 17:00 開始供應晚餐，建議訂位。走路約 5 分鐘到 Walnut Street Theatre；飯前可先查 Frozen Rush。",
-      "en": "711 Locust St, Italian; Saturday dinner from 17:00; booking recommended. About a 5-minute walk to Walnut Street Theatre; check Frozen rush before dinner."
+      "zh": "711 Locust St，從劇院步行約 3 分鐘。義大利菜，週六 17:00 開始供應晚餐，建議訂位。18:30 結帳。",
+      "en": "711 Locust St, about 3 minutes from the theatre. Italian; dinner from 17:00 on Saturdays, booking advised. Pay by 18:30."
      },
      "price": {
       "zh": "約 $30 以下（OpenTable 價位）",
@@ -2668,7 +2799,7 @@ window.TRIP = {
     "zh": "巴恩斯收藏與節奏劇場",
     "en": "The Barnes collection and STOMP"
    },
-   "stay": "apple",
+   "stay": "stay-phl",
    "items": [
     {
      "time": "09:15–10:00",
@@ -2682,7 +2813,7 @@ window.TRIP = {
       "zh": "SEPTA 48 候選，2025 Benjamin Franklin Parkway。",
       "en": "SEPTA 48 (tentative) to 2025 Benjamin Franklin Parkway."
      },
-     "from": "apple",
+     "from": "stay-phl",
      "to": "barnes",
      "mode": "bus"
     },
@@ -2879,8 +3010,8 @@ window.TRIP = {
       "en": "Room 2 (per older official guide; check on entry)"
      },
      "note": {
-      "zh": "花紋背景、制服藍色與面部筆觸，對照 1/2 PMA 的 Roulin 家族肖像。",
-      "en": "Patterned background, blue uniform and brushwork in the face; compare with the Roulin portraits at PMA."
+      "zh": "花紋背景、制服藍色與面部筆觸，看梵谷怎麼用裝飾背景襯托人物。",
+      "en": "Patterned background, uniform blue and facial brushwork: how decoration frames the sitter."
      },
      "star": true,
      "wiki": "https://en.wikipedia.org/wiki/The_Roulin_Family",
@@ -2999,40 +3130,62 @@ window.TRIP = {
     "zh": "美國建國史，夜抵百老匯",
     "en": "Founding history, then Broadway at night"
    },
-   "stay": "hinyc",
+   "stay": "stay-nyc",
    "items": [
     {
-     "time": "09:00–11:30",
+     "time": {
+      "zh": "約 09:00–11:00",
+      "en": "Approx. 09:00–11:00"
+     },
      "type": "history",
      "art": "history",
      "title": "Liberty Bell + Independence Hall",
      "desc": {
-      "zh": "自由鐘、議事廳與建國歷史。冬季免票開放，仍需安檢。",
-      "en": "The Liberty Bell, Assembly Room and founding history. No timed tickets in winter, but there is security."
+      "zh": "Liberty Bell 免票，安檢後自由參觀。Independence Hall 在 1–2 月（假日週末除外）不需定時票，但不能自行參觀：由 NPS 導覽員帶隊，每 30 分鐘一梯、先到先進；至少提前 30 分鐘到 5th St（Chestnut 與 Walnut 之間）安檢入口。2027 年的冬季規則出發前再查 NPS。",
+      "en": "The Liberty Bell needs no ticket; walk in after security. Independence Hall needs no timed ticket in January–February (except holiday weekends) but is not self-guided: NPS rangers lead tours every 30 minutes, first come first served. Be at the 5th St security entrance (between Chestnut and Walnut) at least 30 minutes early. Check NPS for the 2027 winter rules before you go."
      },
      "price": {
-      "zh": "免費免票，先到先進",
-      "en": "Free, first come first served"
+      "zh": "免費；冬季不需定時票",
+      "en": "Free; no timed ticket in winter"
      },
      "places": [
       "liberty"
      ],
      "links": [
       {
-       "label": "NPS",
-       "url": "https://www.nps.gov/inde/planyourvisit/hours.htm"
-      },
-      {
        "label": {
-        "zh": "入場公告",
-        "en": "Entry notice"
+        "zh": "NPS 參觀資訊",
+        "en": "NPS visitor info"
        },
-       "url": "https://www.recreation.gov/ticket/facility/234639"
+       "url": "https://www.nps.gov/inde/planyourvisit/independencehalltickets.htm"
       }
      ]
     },
     {
-     "time": "12:00–13:00",
+     "time": {
+      "zh": "約 11:00–11:30",
+      "en": "Approx. 11:00–11:30"
+     },
+     "type": "food",
+     "art": "cafe",
+     "title": {
+      "zh": "Old City 午餐",
+      "en": "Lunch in Old City"
+     },
+     "desc": {
+      "zh": "吃自備便餐（雞肉蔬菜或豆類），或在 Independence Visitor Center 附近買三明治／沙拉；不遠走。",
+      "en": "A packed lunch (chicken and veg or beans), or a sandwich/salad near the Independence Visitor Center; stay close."
+     },
+     "price": {
+      "zh": "自備；外買約 $10–18",
+      "en": "Packed; bought about $10–18"
+     }
+    },
+    {
+     "time": {
+      "zh": "約 12:00–13:00",
+      "en": "Approx. 12:00–13:00"
+     },
      "type": "transit",
      "art": "bus",
      "title": "Old City → 30th Street Station",
@@ -3045,7 +3198,10 @@ window.TRIP = {
      "mode": "bus"
     },
     {
-     "time": "13:30–15:00",
+     "time": {
+      "zh": "約 13:30–15:00",
+      "en": "Approx. 13:30–15:00"
+     },
      "type": "transit",
      "art": "train",
      "title": {
@@ -3073,7 +3229,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "15:00–16:30",
+     "time": {
+      "zh": "約 15:00–16:30",
+      "en": "Approx. 15:00–16:30"
+     },
      "type": "transit",
      "art": "bus",
      "title": "Moynihan → Upper West Side",
@@ -3082,7 +3241,7 @@ window.TRIP = {
       "en": "M11 northbound (tentative) to the Upper West Side; check in. Ride if rushing to the show."
      },
      "from": "moynihan",
-     "to": "hinyc",
+     "to": "stay-nyc",
      "mode": "bus"
     },
     {
@@ -3104,21 +3263,47 @@ window.TRIP = {
       "booked"
      ],
      "places": [
-      "hinyc"
+      "stay-nyc"
      ]
     },
     {
-     "time": "17:30–18:30",
+     "time": "17:00–17:30",
      "type": "transit",
      "art": "bus",
      "title": "Upper West Side → Broadway",
      "desc": {
-      "zh": "有 Gatsby 票才前往；18:30 前報到。",
-      "en": "Only with Gatsby tickets; check in by 18:30."
+      "zh": "有 Gatsby 票才前往：先到 8th Ave 吃晚餐，再步行到劇院。",
+      "en": "Only if you have Gatsby tickets: dinner on 8th Ave first, then walk to the theatre."
      },
-     "from": "hinyc",
+     "from": "stay-nyc",
      "to": "broadwaytheatre",
      "mode": "bus"
+    },
+    {
+     "time": {
+      "zh": "約 17:30–18:00",
+      "en": "Approx. 17:30–18:00"
+     },
+     "type": "food",
+     "art": "cafe",
+     "title": "Emperor Dumpling",
+     "desc": {
+      "zh": "688 8th Ave，台式牛肉麵 $17.95，加青菜；有 Gatsby 票才去，時間不夠改外帶。沒劇票則到 Trader Joe's（670 Columbus Ave）少量採買，回住處煮。",
+      "en": "688 8th Ave: Taiwanese beef noodle soup $17.95, add greens. Only with Gatsby tickets; take out if short on time. No tickets: a small Trader Joe's shop (670 Columbus Ave) and cook."
+     },
+     "price": {
+      "zh": "約 $18–22",
+      "en": "About $18–22"
+     },
+     "links": [
+      {
+       "label": {
+        "zh": "菜單",
+        "en": "Menu"
+       },
+       "url": "https://www.nydumpling.com/menu?category=soup-noodles"
+      }
+     ]
     },
     {
      "time": "19:00–21:30",
@@ -3129,8 +3314,8 @@ window.TRIP = {
       "en": "The Great Gatsby"
      },
      "desc": {
-      "zh": "爵士年代的華麗舞台。",
-      "en": "A lavish Jazz Age staging."
+      "zh": "爵士年代的華麗舞台。Telecharge 是官方一般票售票平台；1/3 報名 Lottery，1/4 票口 Rush $40／學生 $25，依餘票。",
+      "en": "A lavish Jazz Age staging. Telecharge sells official regular tickets; enter the lottery on 1/3, or ask about box-office rush on 1/4 ($40 / student $25), subject to availability."
      },
      "price": "Lottery $45 / Rush $40",
      "places": [
@@ -3214,7 +3399,7 @@ window.TRIP = {
     "zh": "大都會的歐洲大師、Hot Jazz 與機器人愛情",
     "en": "European masters at the Met, hot jazz and a robot love story"
    },
-   "stay": "hinyc",
+   "stay": "stay-nyc",
    "items": [
     {
      "time": "08:00–10:00",
@@ -3228,7 +3413,7 @@ window.TRIP = {
       "zh": "M7 南行 → W86th 轉 M86-SBS 東行。",
       "en": "M7 southbound → transfer at W 86th to M86-SBS eastbound."
      },
-     "from": "hinyc",
+     "from": "stay-nyc",
      "to": "met",
      "mode": "bus"
     },
@@ -3326,8 +3511,8 @@ window.TRIP = {
       "en": "Vince Giordano & the Nighthawks at Birdland"
      },
      "desc": {
-      "zh": "重現 1920–30 年代 Hot Jazz 的樂團，用老樂譜與當年樂器演奏，常為《大西洋帝國》等影視配樂。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。",
-      "en": "A band recreating 1920s–30s hot jazz from period arrangements on period instruments, heard on Boardwalk Empire and more. Doors 16:30; dinner inside ($20 food/drink minimum per person per set)."
+      "zh": "重現 1920–30 年代 Hot Jazz 的樂團，用老樂譜與當年樂器演奏。條件式安排，不和劇票同時預購：1/4 15:00 Maybe Happy Ending 開獎後再買。有劇票 → 看 17:30 場、18:45 離場；沒劇票 → 1/5 查 Rush，仍沒票就改看 20:30 場。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。",
+      "en": "A band recreating 1920s–30s hot jazz from period arrangements and instruments. Conditional — not bought together with theatre tickets: buy after the Maybe Happy Ending drawing (1/4 15:00). With theatre tickets → the 17:30 set, leave 18:45; without → try rush on 1/5, else switch to the 20:30 set. Doors 16:30; dinner inside ($20 food/drink minimum per person per set)."
      },
      "price": {
       "zh": "約 $25–46",
@@ -3368,10 +3553,13 @@ window.TRIP = {
      "art": "stage",
      "title": "Maybe Happy Ending",
      "desc": {
-      "zh": "兩位機器人的細膩故事。",
-      "en": "A tender story of two robots."
+      "zh": "兩位機器人的細膩故事。抽籤：1/4 00:00–15:00（Telecharge），10:00、15:00 開獎；未中則 1/5 查 Digital Rush。",
+      "en": "A tender story of two robots. Lottery: 1/4 00:00–15:00 (Telecharge), drawings 10:00 and 15:00; if you lose, try Digital Rush on 1/5."
      },
-     "price": "Lottery $20.64 / Rush $49",
+     "price": {
+      "zh": "Lottery 約 $45–59／Rush $49",
+      "en": "Lottery about $45–59 / Rush $49"
+     },
      "places": [
       "belasco"
      ],
@@ -3627,7 +3815,7 @@ window.TRIP = {
     "zh": "星夜、現代藝術、Louis Armstrong 與 MJ",
     "en": "The Starry Night, modern art, Louis Armstrong and MJ"
    },
-   "stay": "hinyc",
+   "stay": "stay-nyc",
    "items": [
     {
      "time": "09:00–10:30",
@@ -3641,7 +3829,7 @@ window.TRIP = {
       "zh": "M7／M104 南行至 Midtown，再步行至 W53rd St。",
       "en": "M7 / M104 southbound to Midtown, then walk to W 53rd St."
      },
-     "from": "hinyc",
+     "from": "stay-nyc",
      "to": "moma",
      "mode": "bus"
     },
@@ -3737,8 +3925,8 @@ window.TRIP = {
       "en": "David Ostwald's Louis Armstrong Eternity Band at Birdland"
      },
      "desc": {
-      "zh": "Birdland 每週三的長青傳統爵士場：小型樂團演奏 Louis Armstrong 曲目，小號、長號、單簧管、鋼琴、班卓與低音號集體即興。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。",
-      "en": "Birdland's long-running Wednesday trad-jazz set: a small band playing Louis Armstrong's repertoire, trumpet, trombone, clarinet, piano, banjo and tuba improvising together. Doors 16:30; dinner inside ($20 food/drink minimum per person per set)."
+      "zh": "Birdland 每週三的長青傳統爵士場：小型樂團演奏 Louis Armstrong 曲目，小號、長號、單簧管、鋼琴、班卓與低音號集體即興。條件式安排：1/5 15:00 MJ 抽籤結束、結果出來後再買。有 MJ 票 → 看 17:30 場、18:45 離場；沒票 → 可聽完整場（本日只有 17:30 場），晚上查 TKTS 或自由。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。",
+      "en": "Birdland's long-running Wednesday trad-jazz set: a small band playing Louis Armstrong repertoire, with trumpet, trombone, clarinet, piano, banjo and tuba improvising together. Conditional: buy after the MJ lottery closes on 1/5 15:00. With MJ tickets → the 17:30 set, leave 18:45; without → stay for the whole set (only a 17:30 set today), then TKTS or a free evening. Doors 16:30; dinner inside ($20 food/drink minimum per person per set)."
      },
      "price": {
       "zh": "約 $35–46",
@@ -3779,8 +3967,8 @@ window.TRIP = {
      "art": "stage",
      "title": "MJ The Musical",
      "desc": {
-      "zh": "Michael Jackson 的舞蹈、音樂與製作幕後。",
-      "en": "Michael Jackson's dance, music and the making of his work."
+      "zh": "Michael Jackson 的舞蹈、音樂與製作幕後。抽籤：1/5 09:00–15:00（Broadway Direct），中籤 60 分鐘內付款。",
+      "en": "Michael Jackson's dance, music and the making of an album. Lottery: 1/5 09:00–15:00 (Broadway Direct); winners pay within 60 minutes."
      },
      "price": {
       "zh": "Lottery 約 $49，以平台為準",
@@ -4006,10 +4194,10 @@ window.TRIP = {
     "zh": "移民公寓、紐奧良爵士與魔法",
     "en": "Tenement homes, New Orleans jazz and magic"
    },
-   "stay": "hinyc",
+   "stay": "stay-nyc",
    "items": [
     {
-     "time": "08:00–10:45",
+     "time": "09:30–10:45",
      "type": "transit",
      "art": "bus",
      "title": {
@@ -4017,8 +4205,8 @@ window.TRIP = {
       "en": "Breakfast / Harry Potter rush backup"
      },
      "desc": {
-      "zh": "若 Harry Potter 抽籤未中，10:00 到 Lyric Theatre 票口查 Rush；否則上午在住處休息。",
-      "en": "If you lost the Harry Potter lottery, check rush at the Lyric Theatre box office at 10:00; otherwise a slow morning."
+      "zh": "若 Friday Forty 沒中：09:30 到 Lyric Theatre 票口排 Rush（10:00 開賣）。最晚 10:45 放棄，改搭公車往下城；若改叫車，最後底線是 11:15。有票則上午在住處休息，10:45 出發。",
+      "en": "If Friday Forty didn't win: queue for rush at the Lyric Theatre box office from 09:30 (sales 10:00). Give up by 10:45 at the latest and take the bus downtown; by ride-hail, the hard cutoff is 11:15. With tickets, relax in the morning and leave at 10:45."
      },
      "places": [
       "lyric"
@@ -4036,7 +4224,7 @@ window.TRIP = {
       "zh": "地面公車往 Lower East Side（約 60–80 分鐘，依 Transit app），或叫車；12:15 前到 103 Orchard St 報到。",
       "en": "Surface buses to the Lower East Side (about 60–80 min; check a transit app) or a ride; check in at 103 Orchard St by 12:15."
      },
-     "from": "hinyc",
+     "from": "stay-nyc",
      "to": "tenement",
      "mode": "bus"
     },
@@ -4156,8 +4344,8 @@ window.TRIP = {
       "en": "The High Society New Orleans Jazz Band at Birdland"
      },
      "desc": {
-      "zh": "傳統紐奧良爵士小樂團，小號、長號、單簧管與節奏組集體即興，各自輪流獨奏。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）；18:40 離場趕哈利波特。",
-      "en": "A traditional New Orleans small band: trumpet, trombone, clarinet and rhythm section improvising together, each taking solos. Doors 16:30; dinner inside ($20 food/drink minimum per person per set); leave at 18:40 for Harry Potter."
+      "zh": "傳統紐奧良爵士小樂團，小號、長號、單簧管與節奏組集體即興，各自輪流獨奏。條件式安排：Friday Forty（1/1）或當日 Rush 結果確定後再買。有劇票 → 看 17:30 場、18:40 離場；沒劇票 → 改看 20:30 場（或兩場都留）。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。",
+      "en": "A traditional New Orleans small band: trumpet, trombone, clarinet and rhythm section improvising together, each taking solos. Conditional: buy once Friday Forty (1/1) or same-day rush is settled. With theatre tickets → the 17:30 set, leave 18:40; without → the 20:30 set (or stay for both). Doors 16:30; dinner inside ($20 food/drink minimum per person per set)."
      },
      "price": {
       "zh": "約 $35–46",
@@ -4195,8 +4383,8 @@ window.TRIP = {
      "art": "stage",
      "title": "Harry Potter and the Cursed Child",
      "desc": {
-      "zh": "舞台魔術與沉浸式劇場。",
-      "en": "Stage magic and immersive theater."
+      "zh": "舞台魔術與沉浸式劇場。Friday Forty：12/28（一）00:01 起報名，1/1（五）13:00 截止，13:00–17:00 通知中籤；未中則 1/7 10:00 票口 Rush。",
+      "en": "Stage magic and immersive theater. Friday Forty: enter from Mon 12/28 00:01 until Fri 1/1 13:00; winners notified 13:00–17:00. Otherwise, box-office rush at 10:00 on 1/7."
      },
      "price": {
       "zh": "Lottery $40 / Rush 約 $49",
@@ -4296,7 +4484,7 @@ window.TRIP = {
     "zh": "圖書館、龍蝦與諜報喜劇",
     "en": "Libraries, lobster and a spy comedy"
    },
-   "stay": "hinyc",
+   "stay": "stay-nyc",
    "items": [
     {
      "time": "08:00–10:00",
@@ -4307,15 +4495,15 @@ window.TRIP = {
       "en": "To NYPL / Midtown"
      },
      "desc": {
-      "zh": "M7／M104；未中 Operation Mincemeat 可先查 Golden Theatre Rush。",
-      "en": "M7 / M104; if you lost the Operation Mincemeat lottery, check rush at the Golden Theatre first."
+      "zh": "M7／M104 前往 Midtown；若查 Golden Theatre Rush，先到劇院，再步行至 NYPL，主閱覽室參觀會縮短。",
+      "en": "M7 / M104 to Midtown; for Golden Theatre rush, visit the theatre first, then walk to NYPL. The reading-room visit will be shorter."
      },
-     "from": "hinyc",
+     "from": "stay-nyc",
      "to": "nypl",
      "mode": "bus"
     },
     {
-     "time": "10:00–15:00",
+     "time": "10:00–14:30",
      "type": "maps",
      "art": "maps",
      "title": {
@@ -4323,8 +4511,8 @@ window.TRIP = {
       "en": "New York Public Library"
      },
      "desc": {
-      "zh": "Astor Hall、McGraw Rotunda、Treasures、Rose Main Reading Room（依規則）。",
-      "en": "Astor Hall, McGraw Rotunda, Treasures, Rose Main Reading Room (per rules)."
+      "zh": "Rose Main Reading Room 開放參觀時段 → Map Division → Astor Hall、McGraw Rotunda、Treasures。",
+      "en": "Rose Main Reading Room open hour → Map Division → Astor Hall, McGraw Rotunda, Treasures."
      },
      "price": {
       "zh": "免費；部分導覽須預約",
@@ -4344,7 +4532,57 @@ window.TRIP = {
      ]
     },
     {
-     "time": "12:30–13:00",
+     "time": "10:00–11:00",
+     "type": "maps",
+     "art": "maps",
+     "title": {
+      "zh": "Rose Main Reading Room 開放參觀時段",
+      "en": "Rose Main Reading Room open hour"
+     },
+     "desc": {
+      "zh": "三樓主閱覽室平時供研究與自習，訪客可在 10:00–11:00 的開放時段進入參觀（以 NYPL 當日公告為準）。保持安靜，不打擾讀者。",
+      "en": "The 3rd-floor reading room is for research and study; visitors can view it during the 10:00–11:00 open hour (check NYPL that day). Keep quiet and don't disturb readers."
+     },
+     "places": [
+      "nypl"
+     ],
+     "links": [
+      {
+       "label": {
+        "zh": "NYPL 參觀",
+        "en": "Visit NYPL"
+       },
+       "url": "https://www.nypl.org/locations/schwarzman"
+      }
+     ]
+    },
+    {
+     "time": "11:00–12:00",
+     "type": "maps",
+     "art": "maps",
+     "title": {
+      "zh": "NYPL Map Division（Room 117）",
+      "en": "NYPL Map Division (Room 117)"
+     },
+     "desc": {
+      "zh": "一樓 Room 117 地圖部。各頁面列出的開放時間不一致，出發前查 NYPL 官網；可現場預約當日時段，建議先 email maps@nypl.org 預約，詢問能看哪些公開館藏。",
+      "en": "Map Division, Room 117, 1st floor. Listed hours differ between pages, so check NYPL before going; same-day appointments are possible in person, but email maps@nypl.org ahead to book and ask what can be shown."
+     },
+     "places": [
+      "nypl"
+     ],
+     "links": [
+      {
+       "label": {
+        "zh": "Map Division",
+        "en": "Map Division"
+       },
+       "url": "https://www.nypl.org/locations/divisions/map-division"
+      }
+     ]
+    },
+    {
+     "time": "12:00–12:20",
      "type": "food",
      "art": "cafe",
      "title": {
@@ -4352,20 +4590,20 @@ window.TRIP = {
       "en": "Packed lunch"
      },
      "desc": {
-      "zh": "攜帶簡單乾糧，在館外或 Bryant Park 吃，省下時間。",
-      "en": "Bring a simple packed lunch; eat outside or in Bryant Park to save time."
+      "zh": "簡單墊胃即可，午餐在 14:30 吃龍蝦。",
+      "en": "Just a light snack; lunch is lobster at 14:30."
      },
      "places": [],
      "links": []
     },
     {
-     "time": "15:00–16:45",
+     "time": "14:30–16:30",
      "type": "food",
      "art": "lobster",
      "title": "Burger & Lobster Bryant Park",
      "desc": {
-      "zh": "Bryant Park 旁，從圖書館步行約 2 分鐘。整隻龍蝦或龍蝦堡，預留約 1 小時 45 分；建議事先訂位。",
-      "en": "By Bryant Park, about a 2-minute walk from the library. Whole lobster or a lobster roll; allow about 1 h 45 min. Booking recommended."
+      "zh": "Bryant Park 旁，從圖書館步行約 2 分鐘。單人點餐先詢問能否單點半隻清蒸／烤龍蝦，以及當日價格；現行官網菜單未列半隻，不能保證供應。替代方案：龍蝦堡 $40，請店家少放或另放薯條。完整保留兩小時（含候位、點餐、上菜、結帳）；建議事先訂位。",
+      "en": "By Bryant Park, about 2 minutes from the library. For one person, ask whether half a steamed/grilled lobster can be ordered on its own and confirm the price; the current official menu does not list it, so availability is unconfirmed. Alternative: a $40 lobster roll, asking for fewer fries or fries on the side. Allow two hours including queuing, ordering and paying; booking advised."
      },
      "price": {
       "zh": "整隻 $50／堡 $40，未含稅小費",
@@ -4381,11 +4619,18 @@ window.TRIP = {
         "en": "Site, menu & booking"
        },
        "url": "https://www.burgerandlobster.com/"
+      },
+      {
+       "label": {
+        "zh": "當前菜單",
+        "en": "Current menu"
+       },
+       "url": "https://www.burgerandlobster.com/locations/new-york/bryant-park/menu"
       }
      ]
     },
     {
-     "time": "16:45–17:00",
+     "time": "16:30–16:50",
      "type": "transit",
      "art": "walk",
      "title": "Burger & Lobster → Morgan Library",
@@ -4625,10 +4870,30 @@ window.TRIP = {
     "zh": "搭車前往波士頓",
     "en": "By train to Boston"
    },
-   "stay": "hiboston",
+   "stay": "stay-bos",
    "items": [
     {
-     "time": "12:00–13:00",
+     "time": "10:30–11:30",
+     "type": "food",
+     "art": "cafe",
+     "title": {
+      "zh": "採買火車便餐、簡單午餐",
+      "en": "Buy the train meal; light lunch"
+     },
+     "desc": {
+      "zh": "Trader Joe's（670 Columbus Ave）：水果、無鹽堅果、無糖優格、即食雞肉沙拉或飯糰，帶上車吃；11:00 前後簡單午餐。",
+      "en": "Trader Joe's (670 Columbus Ave): fruit, unsalted nuts, plain yogurt, ready chicken salad or rice balls for the train; a light lunch around 11:00."
+     },
+     "price": {
+      "zh": "約 $12–20",
+      "en": "About $12–20"
+     }
+    },
+    {
+     "time": {
+      "zh": "約 12:00–13:00",
+      "en": "Approx. 12:00–13:00"
+     },
      "type": "transit",
      "art": "bus",
      "title": "Upper West Side → Moynihan",
@@ -4636,12 +4901,15 @@ window.TRIP = {
       "zh": "M11 南行候選；13:00 前後到站，行李或風雪叫車。",
       "en": "M11 southbound (tentative); arrive around 13:00. Ride with luggage or in snow."
      },
-     "from": "hinyc",
+     "from": "stay-nyc",
      "to": "moynihan",
      "mode": "bus"
     },
     {
-     "time": "14:00–18:30",
+     "time": {
+      "zh": "約 14:00–18:30",
+      "en": "Approx. 14:00–18:30"
+     },
      "type": "transit",
      "art": "train",
      "title": {
@@ -4649,8 +4917,8 @@ window.TRIP = {
       "en": "Amtrak | New York → Boston"
      },
      "desc": {
-      "zh": "Northeast Regional Coach Flex，抵 South Station。",
-      "en": "Northeast Regional Coach Flex, arriving South Station."
+      "zh": "Northeast Regional Coach Flex，抵 South Station；車上吃便餐。",
+      "en": "Northeast Regional Coach Flex to South Station; eat the packed meal on board."
      },
      "tags": [
       "booked"
@@ -4669,7 +4937,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "18:30–19:30",
+     "time": {
+      "zh": "約 18:30–19:30",
+      "en": "Approx. 18:30–19:30"
+     },
      "type": "transit",
      "art": "walk",
      "title": "South Station → Chinatown",
@@ -4678,7 +4949,7 @@ window.TRIP = {
       "en": "About a 10 min walk; ride if dark or with heavy luggage."
      },
      "from": "southstation",
-     "to": "hiboston",
+     "to": "stay-bos",
      "mode": "walk"
     },
     {
@@ -4700,7 +4971,7 @@ window.TRIP = {
       "booked"
      ],
      "places": [
-      "hiboston"
+      "stay-bos"
      ]
     },
     {
@@ -4742,10 +5013,10 @@ window.TRIP = {
     "bos"
    ],
    "title": {
-    "zh": "波士頓美術館與 Mexodus",
-    "en": "Museum of Fine Arts and Mexodus"
+    "zh": "波士頓美術館深度參觀",
+    "en": "A full day at the Museum of Fine Arts"
    },
-   "stay": "hiboston",
+   "stay": "stay-bos",
    "items": [
     {
      "time": "09:00–10:00",
@@ -4759,21 +5030,18 @@ window.TRIP = {
       "zh": "MBTA 39 往 Forest Hills，Huntington Ave @ Ruggles／Louis Prang 下。",
       "en": "MBTA 39 toward Forest Hills; get off at Huntington Ave @ Ruggles / Louis Prang."
      },
-     "from": "hiboston",
+     "from": "stay-bos",
      "to": "mfa",
      "mode": "bus"
     },
     {
-     "time": {
-      "zh": "10:00–16:30（有劇票至12:15）",
-      "en": "10:00–16:30 (12:15 with show)"
-     },
+     "time": "10:00–17:00",
      "type": "art",
      "art": "art",
      "title": "Museum of Fine Arts, Boston",
      "desc": {
-      "zh": "Monet、Renoir、Sargent、美國藝術；有 Mexodus 票則提早離開。",
-      "en": "Monet, Renoir, Sargent and American art; leave early if seeing Mexodus."
+      "zh": "全天慢看 Monet、Renoir、Sargent 與美國藝術；午餐及休息後，下午續看古埃及／努比亞或亞洲藝術。17:00 閉館前離開，不再跨河趕演出。",
+      "en": "Take the full day for Monet, Renoir, Sargent and American art. After lunch and a rest, continue with ancient Egypt / Nubia or Asian art. Leave by the 17:00 closing time."
      },
      "price": {
       "zh": "成人票價見官網",
@@ -4803,32 +5071,13 @@ window.TRIP = {
      ]
     },
     {
-     "time": {
-      "zh": "12:15–13:30（若看 Mexodus）",
-      "en": "12:15–13:30 (if Mexodus)"
-     },
-     "type": "transit",
-     "art": "bus",
-     "title": "MFA → Loeb Drama Center",
-     "desc": {
-      "zh": "跨河往 Cambridge；先簡餐，必要時叫車，13:30 前入場。",
-      "en": "Across the river to Cambridge; quick bite first, ride if needed, be inside by 13:30."
-     },
-     "from": "mfa",
-     "to": "loeb",
-     "mode": "bus"
-    },
-    {
-     "time": {
-      "zh": "12:15–13:45（視劇票）",
-      "en": "12:15–13:45 (depends on show)"
-     },
+     "time": "12:30–13:30",
      "type": "food",
      "art": "cafe",
      "title": "MFA Garden Cafeteria / New American Café",
      "desc": {
-      "zh": "館內快餐；雞肉橘子沙拉 $23、雞肉或豆腐 ramen $25（樣本價）。有劇票改簡餐。",
-      "en": "Quick meal in the museum; chicken-orange salad $23, chicken or tofu ramen $25 (sample prices). Keep it light with a show."
+      "zh": "館內午餐並休息；雞肉橘子沙拉 $23、雞肉或豆腐 ramen $25（樣本價），依現場菜單。",
+      "en": "Lunch and a rest in the museum; chicken-orange salad $23, chicken or tofu ramen $25 (sample prices); check the menu."
      },
      "price": {
       "zh": "約 $13–25",
@@ -4848,40 +5097,7 @@ window.TRIP = {
      ]
     },
     {
-     "time": "14:00–15:30",
-     "type": "stage",
-     "art": "stage",
-     "title": "Mexodus",
-     "desc": {
-      "zh": "Loeb Drama Center，跨河交通需提早；無票則 MFA 全天。",
-      "en": "Loeb Drama Center; leave early for the river crossing. Without tickets, spend the full day at the MFA."
-     },
-     "price": {
-      "zh": "Lottery 待公布；合資格 Rush $20",
-      "en": "Lottery TBA; eligible rush $20"
-     },
-     "tags": [
-      "optional"
-     ],
-     "places": [
-      "loeb"
-     ],
-     "links": [
-      {
-       "label": {
-        "zh": "官方票",
-        "en": "Tickets"
-       },
-       "url": "https://americanrepertorytheater.org/shows-events/mexodus/"
-      },
-      {
-       "label": "Lottery",
-       "url": "https://www.todaytix.com/boston/shows/48808-mexodus"
-      }
-     ]
-    },
-    {
-     "time": "16:30–17:30",
+     "time": "17:00–18:00",
      "type": "transit",
      "art": "bus",
      "title": {
@@ -4889,15 +5105,15 @@ window.TRIP = {
       "en": "Back downtown"
      },
      "desc": {
-      "zh": "39 公車；若看 Mexodus 改 Cambridge 地面公車／叫車。",
-      "en": "Bus 39; after Mexodus, Cambridge buses or a ride."
+      "zh": "MFA 出發搭 39 公車返回市中心；太累或天候不佳改叫車。",
+      "en": "Bus 39 from the MFA back downtown; use a ride if tired or in poor weather."
      },
      "from": "mfa",
-     "to": "hiboston",
+     "to": "stay-bos",
      "mode": "bus"
     },
     {
-     "time": "17:30–19:30",
+     "time": "18:00–20:00",
      "type": "food",
      "art": "cafe",
      "title": "Taiwan Cafe",
@@ -5023,8 +5239,8 @@ window.TRIP = {
       "en": "Art of the Americas, Sargent galleries; room TBC"
      },
      "note": {
-      "zh": "四名女孩與深暗室內、巨大日本花瓶；畫面空間與 Velázquez《宮娥》對讀。",
-      "en": "Four girls, a dark interior and huge Japanese vases; read the space against Velázquez's Las Meninas."
+      "zh": "四名女孩與深暗室內、巨大日本花瓶；人物之間的距離、留白與光線。",
+      "en": "Four girls in a dark interior with huge Japanese vases; the spacing, emptiness and light between them."
      },
      "star": true,
      "wiki": "https://en.wikipedia.org/wiki/The_Daughters_of_Edward_Darley_Boit",
@@ -5116,7 +5332,7 @@ window.TRIP = {
     "zh": "威尼斯式宮殿中的藝術收藏",
     "en": "An art collection in a Venetian-style palace"
    },
-   "stay": "hiboston",
+   "stay": "stay-bos",
    "items": [
     {
      "time": "10:00–10:45",
@@ -5130,7 +5346,7 @@ window.TRIP = {
       "zh": "MBTA 39 往 Huntington Ave，步行至 Evans Way。",
       "en": "MBTA 39 to Huntington Ave, walk to Evans Way."
      },
-     "from": "hiboston",
+     "from": "stay-bos",
      "to": "gardner",
      "mode": "bus"
     },
@@ -5209,7 +5425,7 @@ window.TRIP = {
       "en": "Bus 39; Taiwanese, Vietnamese or seafood for dinner."
      },
      "from": "gardner",
-     "to": "hiboston",
+     "to": "stay-bos",
      "mode": "bus"
     },
     {
@@ -5485,7 +5701,7 @@ window.TRIP = {
     "zh": "哈佛、地圖、歷史圖書館與交響樂",
     "en": "Harvard, maps, a historic library and the symphony"
    },
-   "stay": "hiboston",
+   "stay": "stay-bos",
    "items": [
     {
      "time": "08:00–10:00",
@@ -5499,7 +5715,7 @@ window.TRIP = {
       "zh": "地面接駁至 MBTA 1 北行 Harvard Square；必要時叫車。",
       "en": "Connect to MBTA 1 northbound to Harvard Square; ride if needed."
      },
-     "from": "hiboston",
+     "from": "stay-bos",
      "to": "harvardart",
      "mode": "bus"
     },
@@ -5643,12 +5859,12 @@ window.TRIP = {
      "art": "concert",
      "title": "Boston Symphony Orchestra",
      "desc": {
-      "zh": "Andris Nelsons 指揮柴可夫斯基第一《冬日夢幻》及第六《悲愴》。週二非通常 Rush 場。",
-      "en": "Andris Nelsons conducts Tchaikovsky's Symphony No. 1 \"Winter Daydreams\" and No. 6 \"Pathétique\". Tuesday is not a usual rush night."
+      "zh": "Andris Nelsons 指揮柴可夫斯基第一《冬日夢幻》及第六《悲愴》，Symphony Hall。想同行的人可用 Under 40 優惠：選位前輸入 promo code「under40」，精選場次 $30，需能出示年齡證明；不適用再買一般票（約 $53 起）。",
+      "en": "Andris Nelsons conducts Tchaikovsky's Symphonies No. 1 (Winter Daydreams) and No. 6 (Pathétique) at Symphony Hall. Anyone joining can try the Under 40 offer: enter promo code \"under40\" before choosing seats — $30 for select concerts, proof of age required; otherwise regular tickets from about $53."
      },
      "price": {
-      "zh": "約 $53 起",
-      "en": "From about $53"
+      "zh": "已購票（$40.25）",
+      "en": "Booked ($40.25)"
      },
      "places": [
       "symphony"
@@ -5663,11 +5879,14 @@ window.TRIP = {
       },
       {
        "label": {
-        "zh": "優惠",
-        "en": "Discounts"
+        "zh": "Under 40 優惠",
+        "en": "Under 40 offer"
        },
        "url": "https://www.bso.org/special-ticket-opportunities"
       }
+     ],
+     "tags": [
+      "booked"
      ]
     }
    ],
@@ -5727,8 +5946,8 @@ window.TRIP = {
       "en": "Fogg, Impressionism; tentative"
      },
      "note": {
-      "zh": "蒸汽、鋼鐵與都市現代性；對照美國交通展。",
-      "en": "Steam, iron and urban modernity; compare with America on the Move."
+      "zh": "蒸汽、鋼鐵與都市現代性；對照 12/28 美國歷史博物館的 America on the Move 交通展。",
+      "en": "Steam, iron and urban modernity; compare with America on the Move at the American History Museum (12/28)."
      },
      "wiki": "https://en.wikipedia.org/wiki/Gare_Saint-Lazare_(Monet_series)",
      "img": {
@@ -5796,8 +6015,8 @@ window.TRIP = {
       "en": "Asian / ancient art galleries; works rotate"
      },
      "note": {
-      "zh": "選山水、佛教造像或陶瓷，對照 Met 東亞展。",
-      "en": "Pick landscapes, Buddhist sculpture or ceramics; compare with the Met's East Asian galleries."
+      "zh": "選山水、佛教造像或陶瓷，挑一兩件慢慢看。",
+      "en": "Pick one or two landscapes, Buddhist sculptures or ceramics and look slowly."
      },
      "wiki": "https://en.wikipedia.org/wiki/Harvard_Art_Museums",
      "zhWiki": "https://zh.wikipedia.org/wiki/%E5%93%88%E4%BD%9B%E8%97%9D%E8%A1%93%E5%8D%9A%E7%89%A9%E9%A4%A8",
@@ -5894,8 +6113,8 @@ window.TRIP = {
    "items": [
     {
      "time": {
-      "zh": "08:00–10:00 退房",
-      "en": "Check-out 08:00–10:00"
+      "zh": "08:15–08:45 退房",
+      "en": "Check-out 08:15–08:45"
      },
      "type": "stay",
      "art": "stay",
@@ -5904,18 +6123,18 @@ window.TRIP = {
       "en": "Stay · Chinatown, Boston"
      },
      "desc": {
-      "zh": "退房並寄存行李。",
-      "en": "Check out and store luggage."
+      "zh": "退房並寄存行李，16:00 回來取。",
+      "en": "Check out and store luggage; collect at 16:00."
      },
      "tags": [
       "booked"
      ],
      "places": [
-      "hiboston"
+      "stay-bos"
      ]
     },
     {
-     "time": "09:00–10:00",
+     "time": "09:15–09:50",
      "type": "transit",
      "art": "bus",
      "title": {
@@ -5923,10 +6142,10 @@ window.TRIP = {
       "en": "To the Mapparium"
      },
      "desc": {
-      "zh": "步行／MBTA 39；退房寄放行李。",
-      "en": "Walk or MBTA 39; store luggage at check-out."
+      "zh": "步行或 MBTA 39，10:00 定時場前抵達。",
+      "en": "Walk or MBTA 39; arrive before the 10:00 timed entry."
      },
-     "from": "hiboston",
+     "from": "stay-bos",
      "to": "mapparium",
      "mode": "bus"
     },
@@ -5981,12 +6200,12 @@ window.TRIP = {
       "en": "Luke's Lobster / James Hook / Red's Best"
      },
      "desc": {
-      "zh": "新英格蘭龍蝦午餐；若整隻龍蝦改留兩小時，取消 Athenaeum。",
-      "en": "New England lobster lunch; for a whole lobster allow two hours and drop the Athenaeum."
+      "zh": "選擇龍蝦堡午餐：優先 Luke’s Lobster（290 Washington St），單人點一般份、不升級 Jumbo；James Hook 可點 Regular，Red’s Best 菜單為 6 oz 龍蝦肉。三家未查到半隻熟龍蝦選項。留足點餐、候位與用餐時間；若排隊太久，替代方案為附近簡餐。",
+      "en": "Lobster-roll lunch, preferably Luke’s Lobster (290 Washington St): choose the regular size, not Jumbo. James Hook offers Regular rolls; Red’s Best lists 6 oz lobster meat. No half cooked lobster option was found for these three. Allow time to queue, order and eat; a simple nearby lunch is the alternative if the wait is long."
      },
      "price": {
-      "zh": "龍蝦堡 $29–40；整隻 $50.99",
-      "en": "Lobster roll $29–40; whole $50.99"
+      "zh": "龍蝦堡約 $29–40",
+      "en": "Lobster roll about $29–40"
      },
      "places": [
       "lukes"
@@ -6007,13 +6226,13 @@ window.TRIP = {
      ]
     },
     {
-     "time": "13:15–15:15",
+     "time": "13:30–15:30",
      "type": "history",
      "art": "history",
      "title": "Old South Meeting House + Old State House",
      "desc": {
-      "zh": "波士頓革命歷史與殖民建築。",
-      "en": "Boston's revolutionary history and colonial architecture."
+      "zh": "先 Old South Meeting House，再步行往 Old State House；兩館合留兩小時（含移動）。以重點展品為主，15:30 結束；若午餐延誤，縮短第二館，不壓縮取行李與機場時間。",
+      "en": "Visit Old South Meeting House, then walk to Old State House; allow two hours including the walk. Focus on highlights and finish by 15:30. If lunch runs late, shorten the second museum rather than luggage or airport time."
      },
      "price": {
       "zh": "兩館 $18",
@@ -6034,33 +6253,7 @@ window.TRIP = {
      ]
     },
     {
-     "time": "15:15–16:00",
-     "type": "maps",
-     "art": "maps",
-     "title": "Boston Athenaeum",
-     "desc": {
-      "zh": "歷史藏書與一樓建築；時間充裕才參觀。",
-      "en": "Historic book collection and ground-floor architecture; only if time allows."
-     },
-     "price": "$11",
-     "tags": [
-      "optional"
-     ],
-     "places": [
-      "athenaeum"
-     ],
-     "links": [
-      {
-       "label": {
-        "zh": "參觀／票券",
-        "en": "Visit / tickets"
-       },
-       "url": "https://bostonathenaeum.org/visit/"
-      }
-     ]
-    },
-    {
-     "time": "16:00–16:30",
+     "time": "15:30–16:15",
      "type": "transit",
      "art": "walk",
      "title": {
@@ -6068,11 +6261,11 @@ window.TRIP = {
       "en": "Back to the lodging for luggage"
      },
      "desc": {
-      "zh": "取回寄存行李。",
-      "en": "Collect the stored luggage."
+      "zh": "從歷史館區返回住宿取寄存行李，預留交通及櫃台等候；16:15 前完成，16:30 出發去機場。",
+      "en": "Return from the historic museums and collect stored luggage, allowing for travel and desk queues. Finish by 16:15 and leave for the airport at 16:30."
      },
-     "from": "athenaeum",
-     "to": "hiboston",
+     "from": "oldstate",
+     "to": "stay-bos",
      "mode": "walk"
     },
     {
@@ -6160,28 +6353,6 @@ window.TRIP = {
       "page": "https://commons.wikimedia.org/wiki/File:Old_State_House,_Washington_St,_Boston_(493457)_(10773321993).jpg",
       "by": "Robert Linsdell from St. Andrews, Canada",
       "lic": "CC BY 2.0"
-     }
-    },
-    {
-     "title": {
-      "zh": "波士頓文人圖書館 Boston Athenaeum",
-      "en": "Boston Athenaeum"
-     },
-     "where": {
-      "zh": "1F 一般訪客區，選配",
-      "en": "1st floor visitor area; optional"
-     },
-     "note": {
-      "zh": "歷史圖書館裝飾、藝術品與閱覽空間；高樓層需依票券／導覽。",
-      "en": "Historic library decoration, art and reading rooms; upper floors by ticket or tour."
-     },
-     "wiki": "https://en.wikipedia.org/wiki/Boston_Athen%C3%A6um",
-     "zhWiki": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%A3%AB%E9%A0%93%E5%9C%96%E6%9B%B8%E9%A4%A8",
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Boston_Athenaeum_%2854958906703%29.jpg/500px-Boston_Athenaeum_%2854958906703%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Boston_Athenaeum_(54958906703).jpg",
-      "by": "ajay_suresh",
-      "lic": "CC BY 4.0"
      }
     }
    ]
