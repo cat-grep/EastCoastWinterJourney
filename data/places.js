@@ -259,14 +259,10 @@ window.PLACES = {
   }
  },
  "falafel": {
-  "name": "Falafel Inc.",
+  "name": "Falafel Inc (GW)",
   "city": "dc",
   "kind": "dish",
-  "q": "Falafel Inc, Washington, DC",
-  "ll": [
-   38.90615,
-   -77.04196
-  ],
+  "q": "Falafel Inc, 2000 Pennsylvania Ave NW, Washington, DC",
   "photo": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Falafels_2.jpg/960px-Falafels_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Falafels_2.jpg",
@@ -499,14 +495,10 @@ window.PLACES = {
   }
  },
  "emperor": {
-  "name": "Emperor Dumpling (Midtown)",
+  "name": "Emperor Dumpling (Times Square)",
   "city": "nyc",
   "kind": "dish",
-  "q": "Emperor Dumpling, 820 6th Ave, New York, NY",
-  "ll": [
-   40.74618,
-   -73.99018
-  ],
+  "q": "Emperor Dumpling, 688 8th Ave, New York, NY 10036",
   "photo": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lanzhou_La_Mian.jpg/960px-Lanzhou_La_Mian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Lanzhou_La_Mian.jpg",
@@ -550,11 +542,7 @@ window.PLACES = {
   "name": "NAYA Midtown",
   "city": "nyc",
   "kind": "dish",
-  "q": "NAYA, 488 Madison Ave, New York, NY",
-  "ll": [
-   40.7548,
-   -73.9757
-  ],
+  "q": "NAYA, 488 Madison Ave (52nd & Madison), New York, NY 10022",
   "photo": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Shawarma_2.jpg/960px-Shawarma_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Shawarma_2.jpg",
@@ -594,10 +582,10 @@ window.PLACES = {
   "name": "Burger & Lobster Bryant Park",
   "city": "nyc",
   "kind": "dish",
-  "q": "Burger & Lobster Bryant Park, 39 W 40th St, New York, NY",
+  "q": "Burger & Lobster Bryant Park, 132 W 43rd St, New York, NY 10036",
   "ll": [
-   40.75281,
-   -73.98305
+   40.7559517,
+   -73.9851995
   ],
   "photo": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/KreeftbijDenOsse.jpg/960px-KreeftbijDenOsse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1039,5 +1027,47 @@ window.PLACES = {
    42.3744,
    -71.1169
   ]
+ },
+ "dc_safeway": {
+  "name": "Safeway (L Street)",
+  "city": "dc",
+  "kind": "place",
+  "q": "Safeway, 490 L St NW, Washington, DC"
+ },
+ "chinatownexpress": {
+  "name": "Chinatown Express",
+  "city": "dc",
+  "kind": "place",
+  "q": "Chinatown Express, 746 6th St NW, Washington, DC"
+ },
+ "trader_columbus": {
+  "name": "Trader Joe’s (Columbus Ave)",
+  "city": "nyc",
+  "kind": "place",
+  "q": "Trader Joe’s, 670 Columbus Ave, New York, NY"
+ },
+ "leslunch": {
+  "name": "Lower East Side quick lunch options",
+  "city": "nyc",
+  "kind": "place",
+  "q": "quick lunch near Tenement Museum, 103 Orchard St, New York, NY"
+ },
+ "bpldinner": {
+  "name": "Back Bay dinner near BPL",
+  "city": "bos",
+  "kind": "place",
+  "q": "restaurants near Boston Public Library, Copley Square, Boston, MA"
+ },
+ "jameshook": {
+  "name": "James Hook & Co.",
+  "city": "bos",
+  "kind": "place",
+  "q": "James Hook & Co., 440 Atlantic Ave, Boston, MA"
+ },
+ "redsbest": {
+  "name": "Red’s Best (Boston Public Market)",
+  "city": "bos",
+  "kind": "place",
+  "q": "Red’s Best, 100 Hanover St, Boston, MA"
  }
 };

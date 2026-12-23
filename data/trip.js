@@ -218,7 +218,23 @@ window.TRIP = {
      ]
     },
     {
-     "time": "19:45–20:45",
+     "time": "19:45–20:00",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Chinatown → 晚餐餐廳",
+      "en": "Chinatown → dinner"
+     },
+     "desc": {
+      "zh": "步行預留 10–15 分鐘；完成入住後才出發。",
+      "en": "Allow 10–15 minutes to walk after check-in."
+     },
+     "from": "stay-dc",
+     "to": "chinatownexpress",
+     "mode": "walk"
+    },
+    {
+     "time": "20:00–20:45",
      "type": "food",
      "art": "cafe",
      "title": {
@@ -226,13 +242,32 @@ window.TRIP = {
       "en": "Christmas night dinner backups"
      },
      "desc": {
-      "zh": "聖誕節多數餐廳休息，依序：① Chinatown 中餐館（多數聖誕照常營業，如 Chinatown Express 746 6th St NW，出發前查營業）；② 抵達 Union Station 時先買外帶（聖誕縮短營業）；③ 自備常溫晚餐（燕麥、堅果、即食蛋白質）。",
-      "en": "Most restaurants close on Christmas. In order: (1) a Chinatown Chinese restaurant (most stay open, e.g. Chinatown Express, 746 6th St NW — check first); (2) takeout at Union Station on arrival (short holiday hours); (3) a packed shelf-stable dinner."
+      "zh": "聖誕節多數餐廳休息，依序：① Chinatown 中餐館（多數聖誕照常營業，如 Chinatown Express 746 6th St NW，出發前查營業）；② 抵達 Union Station 時先買外帶（聖誕縮短營業）；③ 自備常溫晚餐（燕麥、堅果、即食蛋白質）。 若住處用自備餐，跳過前後餐廳步行；餐廳未開或入住延誤，就改自備餐。",
+      "en": "Most restaurants close on Christmas. In order: (1) a Chinatown Chinese restaurant (most stay open, e.g. Chinatown Express, 746 6th St NW — check first); (2) takeout at Union Station on arrival (short holiday hours); (3) a packed shelf-stable dinner. Skip the restaurant walks if eating packed food at the lodging; use packed food if restaurants are closed or check-in runs late."
      },
      "price": {
       "zh": "約 $12–22",
       "en": "About $12–22"
-     }
+     },
+     "places": [
+      "chinatownexpress"
+     ]
+    },
+    {
+     "time": "20:45–21:00",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "晚餐 → 返回住宿",
+      "en": "Dinner → lodging"
+     },
+     "desc": {
+      "zh": "步行與路口等候時間為規劃估算，依當日入口及天候調整。",
+      "en": "Planning allowance for walking and crossings; adjust for the actual entrance and weather."
+     },
+     "from": "chinatownexpress",
+     "to": "stay-dc",
+     "mode": "walk"
     }
    ]
   },
@@ -277,8 +312,8 @@ window.TRIP = {
       "en": "National Gallery of Art"
      },
      "desc": {
-      "zh": "開放 10:00–17:00。上午古典大師，下午莫內、雷諾瓦與梵谷；East Building 視時間。",
-      "en": "Open 10:00–17:00. Old Masters in the morning; Monet, Renoir and Van Gogh after lunch; East Building if time allows."
+      "zh": "開放 10:00–17:00。上午古典大師，下午莫內、雷諾瓦與梵谷；East Building 視時間。 此為整體參觀時段，已包含下列午餐／休息及館內步行，不是全程連續看展。",
+      "en": "Open 10:00–17:00. Old Masters in the morning; Monet, Renoir and Van Gogh after lunch; East Building if time allows. This overall visit window includes the lunch/rest and internal walks below; it is not continuous gallery time."
      },
      "price": {
       "zh": "免費，免票",
@@ -317,8 +352,8 @@ window.TRIP = {
      "art": "cafe",
      "title": "Cascade Café / Sweetgreen",
      "desc": {
-      "zh": "自選沙拉 $15.45、雞肉 Caesar $14.40；或館外雞肉蔬菜碗。",
-      "en": "Build-your-own salad $15.45, chicken Caesar $14.40; or a chicken-and-veg bowl outside."
+      "zh": "自選沙拉 $15.45、雞肉 Caesar $14.40；或館外雞肉蔬菜碗。 主方案館內用餐：展廳到餐廳及回展廳各估 5–10 分鐘，已包含在 12:30–13:30。若改 Sweetgreen Penn Quarter：12:15–12:40 步行、12:40–13:15 點餐用餐、13:15–13:45 返回及安檢；先問可否重入，下午參觀因此晚開始。",
+      "en": "Build-your-own salad $15.45, chicken Caesar $14.40; or a chicken-and-veg bowl outside. Main plan: eat inside; allow 5–10 minutes each way between galleries and café within 12:30–13:30. Sweetgreen alternative: walk 12:15–12:40, order/eat 12:40–13:15, return/security 13:15–13:45. Confirm reentry first; afternoon viewing starts later."
      },
      "price": {
       "zh": "約 $14–18",
@@ -359,6 +394,22 @@ window.TRIP = {
      "mode": "bus"
     },
     {
+     "time": "18:15–18:30",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Chinatown → Baan Siam",
+      "en": "Chinatown → Baan Siam"
+     },
+     "desc": {
+      "zh": "附近步行估 5–10 分鐘，留 15 分鐘含找入口；18:30 用餐。",
+      "en": "About 5–10 minutes on foot; allow 15 including finding the entrance for 18:30 dinner."
+     },
+     "from": "stay-dc",
+     "to": "baansiam",
+     "mode": "walk"
+    },
+    {
      "time": "18:30–20:00",
      "type": "food",
      "art": "restaurant",
@@ -393,6 +444,22 @@ window.TRIP = {
        "url": "https://resy.com/cities/washington-dc/venues/baan-siam"
       }
      ]
+    },
+    {
+     "time": "20:00–20:15",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Baan Siam → 返回住宿",
+      "en": "Baan Siam → lodging"
+     },
+     "desc": {
+      "zh": "步行與路口等候時間為規劃估算，依當日入口及天候調整。",
+      "en": "Planning allowance for walking and crossings; adjust for the actual entrance and weather."
+     },
+     "from": "baansiam",
+     "to": "stay-dc",
+     "mode": "walk"
     }
    ],
    "guide": [
@@ -687,8 +754,8 @@ window.TRIP = {
       "en": "National Museum of American History"
      },
      "desc": {
-      "zh": "星條旗原旗、民主制度、交通與科技、歷史服裝。",
-      "en": "The original Star-Spangled Banner, democracy, transportation and technology, historic costume."
+      "zh": "星條旗原旗、民主制度、交通與科技、歷史服裝。 此為整體參觀時段，已包含下列午餐／休息及館內步行，不是全程連續看展。",
+      "en": "The original Star-Spangled Banner, democracy, transportation and technology, historic costume. This overall visit window includes the lunch/rest and internal walks below; it is not continuous gallery time."
      },
      "price": {
       "zh": "免費",
@@ -716,8 +783,8 @@ window.TRIP = {
       "en": "Eat at America's Table / District Taco"
      },
      "desc": {
-      "zh": "館內烤雞或魚配蔬菜視供應；館外雞肉豆類碗。",
-      "en": "Roast chicken or fish with vegetables in the museum, as available; chicken-and-bean bowl outside."
+      "zh": "館內烤雞或魚配蔬菜視供應；館外雞肉豆類碗。 館內主方案：展廳往返餐廳各估 5–10 分鐘，包含在用餐時段。District Taco 館外替代方案指定 1309 F St NW：12:45–13:00 步行、13:00–13:30 點餐用餐、13:30–14:00 返回與安檢；先確認重入規定，不視為館內餐廳。",
+      "en": "Roast chicken or fish with vegetables in the museum, as available; chicken-and-bean bowl outside. Main plan inside: allow 5–10 minutes each way to the café within lunch. Outside alternative is District Taco, 1309 F St NW: walk 12:45–13:00, order/eat 13:00–13:30, return/security 13:30–14:00. Confirm reentry; it is not in the museum."
      },
      "price": {
       "zh": "約 $12–25",
@@ -1031,8 +1098,8 @@ window.TRIP = {
       "en": "U.S. Capitol tour"
      },
      "desc": {
-      "zh": "Rotunda、Statuary Hall、Crypt。需事先預約導覽。",
-      "en": "Rotunda, Statuary Hall, Crypt. Tours must be booked in advance."
+      "zh": "Rotunda、Statuary Hall、Crypt。需事先預約導覽。 此為整體參觀時段，已包含下列午餐／休息及館內步行，不是全程連續看展。",
+      "en": "Rotunda, Statuary Hall, Crypt. Tours must be booked in advance. This overall visit window includes the lunch/rest and internal walks below; it is not continuous gallery time."
      },
      "price": {
       "zh": "免費，須預約",
@@ -1060,8 +1127,8 @@ window.TRIP = {
      "art": "restaurant",
      "title": "Capitol Restaurant / Sweetgreen",
      "desc": {
-      "zh": "雞肉或魚配蔬菜、穀物沙拉。",
-      "en": "Chicken or fish with vegetables, grain salad."
+      "zh": "雞肉或魚配蔬菜、穀物沙拉。 主方案在 Capitol 館內吃，展區到餐廳估 5–10 分鐘，12:15 前到出口。若改 Sweetgreen（221 Pennsylvania Ave SE）：11:30–11:45 步行、11:45–12:15 吃飯、12:15–12:30 直接步行到 Madison Building，不回 Capitol；不要另走下列 Capitol 起點的路線。",
+      "en": "Chicken or fish with vegetables, grain salad. Main plan: eat inside the Capitol, allowing 5–10 minutes to the restaurant and reaching the exit by 12:15. Sweetgreen alternative (221 Pennsylvania Ave SE): walk 11:30–11:45, eat 11:45–12:15, walk directly to Madison 12:15–12:30. Do not return to the Capitol or also follow the next Capitol-origin leg."
      },
      "price": {
       "zh": "約 $12–20",
@@ -1213,11 +1280,11 @@ window.TRIP = {
       "en": "Library of Congress → theater district"
      },
      "desc": {
-      "zh": "公車或步行到 Penn Quarter；散場後公車／叫車。",
-      "en": "Bus or walk to Penn Quarter; bus or ride after the show."
+      "zh": "公車或步行到 Penn Quarter；散場後公車／叫車。 終點為尚待選定的劇院附近餐廳；下車到餐廳估 5–10 分鐘，包含在這段交通時間。",
+      "en": "Bus or walk to Penn Quarter; bus or ride after the show. Finish at the dinner area (restaurant not selected); allow 5–10 minutes from the stop to the restaurant within this transfer."
      },
      "from": "loc",
-     "to": "natltheatre",
+     "to": "pqdinner",
      "mode": "bus"
     },
     {
@@ -1242,6 +1309,25 @@ window.TRIP = {
       "zh": "約 $15–25",
       "en": "About $15–25"
      }
+    },
+    {
+     "time": "17:45–18:00",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "晚餐餐廳 → National Theatre",
+      "en": "Dinner → National Theatre"
+     },
+     "desc": {
+      "zh": "餐廳尚未選定，僅適用距劇院步行 10 分鐘內的店；預留 15 分鐘含過街及找入口。若改仲夏夜之夢，前往 Harman Hall 的步行另依餐廳位置確認。",
+      "en": "Restaurant is not selected: choose one within a 10-minute walk of National Theatre; allow 15 minutes with crossings and finding the entrance. For A Midsummer Night’s Dream, confirm the walk to Harman Hall separately."
+     },
+     "from": "pqdinner",
+     "to": "natltheatre",
+     "mode": "walk",
+     "tags": [
+      "optional"
+     ]
     },
     {
      "time": "19:00",
@@ -1512,8 +1598,8 @@ window.TRIP = {
       "en": "National Museum of African American History and Culture"
      },
      "desc": {
-      "zh": "奴隸制度、民權運動、音樂、體育與視覺藝術。建議預約 10:00 入場。",
-      "en": "Slavery, civil rights, music, sports and visual art. Book the 10:00 entry if possible."
+      "zh": "奴隸制度、民權運動、音樂、體育與視覺藝術。建議預約 10:00 入場。 此為整體參觀時段，已包含下列午餐／休息及館內步行，不是全程連續看展。",
+      "en": "Slavery, civil rights, music, sports and visual art. Book the 10:00 entry if possible. This overall visit window includes the lunch/rest and internal walks below; it is not continuous gallery time."
      },
      "price": {
       "zh": "免費定時票",
@@ -1541,8 +1627,8 @@ window.TRIP = {
      "art": "cafe",
      "title": "Sweet Home Café",
      "desc": {
-      "zh": "Soul Food：雞肉、魚、Collard Greens、豆類、地瓜視供應。",
-      "en": "Soul food: chicken, fish, collard greens, beans, sweet potato as available."
+      "zh": "Soul Food：雞肉、魚、Collard Greens、豆類、地瓜視供應。 館內展區到 café 與回展區各估 5–10 分鐘，已包含在 13:00–14:00；不需離館搭車。",
+      "en": "Soul food: chicken, fish, collard greens, beans, sweet potato as available. Allow 5–10 minutes each way between galleries and café within 13:00–14:00; no external trip needed."
      },
      "price": {
       "zh": "約 $20–30",
@@ -1570,11 +1656,11 @@ window.TRIP = {
       "en": "National Mall → theater district"
      },
      "desc": {
-      "zh": "公車到 Penn Quarter。",
-      "en": "Bus to Penn Quarter."
+      "zh": "公車到 Penn Quarter。 終點為尚待選定的劇院附近餐廳；下車到餐廳估 5–10 分鐘，包含在這段交通時間。",
+      "en": "Bus to Penn Quarter. Finish at the dinner area (restaurant not selected); allow 5–10 minutes from the stop to the restaurant within this transfer."
      },
      "from": "nmaahc",
-     "to": "natltheatre",
+     "to": "pqdinner",
      "mode": "bus"
     },
     {
@@ -1599,6 +1685,25 @@ window.TRIP = {
       "zh": "約 $15–25",
       "en": "About $15–25"
      }
+    },
+    {
+     "time": "17:45–18:00",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "晚餐餐廳 → National Theatre",
+      "en": "Dinner → National Theatre"
+     },
+     "desc": {
+      "zh": "餐廳尚未選定，僅適用距劇院步行 10 分鐘內的店；預留 15 分鐘含過街及找入口。若改仲夏夜之夢，前往 Harman Hall 的步行另依餐廳位置確認。",
+      "en": "Restaurant is not selected: choose one within a 10-minute walk of National Theatre; allow 15 minutes with crossings and finding the entrance. For A Midsummer Night’s Dream, confirm the walk to Harman Hall separately."
+     },
+     "from": "pqdinner",
+     "to": "natltheatre",
+     "mode": "walk",
+     "tags": [
+      "optional"
+     ]
     },
     {
      "time": "19:00",
@@ -1819,8 +1924,8 @@ window.TRIP = {
      "art": "maps",
      "title": "National Geographic Museum of Exploration",
      "desc": {
-      "zh": "Geoverse 沉浸式地景、Archives、Photo Ark、雜誌與攝影。",
-      "en": "Geoverse immersive landscapes, the Archives, Photo Ark, magazines and photography."
+      "zh": "Geoverse 沉浸式地景、Archives、Photo Ark、雜誌與攝影。 此為整體參觀時段，已包含下列午餐／休息及館內步行，不是全程連續看展。",
+      "en": "Geoverse immersive landscapes, the Archives, Photo Ark, magazines and photography. This overall visit window includes the lunch/rest and internal walks below; it is not continuous gallery time."
      },
      "price": {
       "zh": "付費，實價見官網",
@@ -1855,8 +1960,8 @@ window.TRIP = {
      "art": "restaurant",
      "title": "Explorers Eatery / Falafel Inc.",
      "desc": {
-      "zh": "越南風味輪替米粉或飯碗、雞肉豆腐及蔬菜；平價沙拉碗備案。",
-      "en": "Rotating Vietnamese-style noodle or rice bowls with chicken, tofu and vegetables; budget salad bowl as backup."
+      "zh": "越南風味輪替米粉或飯碗、雞肉豆腐及蔬菜；平價沙拉碗備案。 主方案館內吃：展區到餐廳估 5–10 分鐘，含在午餐時段。館外 Falafel Inc 改明確指定 GW 分店（2000 Pennsylvania Ave NW），不再使用原本未核實的附近座標；替代安排：12:15–12:40 步行、12:40–13:15 吃飯、13:15–13:45 步行直接到 People’s House，不能再走回 NatGeo 的主路線。",
+      "en": "Rotating Vietnamese-style noodle or rice bowls with chicken, tofu and vegetables; budget salad bowl as backup. Main plan inside: allow 5–10 minutes to the eatery within lunch. Outside alternative is the confirmed GW Falafel Inc at 2000 Pennsylvania Ave NW, replacing the unverified nearby map point: walk 12:15–12:40, eat 12:40–13:15, then walk directly to People’s House 13:15–13:45; do not return to NatGeo."
      },
      "price": {
       "zh": "約 $8–22",
@@ -1945,7 +2050,23 @@ window.TRIP = {
      "mode": "bus"
     },
     {
-     "time": "17:00–18:00",
+     "time": "17:00–17:15",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "住宿附近 → Safeway",
+      "en": "Lodging area → Safeway"
+     },
+     "desc": {
+      "zh": "步行與路口等候時間為規劃估算，依當日入口及天候調整。",
+      "en": "Planning allowance for walking and crossings; adjust for the actual entrance and weather."
+     },
+     "from": "stay-dc",
+     "to": "dc_safeway",
+     "mode": "walk"
+    },
+    {
+     "time": "17:15–17:45",
      "type": "food",
      "art": "cafe",
      "title": {
@@ -1959,7 +2080,26 @@ window.TRIP = {
      "price": {
       "zh": "約 $10–20",
       "en": "About $10–20"
-     }
+     },
+     "places": [
+      "dc_safeway"
+     ]
+    },
+    {
+     "time": "17:45–18:00",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Safeway → 返回住宿",
+      "en": "Safeway → lodging"
+     },
+     "desc": {
+      "zh": "步行與路口等候時間為規劃估算，依當日入口及天候調整。",
+      "en": "Planning allowance for walking and crossings; adjust for the actual entrance and weather."
+     },
+     "from": "dc_safeway",
+     "to": "stay-dc",
+     "mode": "walk"
     }
    ],
    "guide": [
@@ -2242,6 +2382,22 @@ window.TRIP = {
      ]
     },
     {
+     "time": "16:30–17:00",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Old City → Chinatown 晚餐",
+      "en": "Old City → Chinatown dinner"
+     },
+     "desc": {
+      "zh": "步行估 20–30 分鐘；Heng Feng 與 Vietnam 為附近二擇一，到店依元旦營業及遊行改道調整。",
+      "en": "Allow 20–30 minutes on foot; choose Heng Feng or Vietnam nearby based on New Year’s Day opening and parade access."
+     },
+     "from": "stay-phl",
+     "to": "vietnamrest",
+     "mode": "walk"
+    },
+    {
      "time": {
       "zh": "約 17:00–18:00",
       "en": "Approx. 17:00–18:00"
@@ -2444,10 +2600,12 @@ window.TRIP = {
       "en": "Packed lunch"
      },
      "desc": {
-      "zh": "在 Kimmel Center 大廳吃自備乾糧，13:50 前入座。",
-      "en": "Eat a packed snack in the Kimmel Center lobby; be seated by 13:50."
+      "zh": "在 Kimmel Center 大廳吃自備乾糧，13:50 前入座。 找可飲食區、取餐及走到演出廳預留 5–10 分鐘；依館方允許的用餐區，不在觀眾席吃。",
+      "en": "Eat a packed snack in the Kimmel Center lobby; be seated by 13:50. Allow 5–10 minutes for an approved eating area and reaching the auditorium; do not eat in the seats."
      },
-     "places": [],
+     "places": [
+      "marian"
+     ],
      "links": []
     },
     {
@@ -2530,6 +2688,22 @@ window.TRIP = {
        "url": "https://www.walnutstreettheatre.org/visit/discounts.php"
       }
      ]
+    },
+    {
+     "time": "17:05–17:10",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Walnut Street Theatre → Buca D’oro",
+      "en": "Walnut Street Theatre → Buca D’oro"
+     },
+     "desc": {
+      "zh": "步行估 3–5 分鐘；若已買 Frozen DAY 票，略過 Rush 等候即可提早散步，不必重買票。",
+      "en": "About 3–5 minutes on foot; with DAY tickets, skip the rush queue and take a relaxed walk instead."
+     },
+     "from": "walnut",
+     "to": "bucadoro",
+     "mode": "walk"
     },
     {
      "time": "17:10–18:30",
@@ -2826,8 +3000,8 @@ window.TRIP = {
       "en": "Barnes Foundation"
      },
      "desc": {
-      "zh": "雷諾瓦、塞尚、馬蒂斯《生命之樂》與收藏式陳列。12/30 10:00 ET 免費票開放。無 STOMP 可延長參觀。",
-      "en": "Renoir, Cézanne, Matisse's Le Bonheur de vivre and the ensemble hangs. Free tickets release 12/30 at 10:00 ET. Stay longer if no STOMP."
+      "zh": "雷諾瓦、塞尚、馬蒂斯《生命之樂》與收藏式陳列。12/30 10:00 ET 免費票開放。無 STOMP 可延長參觀。 此為整體參觀時段，已包含下列午餐／休息及館內步行，不是全程連續看展。",
+      "en": "Renoir, Cézanne, Matisse's Le Bonheur de vivre and the ensemble hangs. Free tickets release 12/30 at 10:00 ET. Stay longer if no STOMP. This overall visit window includes the lunch/rest and internal walks below; it is not continuous gallery time."
      },
      "price": {
       "zh": "免費首週日需搶票；一般票另查",
@@ -2854,17 +3028,33 @@ window.TRIP = {
      ]
     },
     {
-     "time": "12:15–13:00",
+     "time": "12:00–12:20",
+     "type": "food",
+     "art": "cafe",
+     "title": {
+      "zh": "自備簡餐（STOMP 前）",
+      "en": "Packed lunch before STOMP"
+     },
+     "desc": {
+      "zh": "自備三明治／常溫便餐；含 5 分鐘走到允許飲食的館外或指定區域，不另找餐廳。無 STOMP 票可改悠閒午餐並延長 Barnes。",
+      "en": "Packed sandwich or shelf-stable meal; allow five minutes to reach an approved eating area. Do not search for a restaurant. Without STOMP tickets, take a relaxed lunch and stay longer at the Barnes."
+     },
+     "places": [
+      "barnes"
+     ]
+    },
+    {
+     "time": "12:20–12:45",
      "type": "transit",
      "art": "bus",
      "title": "Barnes → Miller Theater",
      "desc": {
-      "zh": "約 2 km／25 分鐘步行；有 STOMP 票建議公車或叫車。",
-      "en": "About 2 km / 25 min on foot; with STOMP tickets take a bus or ride."
+      "zh": "午餐後叫車，預留 25 分鐘含候車與下車步行；12:45 到 Miller Theater，留 15 分鐘驗票。若改公車／步行，需提早結束 Barnes，不能 13:00 才抵達。",
+      "en": "After lunch, allow 25 minutes for a ride, pickup and the final walk; reach Miller Theater by 12:45 for 15 minutes of entry time. Bus/walking requires leaving the Barnes earlier; do not arrive only at 13:00."
      },
      "from": "barnes",
      "to": "miller",
-     "mode": "bus"
+     "mode": "car"
     },
     {
      "time": "13:00–14:45",
@@ -2901,6 +3091,25 @@ window.TRIP = {
      ]
     },
     {
+     "time": "16:50–17:30",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Miller Theater → Chinatown 晚餐",
+      "en": "Miller Theater → Chinatown dinner"
+     },
+     "desc": {
+      "zh": "直接從劇院區出發步行估 25–35 分鐘，留 40 分鐘；若先回 Old City 休息，改從住宿提早出發，勿兩段都走。",
+      "en": "Direct walk from the theatre area is estimated at 25–35 minutes; allow 40. If resting in Old City first, leave from the lodging instead, not both origins."
+     },
+     "from": "miller",
+     "to": "vietnamrest",
+     "mode": "walk",
+     "tags": [
+      "optional"
+     ]
+    },
+    {
      "time": "17:30–19:00",
      "type": "food",
      "art": "restaurant",
@@ -2927,6 +3136,25 @@ window.TRIP = {
        },
        "url": "https://eatatvietnam.com/menu/vietnamrestaurant"
       }
+     ]
+    },
+    {
+     "time": "19:00–19:30",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Chinatown 晚餐 → Old City",
+      "en": "Chinatown dinner → Old City"
+     },
+     "desc": {
+      "zh": "步行與路口等候時間為規劃估算，依當日入口及天候調整。",
+      "en": "Planning allowance for walking and crossings; adjust for the actual entrance and weather."
+     },
+     "from": "vietnamrest",
+     "to": "stay-phl",
+     "mode": "walk",
+     "tags": [
+      "optional"
      ]
     }
    ],
@@ -3141,8 +3369,8 @@ window.TRIP = {
      "art": "history",
      "title": "Liberty Bell + Independence Hall",
      "desc": {
-      "zh": "Liberty Bell 免票，安檢後自由參觀。Independence Hall 在 1–2 月（假日週末除外）不需定時票，但不能自行參觀：由 NPS 導覽員帶隊，每 30 分鐘一梯、先到先進；至少提前 30 分鐘到 5th St（Chestnut 與 Walnut 之間）安檢入口。2027 年的冬季規則出發前再查 NPS。",
-      "en": "The Liberty Bell needs no ticket; walk in after security. Independence Hall needs no timed ticket in January–February (except holiday weekends) but is not self-guided: NPS rangers lead tours every 30 minutes, first come first served. Be at the 5th St security entrance (between Chestnut and Walnut) at least 30 minutes early. Check NPS for the 2027 winter rules before you go."
+      "zh": "Liberty Bell 免票，安檢後自由參觀。Independence Hall 在 1–2 月（假日週末除外）不需定時票，但不能自行參觀：由 NPS 導覽員帶隊，每 30 分鐘一梯、先到先進；至少提前 30 分鐘到 5th St（Chestnut 與 Walnut 之間）安檢入口。2027 年的冬季規則出發前再查 NPS。 此為整體參觀時段，已包含下列午餐／休息及館內步行，不是全程連續看展。",
+      "en": "The Liberty Bell needs no ticket; walk in after security. Independence Hall needs no timed ticket in January–February (except holiday weekends) but is not self-guided: NPS rangers lead tours every 30 minutes, first come first served. Be at the 5th St security entrance (between Chestnut and Walnut) at least 30 minutes early. Check NPS for the 2027 winter rules before you go. This overall visit window includes the lunch/rest and internal walks below; it is not continuous gallery time."
      },
      "price": {
       "zh": "免費；冬季不需定時票",
@@ -3163,6 +3391,25 @@ window.TRIP = {
     },
     {
      "time": {
+      "zh": "約 11:00",
+      "en": "Approx. 11:00"
+     },
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "建國史景點 → 附近午餐",
+      "en": "Historic sites → nearby lunch"
+     },
+     "desc": {
+      "zh": "僅選景點附近 5 分鐘內的外帶點或允許飲食的休息區，不另繞遠。",
+      "en": "Choose takeaway or an approved eating area within five minutes of the historic sites."
+     },
+     "from": "liberty",
+     "to": "liberty",
+     "mode": "walk"
+    },
+    {
+     "time": {
       "zh": "約 11:00–11:30",
       "en": "Approx. 11:00–11:30"
      },
@@ -3179,7 +3426,10 @@ window.TRIP = {
      "price": {
       "zh": "自備；外買約 $10–18",
       "en": "Packed; bought about $10–18"
-     }
+     },
+     "places": [
+      "liberty"
+     ]
     },
     {
      "time": {
@@ -3193,7 +3443,7 @@ window.TRIP = {
       "zh": "Walnut St 搭 21 西行候選；13:00 前後抵站。",
       "en": "Bus 21 westbound on Walnut St (tentative); arrive around 13:00."
      },
-     "from": "liberty",
+     "from": "stay-phl",
      "to": "30th",
      "mode": "bus"
     },
@@ -3267,16 +3517,22 @@ window.TRIP = {
      ]
     },
     {
-     "time": "17:00–17:30",
+     "time": {
+      "zh": "約 16:30–17:30",
+      "en": "Approx. 16:30–17:30"
+     },
      "type": "transit",
      "art": "bus",
-     "title": "Upper West Side → Broadway",
+     "title": {
+      "zh": "Upper West Side → Emperor Dumpling 晚餐",
+      "en": "Upper West Side → Emperor Dumpling dinner"
+     },
      "desc": {
-      "zh": "有 Gatsby 票才前往：先到 8th Ave 吃晚餐，再步行到劇院。",
-      "en": "Only if you have Gatsby tickets: dinner on 8th Ave first, then walk to the theatre."
+      "zh": "有 Gatsby 票才走此段：預留 60 分鐘地面公車、候車及下車走到 688 8th Ave；原只留 30 分鐘偏緊。若入住延誤，改叫車或買外帶，優先約 18:30 前抵劇院。沒劇票則在住宿附近處理晚餐。",
+      "en": "Only with Gatsby tickets: allow 60 minutes for surface bus, waiting and walking to 688 8th Ave; the previous 30 minutes was tight. If check-in runs late, use a ride or takeaway and prioritise theatre arrival by approx. 18:30. Without tickets, eat near the lodging."
      },
      "from": "stay-nyc",
-     "to": "broadwaytheatre",
+     "to": "emperor",
      "mode": "bus"
     },
     {
@@ -3288,8 +3544,8 @@ window.TRIP = {
      "art": "cafe",
      "title": "Emperor Dumpling",
      "desc": {
-      "zh": "688 8th Ave，台式牛肉麵 $17.95，加青菜；有 Gatsby 票才去，時間不夠改外帶。沒劇票則到 Trader Joe's（670 Columbus Ave）少量採買，回住處煮。",
-      "en": "688 8th Ave: Taiwanese beef noodle soup $17.95, add greens. Only with Gatsby tickets; take out if short on time. No tickets: a small Trader Joe's shop (670 Columbus Ave) and cook."
+      "zh": "688 8th Ave，台式牛肉麵 $17.95，加青菜；有 Gatsby 票才去，時間不夠改外帶。沒劇票則到 Trader Joe's（670 Columbus Ave）少量採買，回住處煮。 沒 Gatsby 票而改 Trader Joe’s 時，住宿往返各另留 20–30 分鐘，採買及煮飯另計，不套用這段劇院區晚餐時間。",
+      "en": "688 8th Ave: Taiwanese beef noodle soup $17.95, add greens. Only with Gatsby tickets; take out if short on time. No tickets: a small Trader Joe's shop (670 Columbus Ave) and cook. Without Gatsby tickets, a Trader Joe’s alternative needs 20–30 minutes each way from the lodging, plus shopping/cooking; do not reuse this theatre-area dinner slot."
      },
      "price": {
       "zh": "約 $18–22",
@@ -3303,7 +3559,29 @@ window.TRIP = {
        },
        "url": "https://www.nydumpling.com/menu?category=soup-noodles"
       }
+     ],
+     "places": [
+      "emperor"
      ]
+    },
+    {
+     "time": {
+      "zh": "約 18:00–18:30",
+      "en": "Approx. 18:00–18:30"
+     },
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Emperor Dumpling → Broadway Theatre",
+      "en": "Emperor Dumpling → Broadway Theatre"
+     },
+     "desc": {
+      "zh": "步行估 15–20 分鐘含過街；約 18:30 到，預留入場時間。",
+      "en": "Allow 15–20 minutes on foot with crossings; arrive at approx. 18:30 for entry."
+     },
+     "from": "emperor",
+     "to": "broadwaytheatre",
+     "mode": "walk"
     },
     {
      "time": "19:00–21:30",
@@ -3426,8 +3704,8 @@ window.TRIP = {
       "en": "The Met: European paintings"
      },
      "desc": {
-      "zh": "莫內日本橋、梵谷麥田、維梅爾、倫勃朗、雷諾瓦與塞尚。",
-      "en": "Monet's bridge, Van Gogh's wheat field, Vermeer, Rembrandt, Renoir and Cézanne."
+      "zh": "莫內日本橋、梵谷麥田、維梅爾、倫勃朗、雷諾瓦與塞尚。 此為整體參觀時段，已包含下列午餐／休息及館內步行，不是全程連續看展。",
+      "en": "Monet's bridge, Van Gogh's wheat field, Vermeer, Rembrandt, Renoir and Cézanne. This overall visit window includes the lunch/rest and internal walks below; it is not continuous gallery time."
      },
      "price": {
       "zh": "成人參考 $30",
@@ -3462,8 +3740,8 @@ window.TRIP = {
      "art": "restaurant",
      "title": "The Eatery / Sweetgreen",
      "desc": {
-      "zh": "館內沙拉配雞肉；館外 Hot Honey Chicken $16.45 或 Miso Glazed Salmon $17.75。",
-      "en": "Salad with chicken in the museum; outside, Hot Honey Chicken $16.45 or Miso Glazed Salmon $17.75."
+      "zh": "館內沙拉配雞肉；館外 Hot Honey Chicken $16.45 或 Miso Glazed Salmon $17.75。 館內主方案：展廳往返餐廳各估 5–10 分鐘，包含在午餐一小時內。館外 Sweetgreen 85th＋3rd 的替代安排：12:30–12:50 步行、12:50–13:25 點餐用餐、13:25–13:50 返回與安檢；先確認重入，勿把來回走路算成用餐。",
+      "en": "Salad with chicken in the museum; outside, Hot Honey Chicken $16.45 or Miso Glazed Salmon $17.75. Main plan inside: allow 5–10 minutes each way to the eatery within the lunch hour. Outside Sweetgreen 85th + 3rd alternative: walk 12:30–12:50, eat 12:50–13:25, return/security 13:25–13:50. Confirm reentry first; walking is not eating time."
      },
      "price": {
       "zh": "約 $16–23",
@@ -3503,7 +3781,7 @@ window.TRIP = {
      "mode": "bus"
     },
     {
-     "time": "17:30–18:45",
+     "time": "17:30–18:35",
      "type": "stage",
      "art": "concert",
      "title": {
@@ -3511,8 +3789,8 @@ window.TRIP = {
       "en": "Vince Giordano & the Nighthawks at Birdland"
      },
      "desc": {
-      "zh": "重現 1920–30 年代 Hot Jazz 的樂團，用老樂譜與當年樂器演奏。條件式安排，不和劇票同時預購：1/4 15:00 Maybe Happy Ending 開獎後再買。有劇票 → 看 17:30 場、18:45 離場；沒劇票 → 1/5 查 Rush，仍沒票就改看 20:30 場。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。",
-      "en": "A band recreating 1920s–30s hot jazz from period arrangements and instruments. Conditional — not bought together with theatre tickets: buy after the Maybe Happy Ending drawing (1/4 15:00). With theatre tickets → the 17:30 set, leave 18:45; without → try rush on 1/5, else switch to the 20:30 set. Doors 16:30; dinner inside ($20 food/drink minimum per person per set)."
+      "zh": "重現 1920–30 年代 Hot Jazz 的樂團，用老樂譜與當年樂器演奏。條件式安排，不和劇票同時預購：1/4 15:00 Maybe Happy Ending 開獎後再買。有劇票 → 看 17:30 場、18:35 離場；沒劇票 → 1/5 查 Rush，仍沒票就改看 20:30 場。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。 晚餐在 Birdland 場內，無餐廳外移動；到場後先點餐，開演前可用時間只有約 15 分鐘，需於演出中用餐，最晚離場前 15 分鐘結帳。若未買 Birdland 票，需另選晚餐，不能把低消當成已吃過。 有 MHE 票時 18:20 結帳、18:35 離場，留 15 分鐘步行及後續驗票；沒劇票可聽完整場。",
+      "en": "A band recreating 1920s–30s hot jazz from period arrangements and instruments. Conditional — not bought together with theatre tickets: buy after the Maybe Happy Ending drawing (1/4 15:00). With theatre tickets → the 17:30 set, leave 18:35; without → try rush on 1/5, else switch to the 20:30 set. Doors 16:30; dinner inside ($20 food/drink minimum per person per set). Dinner is inside Birdland with no external walk. Order on arrival; only about 15 minutes precede the show, so eat during it and settle the bill at least 15 minutes before leaving. Without Birdland tickets, arrange another dinner. With MHE tickets, settle at 18:20 and leave at 18:35 for the 15-minute walk and subsequent admission; without theatre tickets, stay for the full set."
      },
      "price": {
       "zh": "約 $25–46",
@@ -3532,7 +3810,7 @@ window.TRIP = {
      ]
     },
     {
-     "time": "18:45–18:55",
+     "time": "18:35–18:50",
      "type": "transit",
      "art": "walk",
      "title": {
@@ -3540,8 +3818,8 @@ window.TRIP = {
       "en": "Birdland → Belasco Theatre"
      },
      "desc": {
-      "zh": "同一條 44th St，步行約 5 分鐘。",
-      "en": "Same street, about a 5-minute walk."
+      "zh": "沿 44th St 步行估 10–15 分鐘含過街，18:50 到 Belasco Theatre，留 10 分鐘驗票入場。",
+      "en": "Allow 10–15 minutes on foot along 44th St including crossings; reach Belasco Theatre by 18:50 for ten minutes of admission time."
      },
      "from": "birdland",
      "to": "belasco",
@@ -3842,8 +4120,8 @@ window.TRIP = {
       "en": "MoMA"
      },
      "desc": {
-      "zh": "星夜、亞維農少女、舞蹈、睡蓮、現代設計。",
-      "en": "The Starry Night, Les Demoiselles d'Avignon, Dance, Water Lilies, modern design."
+      "zh": "星夜、亞維農少女、舞蹈、睡蓮、現代設計。 此為整體參觀時段，已包含下列午餐／休息及館內步行，不是全程連續看展。",
+      "en": "The Starry Night, Les Demoiselles d'Avignon, Dance, Water Lilies, modern design. This overall visit window includes the lunch/rest and internal walks below; it is not continuous gallery time."
      },
      "price": {
       "zh": "成人參考 $30，核對官網",
@@ -3878,8 +4156,8 @@ window.TRIP = {
      "art": "cafe",
      "title": "Café 2 / NAYA",
      "desc": {
-      "zh": "館內沙拉、湯或館外雞肉 shawarma 蔬菜米飯碗。",
-      "en": "Salad or soup in the museum, or a chicken shawarma bowl with vegetables and rice outside."
+      "zh": "館內沙拉、湯或館外雞肉 shawarma 蔬菜米飯碗。 館內主方案：展廳與 Café 2 往返各估 5–10 分鐘，包含在 13:00–14:00。館外 NAYA 指定 488 Madison Ave（52nd & Madison）：13:00–13:15 步行、13:15–13:40 點餐用餐、13:40–14:00 返回與驗票安檢；帶好原票，排隊超時就延後下午參觀。",
+      "en": "Salad or soup in the museum, or a chicken shawarma bowl with vegetables and rice outside. Main plan inside: allow 5–10 minutes each way to Café 2 within 13:00–14:00. Outside NAYA is 488 Madison Ave (52nd & Madison): walk 13:00–13:15, eat 13:15–13:40, return/ticket and security 13:40–14:00. Keep the original ticket; queues may delay afternoon viewing."
      },
      "price": {
       "zh": "約 $15–28",
@@ -3917,7 +4195,7 @@ window.TRIP = {
      "mode": "walk"
     },
     {
-     "time": "17:30–18:45",
+     "time": "17:30–18:30",
      "type": "stage",
      "art": "concert",
      "title": {
@@ -3925,8 +4203,8 @@ window.TRIP = {
       "en": "David Ostwald's Louis Armstrong Eternity Band at Birdland"
      },
      "desc": {
-      "zh": "Birdland 每週三的長青傳統爵士場：小型樂團演奏 Louis Armstrong 曲目，小號、長號、單簧管、鋼琴、班卓與低音號集體即興。條件式安排：1/5 15:00 MJ 抽籤結束、結果出來後再買。有 MJ 票 → 看 17:30 場、18:45 離場；沒票 → 可聽完整場（本日只有 17:30 場），晚上查 TKTS 或自由。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。",
-      "en": "Birdland's long-running Wednesday trad-jazz set: a small band playing Louis Armstrong repertoire, with trumpet, trombone, clarinet, piano, banjo and tuba improvising together. Conditional: buy after the MJ lottery closes on 1/5 15:00. With MJ tickets → the 17:30 set, leave 18:45; without → stay for the whole set (only a 17:30 set today), then TKTS or a free evening. Doors 16:30; dinner inside ($20 food/drink minimum per person per set)."
+      "zh": "Birdland 每週三的長青傳統爵士場：小型樂團演奏 Louis Armstrong 曲目，小號、長號、單簧管、鋼琴、班卓與低音號集體即興。條件式安排：1/5 15:00 MJ 抽籤結束、結果出來後再買。有 MJ 票 → 看 17:30 場、18:30 離場；沒票 → 可聽完整場（本日只有 17:30 場），晚上查 TKTS 或自由。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。 晚餐在 Birdland 場內，無餐廳外移動；到場後先點餐，開演前可用時間只有約 15 分鐘，需於演出中用餐，最晚離場前 15 分鐘結帳。若未買 Birdland 票，需另選晚餐，不能把低消當成已吃過。 有 MJ 票時 18:15 結帳、18:30 離場；原 18:45 離開後只剩 15 分鐘走路與入場，太緊。沒 MJ 票則可聽完整場。",
+      "en": "Birdland's long-running Wednesday trad-jazz set: a small band playing Louis Armstrong repertoire, with trumpet, trombone, clarinet, piano, banjo and tuba improvising together. Conditional: buy after the MJ lottery closes on 1/5 15:00. With MJ tickets → the 17:30 set, leave 18:30; without → stay for the whole set (only a 17:30 set today), then TKTS or a free evening. Doors 16:30; dinner inside ($20 food/drink minimum per person per set). Dinner is inside Birdland with no external walk. Order on arrival; only about 15 minutes precede the show, so eat during it and settle the bill at least 15 minutes before leaving. Without Birdland tickets, arrange another dinner. With MJ tickets, settle at 18:15 and leave at 18:30. Leaving at 18:45 allowed only 15 minutes for the walk and admission, which was too tight. Without MJ tickets, stay for the complete set."
      },
      "price": {
       "zh": "約 $35–46",
@@ -3946,7 +4224,7 @@ window.TRIP = {
      ]
     },
     {
-     "time": "18:45–18:55",
+     "time": "18:30–18:50",
      "type": "transit",
      "art": "walk",
      "title": {
@@ -3954,8 +4232,8 @@ window.TRIP = {
       "en": "Birdland → Neil Simon Theatre"
      },
      "desc": {
-      "zh": "步行約 10 分鐘到 52nd St。",
-      "en": "About a 10-minute walk to 52nd St."
+      "zh": "步行估 15–20 分鐘含過街，18:50 前到 Neil Simon Theatre；留 10 分鐘驗票安檢，天候不佳需更早離開 Birdland。",
+      "en": "Allow 15–20 minutes on foot with crossings to Neil Simon Theatre by 18:50, leaving ten minutes for admission/security. Leave Birdland earlier in poor weather."
      },
      "from": "birdland",
      "to": "neilsimon",
@@ -4261,7 +4539,23 @@ window.TRIP = {
      ]
     },
     {
-     "time": "13:45–14:35",
+     "time": "13:45–13:55",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Tenement Museum → 午餐",
+      "en": "Tenement Museum → lunch"
+     },
+     "desc": {
+      "zh": "只選 103 Orchard St 步行 5–10 分鐘內的快餐或預訂外帶；Russ & Daughters／Vanessa’s 為候選，依排隊情形決定。",
+      "en": "Choose quick food or preordered takeaway within a 5–10 minute walk of 103 Orchard St. Russ & Daughters / Vanessa’s are alternatives depending on queues."
+     },
+     "from": "tenement",
+     "to": "leslunch",
+     "mode": "walk"
+    },
+    {
+     "time": "13:55–14:20",
      "type": "food",
      "art": "cafe",
      "title": {
@@ -4269,15 +4563,15 @@ window.TRIP = {
       "en": "Lunch on the Lower East Side"
      },
      "desc": {
-      "zh": "步行可到：Russ & Daughters（179 E Houston St）燻鮭魚貝果外帶，或 Vanessa's Dumpling House（118 Eldridge St）水餃、湯麵。14:40 前回博物館。",
-      "en": "Walkable: smoked-salmon bagel to go at Russ & Daughters (179 E Houston St), or dumplings and noodle soup at Vanessa's Dumpling House (118 Eldridge St). Back by 14:40."
+      "zh": "步行可到：Russ & Daughters（179 E Houston St）燻鮭魚貝果外帶，或 Vanessa's Dumpling House（118 Eldridge St）水餃、湯麵。14:40 前回博物館。 實際只留 25 分鐘買餐與吃飯，不適合坐下慢吃；導覽長度若票面不同，依票面再調整。",
+      "en": "Walkable: smoked-salmon bagel to go at Russ & Daughters (179 E Houston St), or dumplings and noodle soup at Vanessa's Dumpling House (118 Eldridge St). Back by 14:40. Only 25 minutes remain for buying/eating, so this is not a leisurely sit-down meal. Adjust if the ticketed tour duration differs."
      },
      "price": {
       "zh": "約 $10–25（估）",
       "en": "About $10–25 (est.)"
      },
      "places": [
-      "russ"
+      "leslunch"
      ],
      "links": [
       {
@@ -4289,6 +4583,22 @@ window.TRIP = {
        "url": "https://www.vanessas.com/"
       }
      ]
+    },
+    {
+     "time": "14:20–14:35",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "午餐 → Tenement Museum 報到",
+      "en": "Lunch → Tenement Museum check-in"
+     },
+     "desc": {
+      "zh": "14:20 準時離開，步行估 5–10 分鐘，14:35 到 103 Orchard St，距 14:45 導覽留 10 分鐘；若 14:00 仍在排隊改現成外帶／自備餐。",
+      "en": "Leave at 14:20; allow 5–10 minutes walking and reach 103 Orchard St by 14:35 for ten minutes before the 14:45 tour. If still queuing at 14:00, switch to ready-made or packed food."
+     },
+     "from": "leslunch",
+     "to": "tenement",
+     "mode": "walk"
     },
     {
      "time": "14:45–16:00",
@@ -4336,7 +4646,7 @@ window.TRIP = {
      "mode": "bus"
     },
     {
-     "time": "17:30–18:40",
+     "time": "17:30–18:35",
      "type": "stage",
      "art": "concert",
      "title": {
@@ -4344,8 +4654,8 @@ window.TRIP = {
       "en": "The High Society New Orleans Jazz Band at Birdland"
      },
      "desc": {
-      "zh": "傳統紐奧良爵士小樂團，小號、長號、單簧管與節奏組集體即興，各自輪流獨奏。條件式安排：Friday Forty（1/1）或當日 Rush 結果確定後再買。有劇票 → 看 17:30 場、18:40 離場；沒劇票 → 改看 20:30 場（或兩場都留）。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。",
-      "en": "A traditional New Orleans small band: trumpet, trombone, clarinet and rhythm section improvising together, each taking solos. Conditional: buy once Friday Forty (1/1) or same-day rush is settled. With theatre tickets → the 17:30 set, leave 18:40; without → the 20:30 set (or stay for both). Doors 16:30; dinner inside ($20 food/drink minimum per person per set)."
+      "zh": "傳統紐奧良爵士小樂團，小號、長號、單簧管與節奏組集體即興，各自輪流獨奏。條件式安排：Friday Forty（1/1）或當日 Rush 結果確定後再買。有劇票 → 看 17:30 場、18:35 離場；沒劇票 → 改看 20:30 場（或兩場都留）。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。 晚餐在 Birdland 場內，無餐廳外移動；到場後先點餐，開演前可用時間只有約 15 分鐘，需於演出中用餐，最晚離場前 15 分鐘結帳。若未買 Birdland 票，需另選晚餐，不能把低消當成已吃過。 有 Harry Potter 票時改 18:20 結帳、18:35 離場，配合 15 分鐘步行；沒劇票可留完整場。",
+      "en": "A traditional New Orleans small band: trumpet, trombone, clarinet and rhythm section improvising together, each taking solos. Conditional: buy once Friday Forty (1/1) or same-day rush is settled. With theatre tickets → the 17:30 set, leave 18:35; without → the 20:30 set (or stay for both). Doors 16:30; dinner inside ($20 food/drink minimum per person per set). Dinner is inside Birdland with no external walk. Order on arrival; only about 15 minutes precede the show, so eat during it and settle the bill at least 15 minutes before leaving. Without Birdland tickets, arrange another dinner. With Harry Potter tickets, settle at 18:20 and leave at 18:35 for the 15-minute walk; without theatre tickets, stay for the complete set."
      },
      "price": {
       "zh": "約 $35–46",
@@ -4365,13 +4675,13 @@ window.TRIP = {
      ]
     },
     {
-     "time": "18:40–18:50",
+     "time": "18:35–18:50",
      "type": "transit",
      "art": "walk",
      "title": "Birdland → Lyric Theatre",
      "desc": {
-      "zh": "步行約 5 分鐘到 42nd St，盡快入場。",
-      "en": "About a 5-minute walk to 42nd St; go straight in."
+      "zh": "步行估 10–15 分鐘至 Lyric Theatre 指定入口，不沿用原 5 分鐘估計；18:50 到場驗票。",
+      "en": "Allow 10–15 minutes to the designated Lyric Theatre entrance, replacing the previous five-minute estimate; arrive by 18:50 for admission."
      },
      "from": "birdland",
      "to": "lyric",
@@ -4503,7 +4813,7 @@ window.TRIP = {
      "mode": "bus"
     },
     {
-     "time": "10:00–14:30",
+     "time": "10:00–14:10",
      "type": "maps",
      "art": "maps",
      "title": {
@@ -4590,11 +4900,27 @@ window.TRIP = {
       "en": "Packed lunch"
      },
      "desc": {
-      "zh": "簡單墊胃即可，午餐在 14:30 吃龍蝦。",
-      "en": "Just a light snack; lunch is lobster at 14:30."
+      "zh": "簡單墊胃即可，午餐在 14:30 吃龍蝦。 不可在閱覽室吃；此 20 分鐘含走到館外允許飲食處、簡單吃完及返回／再次安檢。若外出隊伍長，下午圖書館參觀縮短。",
+      "en": "Just a light snack; lunch is lobster at 14:30. Do not eat in the reading rooms; this 20-minute window includes reaching an approved outdoor eating area and returning/security. Longer entry queues reduce afternoon library time."
      },
      "places": [],
      "links": []
+    },
+    {
+     "time": "14:10–14:30",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "NYPL → Burger & Lobster",
+      "en": "NYPL → Burger & Lobster"
+     },
+     "desc": {
+      "zh": "步行估 10–15 分鐘，預留 20 分鐘含離館與找餐廳入口；保留 14:30–16:30 兩小時用餐。",
+      "en": "Walk estimated at 10–15 minutes; allow 20 including exiting the library and finding the restaurant. Preserve the full 14:30–16:30 meal."
+     },
+     "from": "nypl",
+     "to": "burgerlobster",
+     "mode": "walk"
     },
     {
      "time": "14:30–16:30",
@@ -4602,8 +4928,8 @@ window.TRIP = {
      "art": "lobster",
      "title": "Burger & Lobster Bryant Park",
      "desc": {
-      "zh": "Bryant Park 旁，從圖書館步行約 2 分鐘。單人點餐先詢問能否單點半隻清蒸／烤龍蝦，以及當日價格；現行官網菜單未列半隻，不能保證供應。替代方案：龍蝦堡 $40，請店家少放或另放薯條。完整保留兩小時（含候位、點餐、上菜、結帳）；建議事先訂位。",
-      "en": "By Bryant Park, about 2 minutes from the library. For one person, ask whether half a steamed/grilled lobster can be ordered on its own and confirm the price; the current official menu does not list it, so availability is unconfirmed. Alternative: a $40 lobster roll, asking for fewer fries or fries on the side. Allow two hours including queuing, ordering and paying; booking advised."
+      "zh": "地址以官網 132 W 43rd St 為準，從圖書館估步行 10–15 分鐘，原 2 分鐘估計不適用。單人點餐先詢問能否單點半隻清蒸／烤龍蝦，以及當日價格；現行官網菜單未列半隻，不能保證供應。替代方案：龍蝦堡 $40，請店家少放或另放薯條。完整保留兩小時（含候位、點餐、上菜、結帳）；建議事先訂位。",
+      "en": "Use the official address, 132 W 43rd St; allow 10–15 minutes from the library, replacing the old two-minute estimate. For one person, ask whether half a steamed/grilled lobster can be ordered on its own and confirm the price; the current official menu does not list it, so availability is unconfirmed. Alternative: a $40 lobster roll, asking for fewer fries or fries on the side. Allow two hours including queuing, ordering and paying; booking advised."
      },
      "price": {
       "zh": "整隻 $50／堡 $40，未含稅小費",
@@ -4630,13 +4956,13 @@ window.TRIP = {
      ]
     },
     {
-     "time": "16:30–16:50",
+     "time": "16:30–17:00",
      "type": "transit",
      "art": "walk",
      "title": "Burger & Lobster → Morgan Library",
      "desc": {
-      "zh": "步行約 12 分鐘到 Madison Ave & 36th St。",
-      "en": "About a 12-minute walk to Madison Ave & 36th St."
+      "zh": "由 132 W 43rd St 步行至 Morgan（Madison Ave / 36th St），估 20–25 分鐘，留 30 分鐘含找入口；17:00 入館。",
+      "en": "From 132 W 43rd St to Morgan at Madison Ave / 36th St: estimated 20–25 minutes on foot; allow 30 including finding the entrance for 17:00 entry."
      },
      "from": "burgerlobster",
      "to": "morgan",
@@ -4873,7 +5199,29 @@ window.TRIP = {
    "stay": "stay-bos",
    "items": [
     {
-     "time": "10:30–11:30",
+     "time": {
+      "zh": "約 09:30–10:00",
+      "en": "Approx. 09:30–10:00"
+     },
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Upper West Side → Trader Joe’s",
+      "en": "Upper West Side → Trader Joe’s"
+     },
+     "desc": {
+      "zh": "步行估 20–30 分鐘；原採買一小時未包含往返，改提早出門。",
+      "en": "Allow 20–30 minutes walking; the original one-hour shopping slot omitted the round trip, so leave earlier."
+     },
+     "from": "stay-nyc",
+     "to": "trader_columbus",
+     "mode": "walk"
+    },
+    {
+     "time": {
+      "zh": "約 10:00–10:30",
+      "en": "Approx. 10:00–10:30"
+     },
      "type": "food",
      "art": "cafe",
      "title": {
@@ -4881,13 +5229,35 @@ window.TRIP = {
       "en": "Buy the train meal; light lunch"
      },
      "desc": {
-      "zh": "Trader Joe's（670 Columbus Ave）：水果、無鹽堅果、無糖優格、即食雞肉沙拉或飯糰，帶上車吃；11:00 前後簡單午餐。",
-      "en": "Trader Joe's (670 Columbus Ave): fruit, unsalted nuts, plain yogurt, ready chicken salad or rice balls for the train; a light lunch around 11:00."
+      "zh": "Trader Joe's（670 Columbus Ave）：水果、無鹽堅果、無糖優格、即食雞肉沙拉或飯糰，帶上車吃；11:00 前後簡單午餐。 已另列前後步行；這 40 分鐘只用於採買、結帳與簡單吃午餐。先買可立即吃的食品，避免煮食。",
+      "en": "Trader Joe's (670 Columbus Ave): fruit, unsalted nuts, plain yogurt, ready chicken salad or rice balls for the train; a light lunch around 11:00. Outbound/return walks are separate; these 40 minutes cover shopping, checkout and a simple lunch. Choose ready-to-eat food."
      },
      "price": {
       "zh": "約 $12–20",
       "en": "About $12–20"
-     }
+     },
+     "places": [
+      "trader_columbus"
+     ]
+    },
+    {
+     "time": {
+      "zh": "約 10:30–11:00",
+      "en": "Approx. 10:30–11:00"
+     },
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Trader Joe’s → 返回取行李",
+      "en": "Trader Joe’s → collect luggage"
+     },
+     "desc": {
+      "zh": "步行與路口等候時間為規劃估算，依當日入口及天候調整。",
+      "en": "Planning allowance for walking and crossings; adjust for the actual entrance and weather."
+     },
+     "from": "trader_columbus",
+     "to": "stay-nyc",
+     "mode": "walk"
     },
     {
      "time": {
@@ -4975,7 +5345,29 @@ window.TRIP = {
      ]
     },
     {
-     "time": "19:30–20:30",
+     "time": {
+      "zh": "約 19:30",
+      "en": "Approx. 19:30"
+     },
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Chinatown → Pho Pasteur",
+      "en": "Chinatown → Pho Pasteur"
+     },
+     "desc": {
+      "zh": "入住先留約 10 分鐘以上；附近步行估 3–5 分鐘，留 10 分鐘含找入口。入住延誤則順延晚餐，先查廚房收單時間。",
+      "en": "Allow at least about ten minutes for check-in; the nearby walk is estimated at 3–5 minutes, with ten allowed for finding the entrance. Delay dinner if check-in runs late and check kitchen hours."
+     },
+     "from": "stay-bos",
+     "to": "phopasteur",
+     "mode": "walk"
+    },
+    {
+     "time": {
+      "zh": "約 19:30–20:30",
+      "en": "Approx. 19:30–20:30"
+     },
      "type": "food",
      "art": "restaurant",
      "title": "Pho Pasteur",
@@ -4999,6 +5391,25 @@ window.TRIP = {
        "url": "https://phopasteurboston.net/menu-boston.html"
       }
      ]
+    },
+    {
+     "time": {
+      "zh": "約 20:30",
+      "en": "Approx. 20:30"
+     },
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Pho Pasteur → 返回住宿",
+      "en": "Pho Pasteur → lodging"
+     },
+     "desc": {
+      "zh": "步行與路口等候時間為規劃估算，依當日入口及天候調整。",
+      "en": "Planning allowance for walking and crossings; adjust for the actual entrance and weather."
+     },
+     "from": "phopasteur",
+     "to": "stay-bos",
+     "mode": "walk"
     }
    ]
   },
@@ -5040,8 +5451,8 @@ window.TRIP = {
      "art": "art",
      "title": "Museum of Fine Arts, Boston",
      "desc": {
-      "zh": "全天慢看 Monet、Renoir、Sargent 與美國藝術；午餐及休息後，下午續看古埃及／努比亞或亞洲藝術。17:00 閉館前離開，不再跨河趕演出。",
-      "en": "Take the full day for Monet, Renoir, Sargent and American art. After lunch and a rest, continue with ancient Egypt / Nubia or Asian art. Leave by the 17:00 closing time."
+      "zh": "全天慢看 Monet、Renoir、Sargent 與美國藝術；午餐及休息後，下午續看古埃及／努比亞或亞洲藝術。17:00 閉館前離開，不再跨河趕演出。 此為整體參觀時段，已包含下列午餐／休息及館內步行，不是全程連續看展。",
+      "en": "Take the full day for Monet, Renoir, Sargent and American art. After lunch and a rest, continue with ancient Egypt / Nubia or Asian art. Leave by the 17:00 closing time. This overall visit window includes the lunch/rest and internal walks below; it is not continuous gallery time."
      },
      "price": {
       "zh": "成人票價見官網",
@@ -5076,8 +5487,8 @@ window.TRIP = {
      "art": "cafe",
      "title": "MFA Garden Cafeteria / New American Café",
      "desc": {
-      "zh": "館內午餐並休息；雞肉橘子沙拉 $23、雞肉或豆腐 ramen $25（樣本價），依現場菜單。",
-      "en": "Lunch and a rest in the museum; chicken-orange salad $23, chicken or tofu ramen $25 (sample prices); check the menu."
+      "zh": "館內午餐並休息；雞肉橘子沙拉 $23、雞肉或豆腐 ramen $25（樣本價），依現場菜單。 展區到餐廳及回展區各估 5–10 分鐘，含在 12:30–13:30；若排隊超時就縮短下午一個展區，不趕路。",
+      "en": "Lunch and a rest in the museum; chicken-orange salad $23, chicken or tofu ramen $25 (sample prices); check the menu. Allow 5–10 minutes each way from galleries within 12:30–13:30; if queues run long, shorten an afternoon gallery visit."
      },
      "price": {
       "zh": "約 $13–25",
@@ -5113,7 +5524,23 @@ window.TRIP = {
      "mode": "bus"
     },
     {
-     "time": "18:00–20:00",
+     "time": "18:00–18:10",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Chinatown → Taiwan Cafe",
+      "en": "Chinatown → Taiwan Cafe"
+     },
+     "desc": {
+      "zh": "下公車後在住宿附近出發，步行估 5–10 分鐘；不把這段算成已坐下用餐。",
+      "en": "From the lodging area after the bus, allow 5–10 minutes walking before the meal."
+     },
+     "from": "stay-bos",
+     "to": "taiwancafe",
+     "mode": "walk"
+    },
+    {
+     "time": "18:10–20:00",
      "type": "food",
      "art": "cafe",
      "title": "Taiwan Cafe",
@@ -5137,6 +5564,22 @@ window.TRIP = {
        "url": "https://ordertaiwancafe.com/taiwanese-food-chinatown-leather-district"
       }
      ]
+    },
+    {
+     "time": "20:00–20:10",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Taiwan Cafe → 返回住宿",
+      "en": "Taiwan Cafe → lodging"
+     },
+     "desc": {
+      "zh": "步行與路口等候時間為規劃估算，依當日入口及天候調整。",
+      "en": "Planning allowance for walking and crossings; adjust for the actual entrance and weather."
+     },
+     "from": "taiwancafe",
+     "to": "stay-bos",
+     "mode": "walk"
     }
    ],
    "guide": [
@@ -5356,8 +5799,8 @@ window.TRIP = {
      "art": "art",
      "title": "Isabella Stewart Gardner Museum",
      "desc": {
-      "zh": "中庭、Sargent《El Jaleo》、Rembrandt、Titian《The Rape of Europa》、歷史房間。",
-      "en": "The courtyard, Sargent's El Jaleo, Rembrandt, Titian's The Rape of Europa and the historic rooms."
+      "zh": "中庭、Sargent《El Jaleo》、Rembrandt、Titian《The Rape of Europa》、歷史房間。 此為整體參觀時段，已包含下列午餐／休息及館內步行，不是全程連續看展。",
+      "en": "The courtyard, Sargent's El Jaleo, Rembrandt, Titian's The Rape of Europa and the historic rooms. This overall visit window includes the lunch/rest and internal walks below; it is not continuous gallery time."
      },
      "price": {
       "zh": "成人票價見官網",
@@ -5392,8 +5835,8 @@ window.TRIP = {
      "art": "cafe",
      "title": "Café G",
      "desc": {
-      "zh": "季節魚或雞肉配蔬菜，留 90 分鐘。",
-      "en": "Seasonal fish or chicken with vegetables; allow 90 minutes."
+      "zh": "季節魚或雞肉配蔬菜，留 90 分鐘。 館內展區往返餐廳各估 5–10 分鐘，包含在 90 分鐘內；保留候位與結帳時間。",
+      "en": "Seasonal fish or chicken with vegetables; allow 90 minutes. Allow 5–10 minutes each way between galleries and café within the 90-minute meal, including queues and payment."
      },
      "price": {
       "zh": "約 $22–35",
@@ -5429,7 +5872,23 @@ window.TRIP = {
      "mode": "bus"
     },
     {
-     "time": "18:00–19:30",
+     "time": "18:00–18:10",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Chinatown → 晚餐餐廳",
+      "en": "Chinatown → dinner"
+     },
+     "desc": {
+      "zh": "Taiwan Cafe／Pho Pasteur／Gaga 均為 Chinatown 候選，依實際選店步行估 5–10 分鐘；主路線圖以 Taiwan Cafe 表示。",
+      "en": "Taiwan Cafe / Pho Pasteur / Gaga are Chinatown alternatives; allow 5–10 minutes to the chosen restaurant. The default map uses Taiwan Cafe."
+     },
+     "from": "stay-bos",
+     "to": "taiwancafe",
+     "mode": "walk"
+    },
+    {
+     "time": "18:10–19:30",
      "type": "food",
      "art": "lobster",
      "title": "Taiwan Cafe / Pho Pasteur / Gaga Seafood",
@@ -5460,6 +5919,22 @@ window.TRIP = {
        "url": "https://order.gagaseafood.com/"
       }
      ]
+    },
+    {
+     "time": "19:30–19:40",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "晚餐 → 返回住宿",
+      "en": "Dinner → lodging"
+     },
+     "desc": {
+      "zh": "依實際餐廳步行估 5–10 分鐘。若點 Gaga 龍蝦需兩小時，用餐改到 20:10、回程 20:10–20:20，不沿用此早回時間。",
+      "en": "Allow 5–10 minutes from the chosen restaurant. Gaga lobster needs two hours: dinner ends 20:10 and the return walk is 20:10–20:20 instead."
+     },
+     "from": "taiwancafe",
+     "to": "stay-bos",
+     "mode": "walk"
     }
    ],
    "guide": [
@@ -5728,8 +6203,8 @@ window.TRIP = {
       "en": "Harvard Art Museums"
      },
      "desc": {
-      "zh": "歐洲繪畫、亞洲與古代藝術、顏料收藏公開展示視情況。",
-      "en": "European painting, Asian and ancient art; pigment collection display if available."
+      "zh": "歐洲繪畫、亞洲與古代藝術、顏料收藏公開展示視情況。 此為整體參觀時段，已包含下列午餐／休息及館內步行，不是全程連續看展。",
+      "en": "European painting, Asian and ancient art; pigment collection display if available. This overall visit window includes the lunch/rest and internal walks below; it is not continuous gallery time."
      },
      "price": {
       "zh": "免費",
@@ -5757,8 +6232,8 @@ window.TRIP = {
       "en": "Jenny's Café / Le's Vietnamese"
      },
      "desc": {
-      "zh": "雞肉沙拉或牛肉河粉。",
-      "en": "Chicken salad or beef pho."
+      "zh": "雞肉沙拉或牛肉河粉。 Jenny’s 為館內主方案，展區往返各估 5–10 分鐘，含在 45 分鐘內。Le’s 為館外替代方案：13:00–13:15 走到 Harvard Square、13:15–13:55 用餐、13:55–14:10 到公車站，14:10–15:10 搭車到 BPL；BPL 參觀因此縮短，不再返回美術館搭主方案路線。",
+      "en": "Chicken salad or beef pho. Jenny’s is the in-museum main plan: allow 5–10 minutes each way within 45 minutes. Outside Le’s alternative: walk to Harvard Square 13:00–13:15, eat 13:15–13:55, reach the bus stop 13:55–14:10, travel to BPL 14:10–15:10. This shortens BPL viewing; do not return to the museum for the default bus route."
      },
      "price": {
       "zh": "約 $12–20",
@@ -5791,7 +6266,7 @@ window.TRIP = {
      "mode": "bus"
     },
     {
-     "time": "14:45–16:30",
+     "time": "14:45–16:15",
      "type": "maps",
      "art": "maps",
      "title": "Boston Public Library + Leventhal Map Center",
@@ -5821,7 +6296,23 @@ window.TRIP = {
      ]
     },
     {
-     "time": "16:30–18:30",
+     "time": "16:15–16:30",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "BPL → Back Bay 晚餐",
+      "en": "BPL → Back Bay dinner"
+     },
+     "desc": {
+      "zh": "餐廳未定，估步行 5–10 分鐘，留 15 分鐘；確定訂位後再核對地址。",
+      "en": "Restaurant pending: estimated 5–10 minutes walking, with 15 allowed. Recheck once booked."
+     },
+     "from": "bpl",
+     "to": "bpldinner",
+     "mode": "walk"
+    },
+    {
+     "time": "16:30–18:15",
      "type": "food",
      "art": "restaurant",
      "title": {
@@ -5829,27 +6320,27 @@ window.TRIP = {
       "en": "Dinner in Back Bay / Symphony"
      },
      "desc": {
-      "zh": "待選餐廳，魚、雞肉或豆腐配青菜及米飯，留兩小時。",
-      "en": "Restaurant TBD: fish, chicken or tofu with greens and rice; allow two hours."
+      "zh": "待選餐廳，魚、雞肉或豆腐配青菜及米飯，留兩小時。 尚未選定餐廳；本安排限定 BPL 附近、步行約 10 分鐘內的店，16:15–16:30 為去程、18:15–18:45 為往 Symphony Hall 的交通。若另選 Symphony 附近餐廳，須重新分配去程，不可套用此地點。",
+      "en": "Restaurant TBD: fish, chicken or tofu with greens and rice; allow two hours. Restaurant not selected: this plan assumes one within a ten-minute walk of BPL. Walk there 16:15–16:30; transfer to Symphony Hall 18:15–18:45. A restaurant near Symphony requires a different outbound leg."
      },
      "price": {
       "zh": "約 $18–30",
       "en": "About $18–30"
      },
      "places": [
-      "bpl"
+      "bpldinner"
      ]
     },
     {
-     "time": "18:30–19:00",
+     "time": "18:15–18:45",
      "type": "transit",
      "art": "walk",
      "title": "Back Bay → Symphony Hall",
      "desc": {
-      "zh": "步行或地面公車；散場後公車／叫車。",
-      "en": "Walk or bus; bus or ride after the concert."
+      "zh": "由所選 Back Bay 餐廳前往 Symphony Hall，步行估 20–30 分鐘，18:45 抵達，留 45 分鐘驗票安檢與入座；餐廳未定，確定後再核對。",
+      "en": "From the chosen Back Bay restaurant, allow an estimated 20–30 minutes walking to Symphony Hall by 18:45, leaving 45 minutes for admission and seating. Recheck the route once the restaurant is selected."
      },
-     "from": "bpl",
+     "from": "bpldinner",
      "to": "symphony",
      "mode": "walk"
     },
@@ -6200,15 +6691,17 @@ window.TRIP = {
       "en": "Luke's Lobster / James Hook / Red's Best"
      },
      "desc": {
-      "zh": "選擇龍蝦堡午餐：優先 Luke’s Lobster（290 Washington St），單人點一般份、不升級 Jumbo；James Hook 可點 Regular，Red’s Best 菜單為 6 oz 龍蝦肉。三家未查到半隻熟龍蝦選項。留足點餐、候位與用餐時間；若排隊太久，替代方案為附近簡餐。",
-      "en": "Lobster-roll lunch, preferably Luke’s Lobster (290 Washington St): choose the regular size, not Jumbo. James Hook offers Regular rolls; Red’s Best lists 6 oz lobster meat. No half cooked lobster option was found for these three. Allow time to queue, order and eat; a simple nearby lunch is the alternative if the wait is long."
+      "zh": "選擇龍蝦堡午餐：優先 Luke’s Lobster（290 Washington St），單人點一般份、不升級 Jumbo；James Hook 可點 Regular，Red’s Best 菜單為 6 oz 龍蝦肉。三家未查到半隻熟龍蝦選項。留足點餐、候位與用餐時間；若排隊太久，替代方案為附近簡餐。 主方案抵 Luke’s 的下車步行已含在 11:15–12:00 交通。若改 James Hook 或 Red’s Best，需在出發前把導航終點改成所選店，預留到店 10–15 分鐘步行緩衝，勿先去 Luke’s 再繞。午餐後到 Old South 的步行另列。",
+      "en": "Lobster-roll lunch, preferably Luke’s Lobster (290 Washington St): choose the regular size, not Jumbo. James Hook offers Regular rolls; Red’s Best lists 6 oz lobster meat. No half cooked lobster option was found for these three. Allow time to queue, order and eat; a simple nearby lunch is the alternative if the wait is long. The final walk to Luke’s is included in the 11:15–12:00 transfer. For James Hook or Red’s Best, change the destination before leaving and allow a 10–15 minute walking buffer; do not detour via Luke’s. The post-lunch walk to Old South is separate."
      },
      "price": {
       "zh": "龍蝦堡約 $29–40",
       "en": "Lobster roll about $29–40"
      },
      "places": [
-      "lukes"
+      "lukes",
+      "jameshook",
+      "redsbest"
      ],
      "links": [
       {
@@ -6226,13 +6719,29 @@ window.TRIP = {
      ]
     },
     {
+     "time": "13:15–13:30",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "龍蝦午餐 → Old South Meeting House",
+      "en": "Lobster lunch → Old South Meeting House"
+     },
+     "desc": {
+      "zh": "Luke’s 起步行估 5–10 分鐘；James Hook／Red’s Best 起估 10–15 分鐘，三選一，13:30 入館。若排隊延誤，縮短第二館，不動機場時間。",
+      "en": "Estimated 5–10 minutes from Luke’s or 10–15 from James Hook / Red’s Best: choose one origin and enter at 13:30. Shorten the second museum if queues run late; keep airport time."
+     },
+     "from": "lukes",
+     "to": "oldsouth",
+     "mode": "walk"
+    },
+    {
      "time": "13:30–15:30",
      "type": "history",
      "art": "history",
      "title": "Old South Meeting House + Old State House",
      "desc": {
-      "zh": "先 Old South Meeting House，再步行往 Old State House；兩館合留兩小時（含移動）。以重點展品為主，15:30 結束；若午餐延誤，縮短第二館，不壓縮取行李與機場時間。",
-      "en": "Visit Old South Meeting House, then walk to Old State House; allow two hours including the walk. Focus on highlights and finish by 15:30. If lunch runs late, shorten the second museum rather than luggage or airport time."
+      "zh": "先 Old South Meeting House，再步行往 Old State House；兩館合留兩小時（含移動）。以重點展品為主，15:30 結束；若午餐延誤，縮短第二館，不壓縮取行李與機場時間。 兩館間步行估 5–10 分鐘，已含在 13:30–15:30，並非兩小時都在展廳。",
+      "en": "Visit Old South Meeting House, then walk to Old State House; allow two hours including the walk. Focus on highlights and finish by 15:30. If lunch runs late, shorten the second museum rather than luggage or airport time. The 5–10 minute walk between the museums is included in 13:30–15:30; it is not two full hours inside galleries."
      },
      "price": {
       "zh": "兩館 $18",
