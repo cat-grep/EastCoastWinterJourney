@@ -562,20 +562,20 @@ window.PLACES = {
    "lic": "CC BY-SA 3.0"
   }
  },
- "neilsimon": {
-  "name": "Neil Simon Theatre",
+ "gershwin": {
+  "name": "Gershwin Theatre",
   "city": "nyc",
   "kind": "place",
-  "q": "Neil Simon Theatre, New York",
+  "q": "Gershwin Theatre, 222 W 51st St, New York, NY 10019",
   "ll": [
-   40.76306,
-   -73.98444
+   40.7625,
+   -73.985
   ],
   "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Neil_Simon_Theatre_%2848269598196%29.jpg/960px-Neil_Simon_Theatre_%2848269598196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Neil_Simon_Theatre_(48269598196).jpg",
-   "by": "Ajay Suresh from New York, NY, USA",
-   "lic": "CC BY 2.0"
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Gershwin_Theatre_NYC.jpg/960px-Gershwin_Theatre_NYC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gershwin_Theatre_NYC.jpg",
+   "by": "Andreas Praefcke",
+   "lic": "CC BY 3.0"
   }
  },
  "burgerlobster": {
@@ -934,7 +934,7 @@ window.PLACES = {
   "name": "Penn Quarter restaurants",
   "city": "dc",
   "kind": "area",
-  "q": "restaurants near National Theatre, Washington, DC",
+  "q": "restaurants in Penn Quarter, Washington, DC",
   "photo": {
    "src": "images/penn-quarter-chinatown.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Friendship_Archway_Washington,_D.C.jpg",
@@ -1069,5 +1069,17 @@ window.PLACES = {
   "city": "bos",
   "kind": "place",
   "q": "Red’s Best, 100 Hanover St, Boston, MA"
+ },
+ "harman": {
+  "name": "Harman Hall",
+  "city": "dc",
+  "kind": "place",
+  "q": "Harman Hall, 610 F St NW, Washington, DC"
+ },
+ "harman_dinner": {
+  "name": "Dinner near Harman Hall",
+  "city": "dc",
+  "kind": "place",
+  "q": "restaurants near Harman Hall, 610 F St NW, Washington, DC"
  }
 };

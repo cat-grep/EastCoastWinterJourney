@@ -724,8 +724,8 @@ window.TRIP = {
     "dc"
    ],
    "title": {
-    "zh": "美國歷史博物館與聖誕頌歌",
-    "en": "American history and A Christmas Carol"
+    "zh": "美國歷史博物館與 Shaw 晚餐",
+    "en": "American history and dinner in Shaw"
    },
    "stay": "stay-dc",
    "items": [
@@ -857,52 +857,16 @@ window.TRIP = {
      "type": "transit",
      "art": "bus",
      "title": {
-      "zh": "前往 Ford's Theatre",
-      "en": "To Ford's Theatre"
+      "zh": "晚餐後返回 Chinatown",
+      "en": "Return to Chinatown after dinner"
      },
      "desc": {
-      "zh": "公車或叫車約 15 分鐘；沒抽中就直接回 Chinatown（就在附近）。",
-      "en": "About 15 minutes by bus or ride; without a lottery win, head back to Chinatown nearby."
+      "zh": "晚餐後搭地面公車或叫車回住宿，預留 30 分鐘含候車與步行；不再前往 Ford’s Theatre。",
+      "en": "After dinner, return to the lodging by surface bus or ride; allow 30 minutes including waiting and walking."
      },
      "from": "chercher",
-     "to": "fords",
+     "to": "stay-dc",
      "mode": "bus"
-    },
-    {
-     "time": "19:00",
-     "type": "stage",
-     "art": "stage",
-     "title": {
-      "zh": "A Christmas Carol 聖誕頌歌",
-      "en": "A Christmas Carol"
-     },
-     "desc": {
-      "zh": "Ford’s Theatre 歷史劇場。抽到 TodayTix 數位抽籤才去，18:45 前入場。",
-      "en": "Historic Ford's Theatre. Only with a TodayTix lottery win; be seated by 18:45."
-     },
-     "price": {
-      "zh": "TodayTix 數位抽籤 $55",
-      "en": "TodayTix digital lottery $55"
-     },
-     "tags": [
-      "optional"
-     ],
-     "places": [
-      "fords"
-     ],
-     "links": [
-      {
-       "label": {
-        "zh": "官方票",
-        "en": "Tickets"
-       },
-       "url": "https://my.fords.org/overview/13733"
-      },
-      {
-       "label": "TodayTix",
-       "url": "https://www.todaytix.com/washington-dc/shows/26861-a-christmas-carol-fords-dc"
-      }
-     ]
     }
    ],
    "guide": [
@@ -961,8 +925,8 @@ window.TRIP = {
       "en": "2nd floor political history"
      },
      "note": {
-      "zh": "投票制度、選舉物件與抗議文化；連結 Capitol 和 Hamilton。",
-      "en": "Voting, election objects and protest culture; connects to the Capitol and Hamilton."
+      "zh": "投票制度、選舉物件與抗議文化；連結 Capitol 與美國建國史。",
+      "en": "Voting, election objects and protest culture; connects to the Capitol and US founding history."
      },
      "wiki": "https://en.wikipedia.org/wiki/National_Museum_of_American_History",
      "zhWiki": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86",
@@ -1052,8 +1016,8 @@ window.TRIP = {
     "dc"
    ],
    "title": {
-    "zh": "國會、地球儀與國會圖書館",
-    "en": "The Capitol, a wartime globe and the Library of Congress"
+    "zh": "國會、地球儀、國會圖書館與仲夏夜之夢",
+    "en": "The Capitol, a wartime globe, Library of Congress and A Midsummer Night’s Dream"
    },
    "stay": "stay-dc",
    "items": [
@@ -1280,30 +1244,27 @@ window.TRIP = {
       "en": "Library of Congress → theater district"
      },
      "desc": {
-      "zh": "公車或步行到 Penn Quarter；散場後公車／叫車。 終點為尚待選定的劇院附近餐廳；下車到餐廳估 5–10 分鐘，包含在這段交通時間。",
-      "en": "Bus or walk to Penn Quarter; bus or ride after the show. Finish at the dinner area (restaurant not selected); allow 5–10 minutes from the stop to the restaurant within this transfer."
+      "zh": "公車或叫車前往 Harman Hall 周邊晚餐區；餐廳仍待選，限步行到 Harman Hall 約 10–15 分鐘內。",
+      "en": "Bus or ride to the dinner area near Harman Hall. Restaurant pending; choose one within about a 10–15 minute walk of the hall."
      },
      "from": "loc",
-     "to": "pqdinner",
+     "to": "harman_dinner",
      "mode": "bus"
     },
     {
-     "time": "16:45–17:45",
+     "time": "17:00–18:15",
      "type": "food",
      "art": "restaurant",
      "places": [
-      "pqdinner"
-     ],
-     "tags": [
-      "optional"
+      "harman_dinner"
      ],
      "title": {
       "zh": "劇院區提早晚餐",
       "en": "Early dinner near the theater"
      },
      "desc": {
-      "zh": "National Theatre 周邊簡餐（魚、雞肉配青菜），17:45 前吃完、18:00 到劇院。",
-      "en": "A quick meal near the National Theatre (fish or chicken with greens); finish by 17:45, at the theater by 18:00."
+      "zh": "Harman Hall 周邊晚餐，餐廳待選；保留完整用餐時間，18:15 結帳後出發。",
+      "en": "Dinner near Harman Hall; restaurant pending. Allow a full meal and pay by 18:15 before leaving."
      },
      "price": {
       "zh": "約 $15–25",
@@ -1311,59 +1272,48 @@ window.TRIP = {
      }
     },
     {
-     "time": "17:45–18:00",
+     "time": "18:15–18:35",
      "type": "transit",
      "art": "walk",
      "title": {
-      "zh": "晚餐餐廳 → National Theatre",
-      "en": "Dinner → National Theatre"
+      "zh": "晚餐 → Harman Hall",
+      "en": "Dinner → Harman Hall"
      },
      "desc": {
-      "zh": "餐廳尚未選定，僅適用距劇院步行 10 分鐘內的店；預留 15 分鐘含過街及找入口。若改仲夏夜之夢，前往 Harman Hall 的步行另依餐廳位置確認。",
-      "en": "Restaurant is not selected: choose one within a 10-minute walk of National Theatre; allow 15 minutes with crossings and finding the entrance. For A Midsummer Night’s Dream, confirm the walk to Harman Hall separately."
+      "zh": "餐廳待選，先預留 20 分鐘步行及過街；18:35 抵劇院附近，18:45–19:00 取票／驗票。已購優惠票，攜帶年齡證明。",
+      "en": "Restaurant pending: allow 20 minutes walking and crossings; reach the theatre area by 18:35 and collect/check tickets at 18:45–19:00. Bring age ID for the booked offer."
      },
-     "from": "pqdinner",
-     "to": "natltheatre",
-     "mode": "walk",
-     "tags": [
-      "optional"
-     ]
+     "from": "harman_dinner",
+     "to": "harman",
+     "mode": "walk"
     },
     {
-     "time": "19:00",
+     "time": "19:30",
      "type": "stage",
      "art": "stage",
-     "title": "Hamilton",
+     "title": {
+      "zh": "A Midsummer Night’s Dream 仲夏夜之夢",
+      "en": "A Midsummer Night’s Dream"
+     },
      "desc": {
-      "zh": "National Theatre，12/29 或 12/30 擇一場。備案：同晚 19:30 Shakespeare Theatre《仲夏夜之夢》抽籤（Harman Hall，步行約 5 分鐘），兩邊都抽、抽中哪個看哪個。",
-      "en": "National Theatre; one of 12/29 or 12/30. Backup: enter the lottery for A Midsummer Night's Dream at Shakespeare Theatre the same night at 19:30 (Harman Hall, a 5-minute walk) and see whichever you win."
+      "zh": "已購 12/29 19:30 場，使用 35 歲以下優惠，實付共 $43.00。Harman Hall（610 F St NW）；攜帶年齡證明與訂票確認，18:45–19:00 抵達取票／驗票。",
+      "en": "Booked for 12/29 at 19:30 with the under-35 offer; total paid $43.00. Harman Hall, 610 F St NW. Bring age ID and booking confirmation; arrive 18:45–19:00 for collection/admission."
      },
      "price": {
-      "zh": "Lottery $10；一般票另查",
-      "en": "Lottery $10; regular tickets TBC"
+      "zh": "已購：實付 $43.00",
+      "en": "Booked: total paid $43.00"
      },
      "tags": [
-      "option1"
+      "booked"
      ],
      "places": [
-      "natltheatre"
+      "harman"
      ],
      "links": [
       {
        "label": {
-        "zh": "官方票",
-        "en": "Tickets"
-       },
-       "url": "https://www.broadwayatthenational.com/show/hamilton/"
-      },
-      {
-       "label": "Lottery",
-       "url": "https://hamiltonmusical.com/us-tour/lottery/"
-      },
-      {
-       "label": {
-        "zh": "備案：仲夏夜之夢",
-        "en": "Backup: Midsummer"
+        "zh": "演出資訊",
+        "en": "Show information"
        },
        "url": "https://shakespearetheatre.org/events/a-midsummer-nights-dream-26-27/"
       }
@@ -1568,8 +1518,8 @@ window.TRIP = {
     "dc"
    ],
    "title": {
-    "zh": "非裔美國歷史與 Hamilton",
-    "en": "African American history and Hamilton"
+    "zh": "非裔美國歷史與晚餐",
+    "en": "African American history and dinner"
    },
    "stay": "stay-dc",
    "items": [
@@ -1652,34 +1602,31 @@ window.TRIP = {
      "type": "transit",
      "art": "bus",
      "title": {
-      "zh": "National Mall → 劇院區",
-      "en": "National Mall → theater district"
+      "zh": "National Mall → Penn Quarter 晚餐",
+      "en": "National Mall → Penn Quarter dinner"
      },
      "desc": {
-      "zh": "公車到 Penn Quarter。 終點為尚待選定的劇院附近餐廳；下車到餐廳估 5–10 分鐘，包含在這段交通時間。",
-      "en": "Bus to Penn Quarter. Finish at the dinner area (restaurant not selected); allow 5–10 minutes from the stop to the restaurant within this transfer."
+      "zh": "搭地面公車前往 Penn Quarter 晚餐區；餐廳待選，預留候車及下車後步行 5–10 分鐘，包含在交通時段內。",
+      "en": "Surface bus to the Penn Quarter dinner area; restaurant pending. This transfer includes waiting and a 5–10 minute final walk."
      },
      "from": "nmaahc",
      "to": "pqdinner",
      "mode": "bus"
     },
     {
-     "time": "16:45–17:45",
+     "time": "17:00–18:00",
      "type": "food",
      "art": "restaurant",
      "places": [
       "pqdinner"
      ],
-     "tags": [
-      "optional"
-     ],
      "title": {
-      "zh": "劇院區提早晚餐",
-      "en": "Early dinner near the theater"
+      "zh": "Penn Quarter 晚餐",
+      "en": "Dinner in Penn Quarter"
      },
      "desc": {
-      "zh": "National Theatre 周邊簡餐（魚、雞肉配青菜），17:45 前吃完、18:00 到劇院。",
-      "en": "A quick meal near the National Theatre (fish or chicken with greens); finish by 17:45, at the theater by 18:00."
+      "zh": "附近簡餐，魚、雞肉或豆腐配蔬菜及米飯；餐廳待選，18:00 結帳後返回住宿。",
+      "en": "A simple nearby dinner of fish, chicken or tofu with vegetables and rice. Restaurant pending; pay by 18:00, then return to the lodging."
      },
      "price": {
       "zh": "約 $15–25",
@@ -1687,63 +1634,20 @@ window.TRIP = {
      }
     },
     {
-     "time": "17:45–18:00",
+     "time": "18:00–18:30",
      "type": "transit",
-     "art": "walk",
+     "art": "bus",
      "title": {
-      "zh": "晚餐餐廳 → National Theatre",
-      "en": "Dinner → National Theatre"
+      "zh": "晚餐後返回 Chinatown",
+      "en": "Return to Chinatown after dinner"
      },
      "desc": {
-      "zh": "餐廳尚未選定，僅適用距劇院步行 10 分鐘內的店；預留 15 分鐘含過街及找入口。若改仲夏夜之夢，前往 Harman Hall 的步行另依餐廳位置確認。",
-      "en": "Restaurant is not selected: choose one within a 10-minute walk of National Theatre; allow 15 minutes with crossings and finding the entrance. For A Midsummer Night’s Dream, confirm the walk to Harman Hall separately."
+      "zh": "搭地面公車或叫車返回住宿，預留 30 分鐘含候車、下車與步行；晚間休息。",
+      "en": "Allow 30 minutes to return to the lodging by surface bus or ride, including waiting and walking; rest this evening."
      },
      "from": "pqdinner",
-     "to": "natltheatre",
-     "mode": "walk",
-     "tags": [
-      "optional"
-     ]
-    },
-    {
-     "time": "19:00",
-     "type": "stage",
-     "art": "stage",
-     "title": "Hamilton",
-     "desc": {
-      "zh": "National Theatre，與 12/29 場次擇一。備案：同晚 19:30 Shakespeare Theatre《仲夏夜之夢》抽籤（Harman Hall，步行約 5 分鐘），兩邊都抽、抽中哪個看哪個。",
-      "en": "National Theatre; the alternative to 12/29. Backup: enter the lottery for A Midsummer Night's Dream at Shakespeare Theatre the same night at 19:30 (Harman Hall, a 5-minute walk) and see whichever you win."
-     },
-     "price": {
-      "zh": "Lottery $10；一般票另查",
-      "en": "Lottery $10; regular tickets TBC"
-     },
-     "tags": [
-      "option2"
-     ],
-     "places": [
-      "natltheatre"
-     ],
-     "links": [
-      {
-       "label": {
-        "zh": "官方票",
-        "en": "Tickets"
-       },
-       "url": "https://www.broadwayatthenational.com/show/hamilton/"
-      },
-      {
-       "label": "Lottery",
-       "url": "https://hamiltonmusical.com/us-tour/lottery/"
-      },
-      {
-       "label": {
-        "zh": "備案：仲夏夜之夢",
-        "en": "Backup: Midsummer"
-       },
-       "url": "https://shakespearetheatre.org/events/a-midsummer-nights-dream-26-27/"
-      }
-     ]
+     "to": "stay-dc",
+     "mode": "bus"
     }
    ],
    "guide": [
@@ -1847,8 +1751,8 @@ window.TRIP = {
       "en": "4th floor Culture Galleries; tentative"
      },
      "note": {
-      "zh": "從藍調、爵士到搖滾與嘻哈的跨地域傳播，連結 Hamilton 的音樂語彙。",
-      "en": "Blues, jazz, rock and hip-hop spreading across regions; links to Hamilton's musical language."
+      "zh": "從藍調、爵士到搖滾與嘻哈的跨地域傳播。",
+      "en": "Blues, jazz, rock and hip-hop spreading across regions."
      },
      "star": true,
      "wiki": "https://en.wikipedia.org/wiki/Chuck_Berry",
@@ -2460,8 +2364,8 @@ window.TRIP = {
       "en": "Philadelphia Film Society's Ken Russell series, shown in 4K, 111 min. Ken Russell's film of The Who's rock opera with Roger Daltrey, Ann-Margret and Oliver Reed."
      },
      "price": {
-      "zh": "單場票價見購票頁；系列 4 場套票 $40",
-      "en": "Single price on the ticket page; series 4-pack $40"
+      "zh": "學生 $12（需學生證）／一般 $14；線上另加 $2",
+      "en": "Student $12 (ID) / adult $14; $2 online fee"
      },
      "tags": [
       "optional"
@@ -2621,8 +2525,8 @@ window.TRIP = {
       "en": "Marian Anderson Hall, Kimmel Center; Sarah Aldana conducts; about 1 h 50 min. A Strauss-family New Year programme: Voices of Spring, The Blue Danube, the Die Fledermaus overture, the Radetzky March, Suppé's Light Cavalry Overture and Waldteufel's España and Skaters' waltzes."
      },
      "price": {
-      "zh": "Digital Community Rush $29（12/28 開賣）；一般票約 $40 起",
-      "en": "Digital Community Rush $29 (on sale 28 Dec); regular from about $40"
+      "zh": "Community Rush $29（12/28 起查）；Young Friends（21–40 歲）$29 起；一般票約 $40 起",
+      "en": "Community Rush $29 (check from 28 Dec); Young Friends (ages 21–40) from $29; regular from about $40"
      },
      "places": [
       "marian"
@@ -2666,8 +2570,8 @@ window.TRIP = {
       "en": "Frozen rush (Walnut Street Theatre box office)"
      },
      "desc": {
-      "zh": "僅在尚未買票時處理：17:00 起查 RUSH $40，可在票口或線上輸入 Unlock Code RUSH 購買，依餘票。若已拿到 DAY／Under 40／一般票，跳過此項；拿票後再去吃飯。",
-      "en": "Only if still without tickets: from 17:00, check $40 RUSH at the box office or online using Unlock Code RUSH, subject to availability. Skip if DAY, Under 40 or regular tickets are already secured; then go to dinner."
+      "zh": "僅在尚未買票時處理：17:00 起查 RUSH $40，可在票口或線上輸入 Unlock Code RUSH 購買，依餘票。若已拿到 DAY／一般票，跳過此項；拿票後再去吃飯。",
+      "en": "Only if still without tickets: from 17:00, check $40 RUSH at the box office or online using Unlock Code RUSH, subject to availability. Skip if DAY or regular tickets are already secured; then go to dinner."
      },
      "price": {
       "zh": "RUSH $40／DAY $55",
@@ -2753,12 +2657,12 @@ window.TRIP = {
       "en": "Frozen"
      },
      "desc": {
-      "zh": "Walnut Street Theatre。Under 40 / DAY / RUSH 視資格和餘位。",
-      "en": "Walnut Street Theatre. Under-40 / day-of / rush depending on eligibility and seats."
+      "zh": "Walnut Street Theatre。DAY／RUSH 依餘票；Under 40 優惠不適用本場。",
+      "en": "Walnut Street Theatre. Day-of / rush subject to availability; the Under 40 offer does not cover this date."
      },
      "price": {
-      "zh": "優惠票約 $30–55",
-      "en": "Discount tickets about $30–55"
+      "zh": "RUSH $40／DAY $55",
+      "en": "Rush $40 / DAY $55"
      },
      "places": [
       "walnut"
@@ -3004,8 +2908,8 @@ window.TRIP = {
       "en": "Renoir, Cézanne, Matisse's Le Bonheur de vivre and the ensemble hangs. Free tickets release 12/30 at 10:00 ET. Stay longer if no STOMP. This overall visit window includes the lunch/rest and internal walks below; it is not continuous gallery time."
      },
      "price": {
-      "zh": "免費首週日需搶票；一般票另查",
-      "en": "Free first Sunday (book fast); regular ticket TBC"
+      "zh": "1/3 免費，12/30 10:00 登記；平日學生 $5／一般 $30",
+      "en": "Free on 1/3, register 12/30 10:00; other days student $5 / adult $30"
      },
      "places": [
       "barnes"
@@ -3062,12 +2966,12 @@ window.TRIP = {
      "art": "drums",
      "title": "STOMP",
      "desc": {
-      "zh": "Miller Theater，無中場。12/28 查 Community Rush；若有票提早進場。",
-      "en": "Miller Theater, no intermission. Check Community Rush on 12/28; arrive early if you have tickets."
+      "zh": "Miller Theater，無中場。12/28 查 Community Rush；現場 Rush 1/3 11:00 起；若有票提早進場。",
+      "en": "Miller Theater, no intermission. Check Community Rush on 12/28; in-person rush from 11:00 on 1/3; arrive early if you have tickets."
      },
      "price": {
-      "zh": "SEPTA 優惠後 $58；Rush 約 $50 以下",
-      "en": "$58 with SEPTA discount; rush about $50 or less"
+      "zh": "Rush 平均 $46；SEPTA 優惠後 $58",
+      "en": "Rush averages $46; $58 with SEPTA discount"
      },
      "places": [
       "miller"
@@ -3595,7 +3499,10 @@ window.TRIP = {
       "zh": "爵士年代的華麗舞台。Telecharge 是官方一般票售票平台；1/3 報名 Lottery，1/4 票口 Rush $40／學生 $25，依餘票。",
       "en": "A lavish Jazz Age staging. Telecharge sells official regular tickets; enter the lottery on 1/3, or ask about box-office rush on 1/4 ($40 / student $25), subject to availability."
      },
-     "price": "Lottery $45 / Rush $40",
+     "price": {
+      "zh": "Lottery $45／Rush $40／學生 Rush $25",
+      "en": "Lottery $45 / Rush $40 / Student rush $25"
+     },
      "places": [
       "broadwaytheatre"
      ],
@@ -3789,8 +3696,8 @@ window.TRIP = {
       "en": "Vince Giordano & the Nighthawks at Birdland"
      },
      "desc": {
-      "zh": "重現 1920–30 年代 Hot Jazz 的樂團，用老樂譜與當年樂器演奏。條件式安排，不和劇票同時預購：1/4 15:00 Maybe Happy Ending 開獎後再買。有劇票 → 看 17:30 場、18:35 離場；沒劇票 → 1/5 查 Rush，仍沒票就改看 20:30 場。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。 晚餐在 Birdland 場內，無餐廳外移動；到場後先點餐，開演前可用時間只有約 15 分鐘，需於演出中用餐，最晚離場前 15 分鐘結帳。若未買 Birdland 票，需另選晚餐，不能把低消當成已吃過。 有 MHE 票時 18:20 結帳、18:35 離場，留 15 分鐘步行及後續驗票；沒劇票可聽完整場。",
-      "en": "A band recreating 1920s–30s hot jazz from period arrangements and instruments. Conditional — not bought together with theatre tickets: buy after the Maybe Happy Ending drawing (1/4 15:00). With theatre tickets → the 17:30 set, leave 18:35; without → try rush on 1/5, else switch to the 20:30 set. Doors 16:30; dinner inside ($20 food/drink minimum per person per set). Dinner is inside Birdland with no external walk. Order on arrival; only about 15 minutes precede the show, so eat during it and settle the bill at least 15 minutes before leaving. Without Birdland tickets, arrange another dinner. With MHE tickets, settle at 18:20 and leave at 18:35 for the 15-minute walk and subsequent admission; without theatre tickets, stay for the full set."
+      "zh": "重現 1920–30 年代 Hot Jazz 的樂團，用老樂譜與當年樂器演奏。條件式安排，不和劇票同時預購：1/4 15:00 Maybe Happy Ending 開獎後再買。有劇票 → 看 17:30 場、18:35 離場；沒劇票 → 1/5 查 Rush，仍沒票就改看 20:30 場。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。 晚餐在 Birdland 場內，無餐廳外移動；到場後先點餐，開演前可用時間只有約 15 分鐘，需於演出中用餐，最晚離場前 15 分鐘結帳。若未買 Birdland 票，需另選晚餐，不能把低消當成已吃過。 有 MHE 票時 18:20 結帳、18:35 離場，留 15 分鐘步行及後續驗票；沒劇票可聽完整場。 學生半價只限平日晚場（可詢問 20:30 場），需學生證並以電話或 email 預訂；17:30 場不適用。",
+      "en": "A band recreating 1920s–30s hot jazz from period arrangements and instruments. Conditional — not bought together with theatre tickets: buy after the Maybe Happy Ending drawing (1/4 15:00). With theatre tickets → the 17:30 set, leave 18:35; without → try rush on 1/5, else switch to the 20:30 set. Doors 16:30; dinner inside ($20 food/drink minimum per person per set). Dinner is inside Birdland with no external walk. Order on arrival; only about 15 minutes precede the show, so eat during it and settle the bill at least 15 minutes before leaving. Without Birdland tickets, arrange another dinner. With MHE tickets, settle at 18:20 and leave at 18:35 for the 15-minute walk and subsequent admission; without theatre tickets, stay for the full set. Students get 50% off weekday late sets only (ask about 20:30), with ID, booked by phone or email; not the 17:30 set."
      },
      "price": {
       "zh": "約 $25–46",
@@ -3831,12 +3738,12 @@ window.TRIP = {
      "art": "stage",
      "title": "Maybe Happy Ending",
      "desc": {
-      "zh": "兩位機器人的細膩故事。抽籤：1/4 00:00–15:00（Telecharge），10:00、15:00 開獎；未中則 1/5 查 Digital Rush。",
-      "en": "A tender story of two robots. Lottery: 1/4 00:00–15:00 (Telecharge), drawings 10:00 and 15:00; if you lose, try Digital Rush on 1/5."
+      "zh": "兩位機器人的細膩故事。抽籤：1/4 00:00–15:00（Telecharge），10:00、15:00 開獎；未中則 1/5 10:00 起到 Belasco Theatre 票口查 Rush $49；早上與 Met 衝突，離開 Met 後先問餘票。完售時票口可能有站票 $42。",
+      "en": "A tender story of two robots. Lottery: 1/4 00:00–15:00 (Telecharge), drawings 10:00 and 15:00; if you lose, $49 rush is sold at the Belasco Theatre box office from 10:00 on 1/5. That clashes with the Met, so ask about remaining tickets afterwards. Standing room ($42) may be sold there if the show is sold out."
      },
      "price": {
-      "zh": "Lottery 約 $45–59／Rush $49",
-      "en": "Lottery about $45–59 / Rush $49"
+      "zh": "Lottery $20.64／Rush $49／站票 $42",
+      "en": "Lottery $20.64 / Rush $49 / Standing room $42"
      },
      "places": [
       "belasco"
@@ -4090,8 +3997,8 @@ window.TRIP = {
     "nyc"
    ],
    "title": {
-    "zh": "星夜、現代藝術、Louis Armstrong 與 MJ",
-    "en": "The Starry Night, modern art, Louis Armstrong and MJ"
+    "zh": "星夜、現代藝術、Louis Armstrong 與 Wicked",
+    "en": "The Starry Night, modern art, Louis Armstrong and Wicked"
    },
    "stay": "stay-nyc",
    "items": [
@@ -4203,8 +4110,8 @@ window.TRIP = {
       "en": "David Ostwald's Louis Armstrong Eternity Band at Birdland"
      },
      "desc": {
-      "zh": "Birdland 每週三的長青傳統爵士場：小型樂團演奏 Louis Armstrong 曲目，小號、長號、單簧管、鋼琴、班卓與低音號集體即興。條件式安排：1/5 15:00 MJ 抽籤結束、結果出來後再買。有 MJ 票 → 看 17:30 場、18:30 離場；沒票 → 可聽完整場（本日只有 17:30 場），晚上查 TKTS 或自由。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。 晚餐在 Birdland 場內，無餐廳外移動；到場後先點餐，開演前可用時間只有約 15 分鐘，需於演出中用餐，最晚離場前 15 分鐘結帳。若未買 Birdland 票，需另選晚餐，不能把低消當成已吃過。 有 MJ 票時 18:15 結帳、18:30 離場；原 18:45 離開後只剩 15 分鐘走路與入場，太緊。沒 MJ 票則可聽完整場。",
-      "en": "Birdland's long-running Wednesday trad-jazz set: a small band playing Louis Armstrong repertoire, with trumpet, trombone, clarinet, piano, banjo and tuba improvising together. Conditional: buy after the MJ lottery closes on 1/5 15:00. With MJ tickets → the 17:30 set, leave 18:30; without → stay for the whole set (only a 17:30 set today), then TKTS or a free evening. Doors 16:30; dinner inside ($20 food/drink minimum per person per set). Dinner is inside Birdland with no external walk. Order on arrival; only about 15 minutes precede the show, so eat during it and settle the bill at least 15 minutes before leaving. Without Birdland tickets, arrange another dinner. With MJ tickets, settle at 18:15 and leave at 18:30. Leaving at 18:45 allowed only 15 minutes for the walk and admission, which was too tight. Without MJ tickets, stay for the complete set."
+      "zh": "Birdland 每週三的長青傳統爵士場：小型樂團演奏 Louis Armstrong 曲目，小號、長號、單簧管、鋼琴、班卓與低音號集體即興。條件式安排：1/5 15:00 Wicked 抽籤結束、結果出來後再買。有 Wicked 票 → 看 17:30 場、18:30 離場；沒票 → 可聽完整場（本日只有 17:30 場），晚上查 TKTS 或自由。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。 晚餐在 Birdland 場內，無餐廳外移動；到場後先點餐，開演前可用時間只有約 15 分鐘，需於演出中用餐，最晚離場前 15 分鐘結帳。若未買 Birdland 票，需另選晚餐，不能把低消當成已吃過。 有 Wicked 票時 18:15 結帳、18:30 離場；原 18:45 離開後只剩 15 分鐘走路與入場，太緊。沒 Wicked 票則可聽完整場。",
+      "en": "Birdland's long-running Wednesday trad-jazz set: a small band playing Louis Armstrong repertoire, with trumpet, trombone, clarinet, piano, banjo and tuba improvising together. Conditional: buy after the Wicked lottery closes on 1/5 15:00. With Wicked tickets → the 17:30 set, leave 18:30; without → stay for the whole set (only a 17:30 set today), then TKTS or a free evening. Doors 16:30; dinner inside ($20 food/drink minimum per person per set). Dinner is inside Birdland with no external walk. Order on arrival; only about 15 minutes precede the show, so eat during it and settle the bill at least 15 minutes before leaving. Without Birdland tickets, arrange another dinner. With Wicked tickets, settle at 18:15 and leave at 18:30. Leaving at 18:45 allowed only 15 minutes for the walk and admission, which was too tight. Without Wicked tickets, stay for the complete set."
      },
      "price": {
       "zh": "約 $35–46",
@@ -4228,32 +4135,32 @@ window.TRIP = {
      "type": "transit",
      "art": "walk",
      "title": {
-      "zh": "Birdland → Neil Simon Theatre",
-      "en": "Birdland → Neil Simon Theatre"
+      "zh": "Birdland → Gershwin Theatre",
+      "en": "Birdland → Gershwin Theatre"
      },
      "desc": {
-      "zh": "步行估 15–20 分鐘含過街，18:50 前到 Neil Simon Theatre；留 10 分鐘驗票安檢，天候不佳需更早離開 Birdland。",
-      "en": "Allow 15–20 minutes on foot with crossings to Neil Simon Theatre by 18:50, leaving ten minutes for admission/security. Leave Birdland earlier in poor weather."
+      "zh": "步行估 15–20 分鐘含過街，18:50 前到 Gershwin Theatre（222 W 51st St，入口在 50th 與 51st St 之間的通道）；留 10 分鐘驗票安檢，天候不佳需更早離開 Birdland。",
+      "en": "Allow 15–20 minutes on foot with crossings to Gershwin Theatre by 18:50 (222 W 51st St; enter through the arcade between 50th and 51st Streets), leaving ten minutes for admission/security. Leave Birdland earlier in poor weather."
      },
      "from": "birdland",
-     "to": "neilsimon",
+     "to": "gershwin",
      "mode": "walk"
     },
     {
-     "time": "19:00–21:30",
+     "time": "19:00–21:45",
      "type": "stage",
      "art": "stage",
-     "title": "MJ The Musical",
+     "title": "Wicked",
      "desc": {
-      "zh": "Michael Jackson 的舞蹈、音樂與製作幕後。抽籤：1/5 09:00–15:00（Broadway Direct），中籤 60 分鐘內付款。",
-      "en": "Michael Jackson's dance, music and the making of an album. Lottery: 1/5 09:00–15:00 (Broadway Direct); winners pay within 60 minutes."
+      "zh": "《女巫前傳》：《綠野仙蹤》之前，Elphaba 與 Glinda 兩位女巫的友情故事。全長 2 小時 45 分，含一次中場休息。抽籤：1/5 09:00–15:00（Broadway Direct），中籤 60 分鐘內付款。衣帽間不收背包與行李，請輕裝前往。學生票 $59 需大學證件、限票口購買，只適用當月部分週二至週四場次，1/6 先問票口。官網未列一般 Rush，Playbill 列 $45，也需向票口確認。",
+      "en": "The untold friendship of Elphaba and Glinda, the witches of Oz, before Dorothy arrives. Runs 2 h 45 min including one intermission. Lottery: 1/5 09:00–15:00 (Broadway Direct); winners pay within 60 minutes. Coat check takes no bags or luggage, so travel light. Student tickets are $59 with college ID, box office only, for select Tue–Thu performances in the current month; ask about 1/6. The official site lists no general rush; Playbill lists $45, so confirm with the box office."
      },
      "price": {
-      "zh": "Lottery 約 $49，以平台為準",
-      "en": "Lottery about $49; check the platform"
+      "zh": "Lottery $55（含手續費）／學生 $59（限部分場次）",
+      "en": "Lottery $55 including fees / Student $59 (select shows)"
      },
      "places": [
-      "neilsimon"
+      "gershwin"
      ],
      "links": [
       {
@@ -4261,11 +4168,11 @@ window.TRIP = {
         "zh": "官方票",
         "en": "Tickets"
        },
-       "url": "https://newyork.mjthemusical.com/zh/tickets/"
+       "url": "https://www.wickedthemusical.com/tickets/"
       },
       {
        "label": "Lottery",
-       "url": "https://lottery.broadwaydirect.com/show/mj-ny/"
+       "url": "https://lottery.broadwaydirect.com/show/wicked/"
       }
      ]
     }
@@ -4654,8 +4561,8 @@ window.TRIP = {
       "en": "The High Society New Orleans Jazz Band at Birdland"
      },
      "desc": {
-      "zh": "傳統紐奧良爵士小樂團，小號、長號、單簧管與節奏組集體即興，各自輪流獨奏。條件式安排：Friday Forty（1/1）或當日 Rush 結果確定後再買。有劇票 → 看 17:30 場、18:35 離場；沒劇票 → 改看 20:30 場（或兩場都留）。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。 晚餐在 Birdland 場內，無餐廳外移動；到場後先點餐，開演前可用時間只有約 15 分鐘，需於演出中用餐，最晚離場前 15 分鐘結帳。若未買 Birdland 票，需另選晚餐，不能把低消當成已吃過。 有 Harry Potter 票時改 18:20 結帳、18:35 離場，配合 15 分鐘步行；沒劇票可留完整場。",
-      "en": "A traditional New Orleans small band: trumpet, trombone, clarinet and rhythm section improvising together, each taking solos. Conditional: buy once Friday Forty (1/1) or same-day rush is settled. With theatre tickets → the 17:30 set, leave 18:35; without → the 20:30 set (or stay for both). Doors 16:30; dinner inside ($20 food/drink minimum per person per set). Dinner is inside Birdland with no external walk. Order on arrival; only about 15 minutes precede the show, so eat during it and settle the bill at least 15 minutes before leaving. Without Birdland tickets, arrange another dinner. With Harry Potter tickets, settle at 18:20 and leave at 18:35 for the 15-minute walk; without theatre tickets, stay for the complete set."
+      "zh": "傳統紐奧良爵士小樂團，小號、長號、單簧管與節奏組集體即興，各自輪流獨奏。條件式安排：Friday Forty（1/1）或當日 Rush 結果確定後再買。有劇票 → 看 17:30 場、18:35 離場；沒劇票 → 改看 20:30 場（或兩場都留）。16:30 開門，在場內用晚餐（每人每場餐飲低消 $20）。 晚餐在 Birdland 場內，無餐廳外移動；到場後先點餐，開演前可用時間只有約 15 分鐘，需於演出中用餐，最晚離場前 15 分鐘結帳。若未買 Birdland 票，需另選晚餐，不能把低消當成已吃過。 有 Harry Potter 票時改 18:20 結帳、18:35 離場，配合 15 分鐘步行；沒劇票可留完整場。 學生半價只限平日晚場（可詢問 20:30 場），需學生證並以電話或 email 預訂；17:30 場不適用。",
+      "en": "A traditional New Orleans small band: trumpet, trombone, clarinet and rhythm section improvising together, each taking solos. Conditional: buy once Friday Forty (1/1) or same-day rush is settled. With theatre tickets → the 17:30 set, leave 18:35; without → the 20:30 set (or stay for both). Doors 16:30; dinner inside ($20 food/drink minimum per person per set). Dinner is inside Birdland with no external walk. Order on arrival; only about 15 minutes precede the show, so eat during it and settle the bill at least 15 minutes before leaving. Without Birdland tickets, arrange another dinner. With Harry Potter tickets, settle at 18:20 and leave at 18:35 for the 15-minute walk; without theatre tickets, stay for the complete set. Students get 50% off weekday late sets only (ask about 20:30), with ID, booked by phone or email; not the 17:30 set."
      },
      "price": {
       "zh": "約 $35–46",
@@ -4693,12 +4600,12 @@ window.TRIP = {
      "art": "stage",
      "title": "Harry Potter and the Cursed Child",
      "desc": {
-      "zh": "舞台魔術與沉浸式劇場。Friday Forty：12/28（一）00:01 起報名，1/1（五）13:00 截止，13:00–17:00 通知中籤；未中則 1/7 10:00 票口 Rush。",
-      "en": "Stage magic and immersive theater. Friday Forty: enter from Mon 12/28 00:01 until Fri 1/1 13:00; winners notified 13:00–17:00. Otherwise, box-office rush at 10:00 on 1/7."
+      "zh": "舞台魔術與沉浸式劇場。Friday Forty：12/28（一）00:01 起報名，1/1（五）13:00 截止，13:00–17:00 通知中籤；未中則 1/7 10:00 向票口詢問 Rush（TDF 列 $49，其他來源未列，先確認）。",
+      "en": "Stage magic and immersive theater. Friday Forty: enter from Mon 12/28 00:01 until Fri 1/1 13:00; winners notified 13:00–17:00. Otherwise ask the box office about rush at 10:00 on 1/7 (TDF lists $49; other sources do not, so confirm first)."
      },
      "price": {
-      "zh": "Lottery $40 / Rush 約 $49",
-      "en": "Lottery $40 / Rush about $49"
+      "zh": "Lottery $40／Rush $49（待確認）",
+      "en": "Lottery $40 / Rush $49 (unconfirmed)"
      },
      "places": [
       "lyric"
@@ -5026,7 +4933,7 @@ window.TRIP = {
       "zh": "二戰情報行動的快節奏音樂喜劇。",
       "en": "A fast-paced musical comedy about a WWII intelligence operation."
      },
-     "price": "Lottery $39 / Rush $49",
+     "price": "Lottery $49 / Rush $49",
      "places": [
       "golden"
      ],
@@ -6649,10 +6556,13 @@ window.TRIP = {
       "en": "Mapparium"
      },
      "desc": {
-      "zh": "1935 年彩色玻璃球、歷史疆界、球內聲學。",
-      "en": "A 1935 stained-glass globe: historic borders and the acoustics inside."
+      "zh": "1935 年彩色玻璃球、歷史疆界、球內聲學。學生票需學生證，優惠票只能現場購買。",
+      "en": "A 1935 stained-glass globe: historic borders and the acoustics inside. Student tickets need valid ID; discounted tickets are sold in person only."
      },
-     "price": "$10",
+     "price": {
+      "zh": "一般 $10／學生 $8",
+      "en": "Adult $10 / Student $8"
+     },
      "places": [
       "mapparium"
      ],
