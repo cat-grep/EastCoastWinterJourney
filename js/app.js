@@ -104,15 +104,15 @@
     const type = TYPES[it.type];
     const label = `${type.en.toUpperCase().split(' ')[0]} / ${pad(day.n)}.${pad(i + 1)}`;
     const art = illustration(it.type, it.art, label);
-    const search = esc([plain(it.title), plain(it.desc), plain(it.price), type.zh, type.en].join(' '));
+    const search = esc([plain(it.title), plain(it.desc), plain(it.price), plain(it.bike), type.zh, type.en].join(' '));
     if (it.type === 'transit') {
       const inter = it.mode === 'train' || it.mode === 'flight';
       const maps = !it.from ? '' : inter ? mapLink(it.from) + mapLink(it.to)
         : ext(gmDir(P[it.from].q, P[it.to].q, it.mode === 'walk' ? 'walking' : it.mode === 'car' ? 'driving' : 'transit'), PIN + t({ zh: 'Google Maps 路線', en: 'Google Maps directions' }), 'link maplink');
       return `<article class="activity transit" data-type="transit" data-search="${search}">` +
         `<div class="time"><span>${t(it.time)}</span></div><figure class="thumb">${art}</figure>` +
-        `<div><h3>${t(it.title)} ${tagsHtml(it.tags)}</h3><p>${t(it.desc)}</p>${it.price ? `<div class="price">${t(it.price)}</div>` : ''}` +
-        `<div class="links">${maps}${(it.links || []).map(l => ext(l.url, t(l.label))).join('')}</div></div></article>`;
+        `<div><h3>${t(it.title)} ${tagsHtml(it.tags)}</h3><p>${t(it.desc)}</p>${it.bike ? `<p class="alt-bike"><b>${t({ zh: '單車替代', en: 'By bike' })}</b> ${it.bikeFrom ? t({ zh: `借車站：${it.bikeFrom}。`, en: `Pick up at ${it.bikeFrom}. ` }) : ''}${t(it.bike)}</p>` : ''}${it.price ? `<div class="price">${t(it.price)}</div>` : ''}` +
+        `<div class="links">${maps}${it.bike && it.from ? ext(gmDir(P[it.from].q, P[it.to].q, 'bicycling'), PIN + t({ zh: '單車路線', en: 'Bike route' }), 'link maplink') : ''}${(it.links || []).map(l => ext(l.url, t(l.label))).join('')}</div></div></article>`;
     }
     const places = it.places || [];
     let ph = null, note = null;
@@ -152,7 +152,7 @@
     const stay = d.stay ? `<p class="stay-line"><b>${t({ zh: '宿', en: 'Stay' })}</b> ${mapLink(d.stay)}</p>` : `<p class="stay-line"><b>${t({ zh: '返程', en: 'Home' })}</b> ${t(TRIP.homeLabel || { zh: '搭機返程', en: 'Flying home' })}</p>`;
     const hasMap = info.stops.length || info.segments.length;
     return `<section class="day" id="day-${d.n}" data-n="${d.n}" data-city="${d.cities.join(' ')}">` +
-      `<header class="day-head"><div class="day-no">${pad(d.n)}</div><div><p class="eyebrow">${t(d.label)} / ${cityLbl.map(t).join(' → ')}</p><h2>${t(d.title)}</h2>${stay}</div>` +
+      `<header class="day-head"><div class="day-no">${pad(d.n)}</div><div><p class="eyebrow">${t(d.label)} / ${cityLbl.map(t).join(' → ')}</p><h2>${t(d.title)}</h2>${stay}${d.weather ? `<p class="stay-line"><b>${t({ zh: '天氣', en: 'Weather' })}</b> ${t(d.weather)}</p>` : ''}</div>` +
       (hasMap ? `<button class="daymap-btn" type="button" aria-expanded="false">${t({ zh: '當日移動地圖', en: 'Day route map' })}</button>` : '') + `</header>` +
       `<div class="day-body"><div class="day-list">${d.items.map((it, i) => itemHtml(d, it, i)).join('')}${guideHtml(d)}</div>` +
       `<aside class="day-map"><div class="mapbox"></div><p class="hint">${t({ zh: '點行程或編號可在地圖上定位；點地圖標記可跳到對應行程。', en: 'Tap an item or its number to find it on the map; tap a marker to jump to the item.' })}</p></aside></div></section>`;

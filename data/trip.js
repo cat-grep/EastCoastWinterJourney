@@ -170,7 +170,7 @@ window.TRIP = {
    "stay": "stay-dc",
    "items": [
     {
-     "time": "18:30",
+     "time": "約 17:30",
      "type": "transit",
      "art": "train",
      "title": {
@@ -183,7 +183,10 @@ window.TRIP = {
      }
     },
     {
-     "time": "18:30–19:30",
+     "time": {
+      "zh": "晚上",
+      "en": "Evening"
+     },
      "type": "transit",
      "art": "bus",
      "title": "Union Station → Chinatown",
@@ -197,8 +200,8 @@ window.TRIP = {
     },
     {
      "time": {
-      "zh": "19:30 後入住",
-      "en": "Check-in after 19:30"
+      "zh": "入住",
+      "en": "Check-in"
      },
      "type": "stay",
      "art": "stay",
@@ -218,43 +221,45 @@ window.TRIP = {
      ]
     },
     {
-     "time": "19:45–20:00",
+     "time": {
+      "zh": "晚上",
+      "en": "Evening"
+     },
      "type": "transit",
      "art": "walk",
      "title": {
-      "zh": "Chinatown → 晚餐餐廳",
-      "en": "Chinatown → dinner"
+      "zh": "前往 Reren 晚餐",
+      "en": "Walk to Reren dinner"
      },
      "desc": {
-      "zh": "步行預留 10–15 分鐘；完成入住後才出發。",
-      "en": "Allow 10–15 minutes to walk after check-in."
+      "zh": "若從住宿出發，步行估 5–10 分鐘。",
+      "en": "If leaving from the lodging, allow an estimated 5–10 minutes walking."
      },
      "from": "stay-dc",
-     "to": "chinatownexpress",
+     "to": "reren",
      "mode": "walk"
     },
     {
-     "time": "20:00–20:45",
+     "time": {
+      "zh": "晚上",
+      "en": "Evening"
+     },
      "type": "food",
      "art": "cafe",
-     "title": {
-      "zh": "聖誕夜晚餐備案",
-      "en": "Christmas night dinner backups"
-     },
+     "title": "Reren",
      "desc": {
-      "zh": "聖誕節多數餐廳休息，依序：① Chinatown 中餐館（多數聖誕照常營業，如 Chinatown Express 746 6th St NW，出發前查營業）；② 抵達 Union Station 時先買外帶（聖誕縮短營業）；③ 自備常溫晚餐（燕麥、堅果、即食蛋白質）。 若住處用自備餐，跳過前後餐廳步行；餐廳未開或入住延誤，就改自備餐。",
-      "en": "Most restaurants close on Christmas. In order: (1) a Chinatown Chinese restaurant (most stay open, e.g. Chinatown Express, 746 6th St NW — check first); (2) takeout at Union Station on arrival (short holiday hours); (3) a packed shelf-stable dinner. Skip the restaurant walks if eating packed food at the lodging; use packed food if restaurants are closed or check-in runs late."
-     },
-     "price": {
-      "zh": "約 $12–22",
-      "en": "About $12–22"
+      "zh": "Chinatown 分店。",
+      "en": "Chinatown branch."
      },
      "places": [
-      "chinatownexpress"
+      "reren"
      ]
     },
     {
-     "time": "20:45–21:00",
+     "time": {
+      "zh": "晚上",
+      "en": "Evening"
+     },
      "type": "transit",
      "art": "walk",
      "title": {
@@ -265,11 +270,15 @@ window.TRIP = {
       "zh": "步行與路口等候時間為規劃估算，依當日入口及天候調整。",
       "en": "Planning allowance for walking and crossings; adjust for the actual entrance and weather."
      },
-     "from": "chinatownexpress",
+     "from": "reren",
      "to": "stay-dc",
      "mode": "walk"
     }
-   ]
+   ],
+   "weather": {
+    "zh": "DC 5／-2°C，晚上晴朗（12/25 預報）",
+    "en": "DC 5 / -2°C, clear evening (forecast of 25 Dec)"
+   }
   },
   {
    "n": 2,
@@ -288,7 +297,10 @@ window.TRIP = {
    "stay": "stay-dc",
    "items": [
     {
-     "time": "09:30–10:00",
+     "time": {
+      "zh": "早上",
+      "en": "Morning"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -378,7 +390,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "17:00–17:45",
+     "time": {
+      "zh": "傍晚",
+      "en": "Early evening"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -394,7 +409,10 @@ window.TRIP = {
      "mode": "bus"
     },
     {
-     "time": "18:15–18:30",
+     "time": {
+      "zh": "傍晚",
+      "en": "Early evening"
+     },
      "type": "transit",
      "art": "walk",
      "title": {
@@ -446,7 +464,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "20:00–20:15",
+     "time": {
+      "zh": "晚上",
+      "en": "Evening"
+     },
      "type": "transit",
      "art": "walk",
      "title": {
@@ -682,7 +703,11 @@ window.TRIP = {
       "lic": "CC BY 4.0"
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "DC 9／1°C，大致晴（12/25 預報）",
+    "en": "DC 9 / 1°C, mostly sunny (forecast of 25 Dec)"
+   }
   },
   {
    "n": 3,
@@ -711,7 +736,11 @@ window.TRIP = {
       "en": "Private plans"
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "DC 9／2°C，13:00 後可能下雨（50%），晚上 70%；帶雨具（12/25 預報）",
+    "en": "DC 9 / 2°C, chance of rain after 13:00 (50%), 70% at night; bring rain gear (forecast of 25 Dec)"
+   }
   },
   {
    "n": 4,
@@ -730,7 +759,10 @@ window.TRIP = {
    "stay": "stay-dc",
    "items": [
     {
-     "time": "09:30–10:00",
+     "time": {
+      "zh": "早上",
+      "en": "Morning"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -853,7 +885,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "18:15–18:45",
+     "time": {
+      "zh": "傍晚",
+      "en": "Early evening"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -1003,7 +1038,11 @@ window.TRIP = {
       "lic": "CC BY-SA 3.0"
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "DC 9／-1°C，13:00 前可能下雨（60%），之後轉晴；陣風約 60 km/h，傘不好撐，穿防水外套（12/25 預報）",
+    "en": "DC 9 / -1°C, rain likely before 13:00 (60%), then clearing; gusts near 60 km/h, so a waterproof coat beats an umbrella (forecast of 25 Dec)"
+   }
   },
   {
    "n": 5,
@@ -1022,7 +1061,10 @@ window.TRIP = {
    "stay": "stay-dc",
    "items": [
     {
-     "time": "08:00–08:30",
+     "time": {
+      "zh": "早上",
+      "en": "Morning"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -1280,8 +1322,8 @@ window.TRIP = {
       "en": "Dinner → Harman Hall"
      },
      "desc": {
-      "zh": "餐廳待選，先預留 20 分鐘步行及過街；18:35 抵劇院附近，18:45–19:00 取票／驗票。已購優惠票，攜帶年齡證明。",
-      "en": "Restaurant pending: allow 20 minutes walking and crossings; reach the theatre area by 18:35 and collect/check tickets at 18:45–19:00. Bring age ID for the booked offer."
+      "zh": "餐廳待選，先預留 20 分鐘步行及過街。",
+      "en": "Restaurant pending: allow 20 minutes walking and crossings."
      },
      "from": "harman_dinner",
      "to": "harman",
@@ -1296,12 +1338,12 @@ window.TRIP = {
       "en": "A Midsummer Night’s Dream"
      },
      "desc": {
-      "zh": "已購 12/29 19:30 場，使用 35 歲以下優惠，實付共 $43.00。Harman Hall（610 F St NW）；攜帶年齡證明與訂票確認，18:45–19:00 抵達取票／驗票。",
-      "en": "Booked for 12/29 at 19:30 with the under-35 offer; total paid $43.00. Harman Hall, 610 F St NW. Bring age ID and booking confirmation; arrive 18:45–19:00 for collection/admission."
+      "zh": "Harman Hall（610 F St NW）；開演前提早抵達。優惠購票參考：① 35 歲（含）以下：官網選位前在 promo code 欄輸入 35U27，限指定座位區、依餘票，入場者都須符合年齡並帶證件。② Rush：開演前 1 小時只在現場票口賣，$40 起，售完場次不提供，部分座位視線受阻。票口每日 12:00–18:00，202-547-1122。",
+      "en": "Harman Hall, 610 F St NW; arrive ahead of the start. Discount options: (1) Ages 35 and under: enter promo code 35U27 on the official site before choosing seats; select zones, subject to availability, and everyone using these tickets must qualify and bring photo ID. (2) Rush: in person at the box office one hour before the show, from $40, not for sold-out shows, some views obstructed. Box office daily 12:00–18:00, 202-547-1122."
      },
      "price": {
-      "zh": "已購：實付 $43.00",
-      "en": "Booked: total paid $43.00"
+      "zh": "35 歲（含）以下約 $39（指定區）／Rush $40 起",
+      "en": "Ages 35 and under about $39 (select zones) / rush from $40"
      },
      "tags": [
       "booked"
@@ -1316,6 +1358,20 @@ window.TRIP = {
         "en": "Show information"
        },
        "url": "https://shakespearetheatre.org/events/a-midsummer-nights-dream-26-27/"
+      },
+      {
+       "label": {
+        "zh": "35 歲（含）以下優惠",
+        "en": "35 and under offer"
+       },
+       "url": "https://shakespearetheatre.org/tickets-and-events/special-offers/under-35/"
+      },
+      {
+       "label": {
+        "zh": "折扣與 Rush",
+        "en": "Discounts and rush"
+       },
+       "url": "https://shakespearetheatre.org/tickets-and-events/special-offers/discount-tickets"
       }
      ]
     }
@@ -1505,7 +1561,11 @@ window.TRIP = {
      "wiki": "https://en.wikipedia.org/wiki/Waldseemüller_map",
      "zhWiki": "https://zh.wikipedia.org/wiki/瓦尔德泽米勒地图"
     }
-   ]
+   ],
+   "weather": {
+    "zh": "DC 8／-2°C，大致晴（12/25 預報）",
+    "en": "DC 8 / -2°C, mostly sunny (forecast of 25 Dec)"
+   }
   },
   {
    "n": 6,
@@ -1518,13 +1578,16 @@ window.TRIP = {
     "dc"
    ],
    "title": {
-    "zh": "非裔美國歷史與晚餐",
-    "en": "African American history and dinner"
+    "zh": "非裔美國歷史與郵政博物館",
+    "en": "African American history and the National Postal Museum"
    },
    "stay": "stay-dc",
    "items": [
     {
-     "time": "08:00–09:30",
+     "time": {
+      "zh": "早上",
+      "en": "Morning"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -1537,10 +1600,14 @@ window.TRIP = {
      },
      "from": "stay-dc",
      "to": "nmaahc",
-     "mode": "bus"
+     "mode": "bus",
+     "bike": {
+      "zh": "Capital Bikeshare，約 10–15 分鐘：Pennsylvania Ave 中央自行車道 → 15th St 自行車道，還在 15th St & Constitution Ave NW。一般車約 $3（$1＋每分鐘 $0.15），電動車約 $6（$1＋每分鐘 $0.35）。",
+      "en": "Capital Bikeshare, about 10–15 min: Pennsylvania Ave centre bike lanes → 15th St bike lanes; dock at 15th St & Constitution Ave NW. About $3 classic ($1 + $0.15/min), $6 ebike ($1 + $0.35/min)."
+     }
     },
     {
-     "time": "10:00–16:15",
+     "time": "10:00–14:30",
      "type": "history",
      "art": "history",
      "title": {
@@ -1548,8 +1615,8 @@ window.TRIP = {
       "en": "National Museum of African American History and Culture"
      },
      "desc": {
-      "zh": "奴隸制度、民權運動、音樂、體育與視覺藝術。建議預約 10:00 入場。 此為整體參觀時段，已包含下列午餐／休息及館內步行，不是全程連續看展。",
-      "en": "Slavery, civil rights, music, sports and visual art. Book the 10:00 entry if possible. This overall visit window includes the lunch/rest and internal walks below; it is not continuous gallery time."
+      "zh": "已預約 10:00 入場；先看歷史主展，13:00–14:00 館內午餐後，14:00–14:30 精選一處文化展，14:30 離館前往郵政博物館。此整體時段含午餐及館內步行，無法完整看遍全部樓層。",
+      "en": "Booked entry at 10:00. Prioritise the history galleries, lunch inside 13:00–14:00, then one selected cultural gallery 14:00–14:30. Leave at 14:30 for the Postal Museum. This window includes lunch and internal walking; it is not enough for every floor."
      },
      "price": {
       "zh": "免費定時票",
@@ -1598,23 +1665,75 @@ window.TRIP = {
      ]
     },
     {
-     "time": "16:15–16:45",
+     "time": "14:30–15:15",
      "type": "transit",
      "art": "bus",
      "title": {
-      "zh": "National Mall → Penn Quarter 晚餐",
-      "en": "National Mall → Penn Quarter dinner"
+      "zh": "NMAAHC → National Postal Museum",
+      "en": "NMAAHC → National Postal Museum"
      },
      "desc": {
-      "zh": "搭地面公車前往 Penn Quarter 晚餐區；餐廳待選，預留候車及下車後步行 5–10 分鐘，包含在交通時段內。",
-      "en": "Surface bus to the Penn Quarter dinner area; restaurant pending. This transfer includes waiting and a 5–10 minute final walk."
+      "zh": "地面公車或叫車前往 Union Station 對面的郵政博物館，預留 45 分鐘含候車、下車步行及入館安檢；為規劃估算，當日查路線與到站時間。",
+      "en": "Surface bus or ride to the Postal Museum opposite Union Station. Allow 45 minutes including waiting, final walk and entry/security; this is a planning estimate, so check routes and arrivals that day."
      },
      "from": "nmaahc",
+     "to": "postal",
+     "mode": "bus"
+    },
+    {
+     "time": "15:15–17:15",
+     "type": "history",
+     "art": "history",
+     "title": {
+      "zh": "National Postal Museum 國家郵政博物館",
+      "en": "National Postal Museum"
+     },
+     "desc": {
+      "zh": "免費，通常 10:00–17:30 開放；先看 William H. Gross Stamp Gallery，再選郵件運輸、鐵路郵局等展區。預留兩小時，17:15 離館；若交通延誤就縮短參觀，不超過閉館時間。",
+      "en": "Free; normally open 10:00–17:30. Start with the William H. Gross Stamp Gallery, then selected mail-transport and railway post-office exhibits. Allow two hours and leave at 17:15; shorten the visit if transport runs late."
+     },
+     "price": {
+      "zh": "免費",
+      "en": "Free"
+     },
+     "places": [
+      "postal"
+     ],
+     "links": [
+      {
+       "label": {
+        "zh": "參觀資訊",
+        "en": "Visitor information"
+       },
+       "url": "https://postalmuseum.si.edu/plan-your-visit"
+      },
+      {
+       "label": {
+        "zh": "展覽",
+        "en": "Exhibitions"
+       },
+       "url": "https://postalmuseum.si.edu/current-exhibitions"
+      }
+     ]
+    },
+    {
+     "time": "17:15–17:45",
+     "type": "transit",
+     "art": "bus",
+     "title": {
+      "zh": "郵政博物館 → Penn Quarter 晚餐",
+      "en": "Postal Museum → Penn Quarter dinner"
+     },
+     "desc": {
+      "zh": "地面公車或叫車，預留 30 分鐘含候車及下車步行；餐廳仍待選。若選擇步行，預留約 25–35 分鐘，晚餐可略延後。",
+      "en": "Surface bus or ride; allow 30 minutes including waiting and the final walk. Restaurant pending. Walking may take about 25–35 minutes, so dinner can start slightly later."
+     },
+     "from": "postal",
      "to": "pqdinner",
      "mode": "bus"
     },
     {
-     "time": "17:00–18:00",
+     "time": "17:45–18:45",
      "type": "food",
      "art": "restaurant",
      "places": [
@@ -1625,16 +1744,19 @@ window.TRIP = {
       "en": "Dinner in Penn Quarter"
      },
      "desc": {
-      "zh": "附近簡餐，魚、雞肉或豆腐配蔬菜及米飯；餐廳待選，18:00 結帳後返回住宿。",
-      "en": "A simple nearby dinner of fish, chicken or tofu with vegetables and rice. Restaurant pending; pay by 18:00, then return to the lodging."
+      "zh": "附近簡餐，餐廳待選；保留一小時用餐及結帳，之後返回住宿。",
+      "en": "Simple nearby dinner; restaurant pending. Allow an hour for eating and payment, then return to the lodging."
      },
      "price": {
-      "zh": "約 $15–25",
-      "en": "About $15–25"
+      "zh": "原預留約 $15–25，稅小費另計",
+      "en": "Original allowance about $15–25 before tax/tip"
      }
     },
     {
-     "time": "18:00–18:30",
+     "time": {
+      "zh": "傍晚",
+      "en": "Early evening"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -1642,12 +1764,70 @@ window.TRIP = {
       "en": "Return to Chinatown after dinner"
      },
      "desc": {
-      "zh": "搭地面公車或叫車返回住宿，預留 30 分鐘含候車、下車與步行；晚間休息。",
-      "en": "Allow 30 minutes to return to the lodging by surface bus or ride, including waiting and walking; rest this evening."
+      "zh": "搭地面公車或叫車回 Chinatown，預留 30 分鐘含候車及步行；晚間休息。",
+      "en": "Surface bus or ride back to Chinatown; allow 30 minutes including waiting and walking, then rest."
      },
      "from": "pqdinner",
      "to": "stay-dc",
      "mode": "bus"
+    },
+    {
+     "time": {
+      "zh": "晚上",
+      "en": "Evening"
+     },
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "住宿附近 → Safeway",
+      "en": "Lodging area → Safeway"
+     },
+     "desc": {
+      "zh": "步行與路口等候時間為規劃估算，依當日入口及天候調整。",
+      "en": "Planning allowance for walking and crossings; adjust for the actual entrance and weather."
+     },
+     "from": "stay-dc",
+     "to": "dc_safeway",
+     "mode": "walk"
+    },
+    {
+     "time": "19:30–20:00",
+     "type": "food",
+     "art": "cafe",
+     "title": {
+      "zh": "只採買換城所需食品",
+      "en": "Buy only what the travel day needs"
+     },
+     "desc": {
+      "zh": "提前採買 1/1 火車便餐與早餐，以常溫、不易腐壞食物為主；12/31 晚上已排爵士與午夜煙火，不再依賴跨年夜採買。出發前確認 12/30 店家營業時間。",
+      "en": "Buy shelf-stable food for the 1/1 train meal and breakfast in advance. Jazz and midnight fireworks are booked/planned for 12/31, so do not rely on shopping that evening. Confirm 12/30 store hours before leaving."
+     },
+     "price": {
+      "zh": "約 $10–20",
+      "en": "About $10–20"
+     },
+     "places": [
+      "dc_safeway"
+     ]
+    },
+    {
+     "time": {
+      "zh": "晚上",
+      "en": "Evening"
+     },
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Safeway → 返回住宿",
+      "en": "Safeway → lodging"
+     },
+     "desc": {
+      "zh": "步行與路口等候時間為規劃估算，依當日入口及天候調整。",
+      "en": "Planning allowance for walking and crossings; adjust for the actual entrance and weather."
+     },
+     "from": "dc_safeway",
+     "to": "stay-dc",
+     "mode": "walk"
     }
    ],
    "guide": [
@@ -1784,8 +1964,28 @@ window.TRIP = {
       "by": "Carl Van Vechten",
       "lic": "Public domain"
      }
+    },
+    {
+     "title": {
+      "zh": "William H. Gross Stamp Gallery 與郵件運輸",
+      "en": "William H. Gross Stamp Gallery and mail transport"
+     },
+     "where": {
+      "zh": "National Postal Museum，依館內地圖",
+      "en": "National Postal Museum; follow the museum map"
+     },
+     "note": {
+      "zh": "用郵票看國家、地理與歷史，再選鐵路郵局與郵件運輸展；兩小時以重點參觀為主。",
+      "en": "Explore countries, geography and history through stamps, then selected railway post-office and mail-transport exhibits; focus on highlights in the two-hour visit."
+     },
+     "star": true,
+     "wiki": "https://en.wikipedia.org/wiki/National_Postal_Museum"
     }
-   ]
+   ],
+   "weather": {
+    "zh": "DC 7／-3°C，大致晴（12/25 預報）",
+    "en": "DC 7 / -3°C, mostly sunny (forecast of 25 Dec)"
+   }
   },
   {
    "n": 7,
@@ -1798,15 +1998,15 @@ window.TRIP = {
     "dc"
    ],
    "title": {
-    "zh": "探險、地圖與白宮",
-    "en": "Exploration, maps and the White House"
+    "zh": "探險、白宮、爵士與跨年煙火",
+    "en": "Exploration, the White House, jazz and New Year’s fireworks"
    },
    "stay": "stay-dc",
    "items": [
     {
      "time": {
-      "zh": "08:15 起",
-      "en": "From 08:15"
+      "zh": "早上",
+      "en": "Morning"
      },
      "type": "transit",
      "art": "bus",
@@ -1820,7 +2020,11 @@ window.TRIP = {
      },
      "from": "stay-dc",
      "to": "natgeo",
-     "mode": "bus"
+     "mode": "bus",
+     "bike": {
+      "zh": "Capital Bikeshare，約 10–15 分鐘：走 M St 自行車道，還在 17th St & Rhode Island Ave NW。一般車約 $3（$1＋每分鐘 $0.15），電動車約 $6（$1＋每分鐘 $0.35）。",
+      "en": "Capital Bikeshare, about 10–15 min via the M St bike lane; dock at 17th St & Rhode Island Ave NW. About $3 classic ($1 + $0.15/min), $6 ebike ($1 + $0.35/min)."
+     }
     },
     {
      "time": "09:00–12:15",
@@ -1938,70 +2142,289 @@ window.TRIP = {
      ]
     },
     {
-     "time": "16:00–17:00",
-     "type": "transit",
-     "art": "bus",
-     "title": {
-      "zh": "返回住宿",
-      "en": "Back to the lodging"
-     },
-     "desc": {
-      "zh": "地面公車回 Chinatown。SmarTrip 七日券到期日依首次使用日而定（12/25 首用則今天是最後一天）。",
-      "en": "Surface bus back to Chinatown. The 7-day pass ends based on its first use (first used 12/25 → today is the last day)."
-     },
-     "from": "peoples",
-     "to": "stay-dc",
-     "mode": "bus"
-    },
-    {
-     "time": "17:00–17:15",
+     "time": "16:00–16:15",
      "type": "transit",
      "art": "walk",
      "title": {
-      "zh": "住宿附近 → Safeway",
-      "en": "Lodging area → Safeway"
+      "zh": "People’s House → Old Ebbitt Grill",
+      "en": "People’s House → Old Ebbitt Grill"
      },
      "desc": {
-      "zh": "步行與路口等候時間為規劃估算，依當日入口及天候調整。",
-      "en": "Planning allowance for walking and crossings; adjust for the actual entrance and weather."
+      "zh": "參觀結束後直接步行至 675 15th St NW，預留約 10–15 分鐘含過街及找入口；不先回住宿。",
+      "en": "After the visit, walk directly to 675 15th St NW. Allow about 10–15 minutes including crossings and finding the entrance; do not return to the lodging first."
      },
-     "from": "stay-dc",
-     "to": "dc_safeway",
+     "from": "peoples",
+     "to": "ebbitt",
      "mode": "walk"
     },
     {
-     "time": "17:15–17:45",
-     "type": "food",
-     "art": "cafe",
-     "title": {
-      "zh": "只採買換城所需食品",
-      "en": "Buy only what the travel day needs"
+     "time": {
+      "zh": "約 16:15 到店候位；入座後約 90 分鐘",
+      "en": "Join the walk-in queue around 16:15; about 90 minutes once seated"
      },
+     "type": "food",
+     "art": "restaurant",
+     "places": [
+      "ebbitt"
+     ],
+     "title": "Old Ebbitt Grill",
      "desc": {
-      "zh": "Safeway（490 L St NW）只買 1/1 火車便餐與翌日早餐：水果、無鹽堅果、即食蛋白質。冷藏品今晚吃完，不大量採買；不去跨年人潮。",
-      "en": "Safeway (490 L St NW): only the 1/1 train meal and breakfast — fruit, unsalted nuts, ready-to-eat protein. Finish perishables tonight; no big shop, no New Year's Eve crowds."
+      "zh": "12/31 提早晚餐現場候位，未訂位，不保證 16:15 入座。可詢問吧台是否供應完整晚餐菜單及有無空位；先問等候時間。入座後保留約 90 分鐘點餐、用餐與結帳；若候位過久，可改附近簡餐。主餐參考：烤雞肉穀物沙拉 $25.99、鮭魚 $29.99、單份蟹餅 $30.99；價格依當日菜單。 跨年夜可能較忙，提前到店也不保證較短候位。 今晚有 20:30 爵士場，18:15 前需結帳離店；若 16:45 仍未入座，改附近簡餐，保留步行到地鐵站、搭黃線前往 Alexandria 及報到時間。",
+      "en": "Walk-in dinner on 12/31, no reservation; 16:15 seating is not guaranteed. Ask about a seat at the bar and whether the full dinner menu is available; check the wait before joining. Allow about 90 minutes after seating for ordering, eating and payment. If the wait is too long, switch to a nearby simple dinner. Menu references: chicken and farro salad $25.99, salmon $29.99, single crab cake $30.99; use the current menu. New Year’s Eve demand may be high; earlier arrival does not guarantee a shorter wait. Jazz at 20:30 is booked tonight: pay and leave by 18:15. If not seated by 16:45, switch to a nearby quick meal to preserve walking, Yellow Line travel and check-in time for Alexandria."
      },
      "price": {
-      "zh": "約 $10–20",
-      "en": "About $10–20"
+      "zh": "預留約 $35–45／人，含稅小費估算、不含酒",
+      "en": "Budget about $35–45 per person incl. estimated tax/tip, no alcohol"
      },
-     "places": [
-      "dc_safeway"
+     "links": [
+      {
+       "label": {
+        "zh": "地址與供餐資訊",
+        "en": "Location and service"
+       },
+       "url": "https://www.ebbitt.com/location/old-ebbitt-grill/"
+      },
+      {
+       "label": {
+        "zh": "菜單",
+        "en": "Menu"
+       },
+       "url": "https://www.ebbitt.com/menu/starters/"
+      }
      ]
     },
     {
-     "time": "17:45–18:00",
+     "time": "18:15–18:40",
      "type": "transit",
      "art": "walk",
      "title": {
-      "zh": "Safeway → 返回住宿",
-      "en": "Safeway → lodging"
+      "zh": "Old Ebbitt Grill → Gallery Pl–Chinatown 站",
+      "en": "Old Ebbitt Grill → Gallery Pl–Chinatown station"
      },
      "desc": {
-      "zh": "步行與路口等候時間為規劃估算，依當日入口及天候調整。",
-      "en": "Planning allowance for walking and crossings; adjust for the actual entrance and weather."
+      "zh": "從餐廳步行至 Gallery Pl–Chinatown，預留 25 分鐘含過街與進站；搭黃線，不需轉乘。",
+      "en": "Walk to Gallery Pl–Chinatown; allow 25 minutes for crossings and entering the station. Take the Yellow Line with no transfer."
      },
-     "from": "dc_safeway",
+     "from": "ebbitt",
+     "to": "gallery_metro",
+     "mode": "walk"
+    },
+    {
+     "time": "18:40–19:20",
+     "type": "transit",
+     "art": "train",
+     "title": {
+      "zh": "黃線：Gallery Pl–Chinatown → King St–Old Town",
+      "en": "Yellow Line: Gallery Pl–Chinatown → King St–Old Town"
+     },
+     "desc": {
+      "zh": "搭往 Huntington 方向黃線，King St–Old Town 下車；預留 40 分鐘含候車與出站，依當日班次調整。使用 SmarTrip 儲值支付，七日公車票不包含地鐵；此趟在 20:00 前，先按正常車資準備。",
+      "en": "Take a southbound Yellow Line train toward Huntington to King St–Old Town. Allow 40 minutes including waiting and exit; check the actual service. Pay with stored value on SmarTrip; the regional bus pass does not cover Metrorail. This trip is before 20:00, so budget the normal fare."
+     },
+     "from": "gallery_metro",
+     "to": "king_metro",
+     "mode": "metro",
+     "price": {
+      "zh": "地鐵車資另計",
+      "en": "Rail fare extra"
+     }
+    },
+    {
+     "time": "19:20–19:45",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "King St–Old Town 站 → The Lyceum",
+      "en": "King St–Old Town station → The Lyceum"
+     },
+     "desc": {
+      "zh": "沿 King St 往 Old Town、轉至 201 S Washington St，步行預留 25 分鐘。若等候不久，可搭免費 King Street Trolley 往市中心再步行；20:00 左右到場報到，不依賴 Trolley 一定有位。",
+      "en": "Walk along King St toward Old Town to 201 S Washington St; allow 25 minutes. If the wait is short, the free King Street Trolley can replace part of the walk. Aim to check in around 20:00; trolley seating is not guaranteed."
+     },
+     "from": "king_metro",
+     "to": "lyceum",
+     "mode": "walk"
+    },
+    {
+     "time": "19:45–20:15",
+     "type": "history",
+     "art": "history",
+     "title": {
+      "zh": "The Lyceum 報到、等候入座",
+      "en": "The Lyceum check-in and seating"
+     },
+     "desc": {
+      "zh": "出示 20:30 爵士票，提早到場依工作人員安排入座；以票面報到及座位規則為準，不假設可以提早進場。",
+      "en": "Show the booked 20:30 jazz ticket and arrive early for seating according to staff instructions. Follow the ticket’s check-in/seating rules; early entry is not assumed."
+     },
+     "places": [
+      "lyceum"
+     ]
+    },
+    {
+     "time": "20:30–21:30",
+     "type": "stage",
+     "art": "concert",
+     "title": {
+      "zh": "First Night Alexandria：Common Ground Band 爵士場",
+      "en": "First Night Alexandria: Common Ground Band"
+     },
+     "desc": {
+      "zh": "The Lyceum（201 S Washington St）；爵士標準曲與當代曲風。演出後留在 Old Town，午夜看煙火再回 DC。",
+      "en": "The Lyceum, 201 S Washington St. Jazz standards and contemporary influences. Remain in Old Town afterward for midnight fireworks before returning to DC."
+     },
+     "tags": [
+      "booked"
+     ],
+     "places": [
+      "lyceum"
+     ],
+     "links": [
+      {
+       "label": {
+        "zh": "節目表",
+        "en": "Schedule"
+       },
+       "url": "https://www.firstnightalexandria.org/schedule"
+      }
+     ]
+    },
+    {
+     "time": "21:30–23:15",
+     "type": "food",
+     "art": "cafe",
+     "title": {
+      "zh": "Old Town 室內休息／熱飲（店家待確認）",
+      "en": "Indoor rest / warm drink in Old Town (venue pending)"
+     },
+     "desc": {
+      "zh": "演出結束到午夜仍有約 2.5 小時；預留附近步行各約 5–15 分鐘及坐下休息時間，先找已確認當晚營業且有座位的店，餐飲另付。不假設 Lyceum 演出後仍可留館，也不保證附近店家有位；買票後需確認休息地點，避免整段在戶外站等。",
+      "en": "There are about 2.5 hours until midnight. Allow roughly 5–15 minutes each way to a nearby venue and time to sit indoors; confirm holiday hours and a seat in advance, with refreshments extra. Do not assume the Lyceum stays open after the performance or that nearby seats will be available; confirm a rest location rather than standing outside throughout."
+     },
+     "places": [
+      "oldtown_rest"
+     ],
+     "price": {
+      "zh": "另計，店家未定",
+      "en": "Extra; venue pending"
+     }
+    },
+    {
+     "time": "23:15–23:35",
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Old Town 休息處 → Waterfront Park",
+      "en": "Old Town rest stop → Waterfront Park"
+     },
+     "desc": {
+      "zh": "由實際休息店家前往 Waterfront Park（1 Prince St）；先預留 20 分鐘步行與人潮緩衝。選店後核對路線，若距離較遠需提早離開。",
+      "en": "From the selected rest venue to Waterfront Park, 1 Prince St. Allow 20 minutes for walking and crowds; recheck once the rest venue is chosen and leave earlier if farther away."
+     },
+     "from": "oldtown_rest",
+     "to": "alx_waterfront",
+     "mode": "walk"
+    },
+    {
+     "time": {
+      "zh": "23:35 起候場；1/1 00:00 煙火",
+      "en": "From 23:35; fireworks at 00:00 on 1/1"
+     },
+     "type": "history",
+     "art": "history",
+     "title": {
+      "zh": "Alexandria 午夜跨年煙火",
+      "en": "Alexandria midnight New Year’s fireworks"
+     },
+     "desc": {
+      "zh": "已決定看午夜場，非 20:00 早場。河岸公共觀賞，免費；煙火實際長度依主辦方，現場不保證座位，需短時間站立。觀賞區、天候與臨時調整依市政府公告。",
+      "en": "The midnight show is selected, not the 20:00 early show. Free public waterfront viewing. Fireworks duration follows the organiser; seating is not guaranteed and some standing is expected. Follow city updates for viewing areas, weather and changes."
+     },
+     "price": {
+      "zh": "免費",
+      "en": "Free"
+     },
+     "places": [
+      "alx_waterfront"
+     ],
+     "links": [
+      {
+       "label": {
+        "zh": "官方煙火公告",
+        "en": "Official fireworks information"
+       },
+       "url": "https://alexandriava.gov/Holidays"
+      }
+     ]
+    },
+    {
+     "time": {
+      "zh": "1/1 煙火結束後即出發；目標 00:45–01:00 前抵站",
+      "en": "Leave immediately after the fireworks; target station arrival by 00:45–01:00"
+     },
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Waterfront Park → King St–Old Town 地鐵站",
+      "en": "Waterfront Park → King St–Old Town station"
+     },
+     "desc": {
+      "zh": "沿 King St 向西回車站，預留 30–40 分鐘以上含人潮；不繼續逗留至 01:30。King Street Trolley 平常 23:00 結束，未確認跨年延長，不作午夜接駁。",
+      "en": "Walk west along King St to the station; allow 30–40+ minutes with crowds and do not linger until 01:30. The King Street Trolley normally ends at 23:00; an NYE extension is unconfirmed, so do not rely on it after midnight."
+     },
+     "from": "alx_waterfront",
+     "to": "king_metro",
+     "mode": "walk"
+    },
+    {
+     "time": {
+      "zh": "1/1 約 01:00 前候車；依當日北向末班時間",
+      "en": "Wait for a train by about 01:00 on 1/1; check the northbound last train"
+     },
+     "type": "transit",
+     "art": "train",
+     "title": {
+      "zh": "黃線北向：King St–Old Town → Gallery Pl–Chinatown",
+      "en": "Yellow Line northbound: King St–Old Town → Gallery Pl–Chinatown"
+     },
+     "desc": {
+      "zh": "搭黃線北向，確認列車停 Gallery Pl–Chinatown，不搭往 Huntington 的南向車。WMATA 公布 12/31 系統營運 05:00–翌日 02:00，但各站各方向末班車不同；出發前用 WMATA Trip Planner 指定 1/1 00:45 左右查詢，不把 02:00 當成 King St 可上車時間。先保留 SmarTrip 餘額；今年免費時段尚未以當年官方公告確認，不直接沿用去年優惠。",
+      "en": "Take a northbound Yellow Line train serving Gallery Pl–Chinatown, not a southbound Huntington train. WMATA lists system hours of 05:00–02:00 for NYE, but last departures vary by station/direction. Before leaving, query WMATA Trip Planner for around 00:45 on 1/1; 02:00 is not an assumed King St boarding deadline. Keep stored value on SmarTrip; no current-year official free-fare notice was verified, so do not reuse last year’s offer."
+     },
+     "from": "king_metro",
+     "to": "gallery_metro",
+     "mode": "metro",
+     "price": {
+      "zh": "車資待確認",
+      "en": "Fare to confirm"
+     },
+     "links": [
+      {
+       "label": "WMATA NYE hours",
+       "url": "https://www.wmata.com/events/new-year-s-eve-2026.html"
+      },
+      {
+       "label": "King St station",
+       "url": "https://www.wmata.com/ridertools/station/king-st-old-town"
+      }
+     ]
+    },
+    {
+     "time": {
+      "zh": "晚上",
+      "en": "Evening"
+     },
+     "type": "transit",
+     "art": "walk",
+     "title": {
+      "zh": "Gallery Pl–Chinatown → 返回住宿",
+      "en": "Gallery Pl–Chinatown → lodging"
+     },
+     "desc": {
+      "zh": "出站後沿主要道路步行回住宿，預留 10–15 分鐘；地鐵臨時停駛或錯過末班時才改叫車。",
+      "en": "After exiting, walk back to the lodging on main streets; allow 10–15 minutes. Use ride-hail only if service is disrupted or the last train is missed."
+     },
+     "from": "gallery_metro",
      "to": "stay-dc",
      "mode": "walk"
     }
@@ -2166,7 +2589,11 @@ window.TRIP = {
       "lic": "CC BY 4.0"
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "DC 7／-2°C，大致晴（12/25 預報）",
+    "en": "DC 7 / -2°C, mostly sunny (forecast of 25 Dec)"
+   }
   },
   {
    "n": 8,
@@ -2187,8 +2614,8 @@ window.TRIP = {
    "items": [
     {
      "time": {
-      "zh": "約 10:30–11:30",
-      "en": "Approx. 10:30–11:30"
+      "zh": "早上",
+      "en": "Morning"
      },
      "type": "transit",
      "art": "bus",
@@ -2197,12 +2624,12 @@ window.TRIP = {
       "en": "To Washington Union Station"
      },
      "desc": {
-      "zh": "D20 東行候選；七日券若已到期（依首次使用日）需另付 $2.25；11:30 前後抵站。",
-      "en": "D20 eastbound; if the 7-day pass has expired (depends on first use), pay $2.25. Arrive around 11:30."
+      "zh": "步行約 20–30 分鐘，或搭 D20／叫車；Amtrak 建議至少提前 30 分鐘抵站。",
+      "en": "About 20–30 minutes on foot, or bus D20 / a ride; Amtrak recommends arriving at least 30 minutes early."
      },
      "from": "stay-dc",
      "to": "union_dc",
-     "mode": "bus"
+     "mode": "walk"
     },
     {
      "time": {
@@ -2237,8 +2664,8 @@ window.TRIP = {
     },
     {
      "time": {
-      "zh": "約 14:00–15:30",
-      "en": "Approx. 14:00–15:30"
+      "zh": "下午",
+      "en": "Afternoon"
      },
      "type": "transit",
      "art": "bus",
@@ -2247,8 +2674,8 @@ window.TRIP = {
       "en": "30th Street → Old City (ride)"
      },
      "desc": {
-      "zh": "確定事件：元旦 Mummers Parade 9:00–19:00 在 Broad St（City Hall 至 Washington Ave）遊行，跨 Broad St 的公車（含 21）會改道。直接叫車，避開 Broad St；出發前查 SEPTA 改道公告。",
-      "en": "Confirmed: the New Year's Day Mummers Parade runs 9:00–19:00 on Broad St (City Hall to Washington Ave), so buses crossing Broad St (including the 21) detour. Take a ride and avoid Broad St; check SEPTA detour notices before leaving."
+      "zh": "Mummers Parade 僅列參考，不排固定觀賞時段，也不為遊行提早離開華盛頓。遊行約 9:00–19:00，路線在 Broad St（City Hall 至 Washington Ave）；跨 Broad St 的公車（含 21）會改道。抵達後直接叫車前往住宿，路線避開封路；出發前查 SEPTA 改道公告。",
+      "en": "The Mummers Parade is reference only, with no scheduled viewing or earlier departure from DC. It runs roughly 09:00–19:00 on Broad St from City Hall to Washington Ave; buses crossing Broad St, including route 21, are diverted. Take a ride to the lodging after arrival, avoiding closures; check SEPTA alerts before traveling."
      },
      "from": "30th",
      "to": "stay-phl",
@@ -2265,8 +2692,8 @@ window.TRIP = {
     },
     {
      "time": {
-      "zh": "15:30 前後入住",
-      "en": "Check-in ~15:30"
+      "zh": "入住",
+      "en": "Check-in"
      },
      "type": "stay",
      "art": "stay",
@@ -2275,8 +2702,8 @@ window.TRIP = {
       "en": "Stay · Old City, Philadelphia"
      },
      "desc": {
-      "zh": "上午華盛頓退房，15:30 前後入住 · 3 夜（1/1–1/4）。",
-      "en": "Morning check-out in DC; check in around 15:30 · 3 nights (1/1–1/4)."
+      "zh": "入住 · 3 夜（1/1–1/4）。",
+      "en": "Check-in · 3 nights (1/1–1/4)."
      },
      "tags": [
       "booked"
@@ -2286,7 +2713,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "16:30–17:00",
+     "time": {
+      "zh": "下午",
+      "en": "Afternoon"
+     },
      "type": "transit",
      "art": "walk",
      "title": {
@@ -2391,7 +2821,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "21:00–21:30",
+     "time": {
+      "zh": "晚上",
+      "en": "Evening"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -2409,7 +2842,11 @@ window.TRIP = {
       "optional"
      ]
     }
-   ]
+   ],
+   "weather": {
+    "zh": "費城 5／-1°C，多雲，可能有零星毛毛雨（12/25 趨勢預報，出發前再查）",
+    "en": "Philadelphia 5 / -1°C, cloudy, perhaps a little drizzle (long-range outlook of 25 Dec; check again)"
+   }
   },
   {
    "n": 9,
@@ -2428,7 +2865,10 @@ window.TRIP = {
    "stay": "stay-phl",
    "items": [
     {
-     "time": "09:15–09:50",
+     "time": {
+      "zh": "早上",
+      "en": "Morning"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -2861,7 +3301,11 @@ window.TRIP = {
       "lic": "CC BY-SA 4.0"
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "費城 3／-2°C，晴，體感最低約 -8°C，注意保暖（12/25 趨勢預報，出發前再查）",
+    "en": "Philadelphia 3 / -2°C, clear, feels as low as -8°C; dress warmly (long-range outlook of 25 Dec; check again)"
+   }
   },
   {
    "n": 10,
@@ -2880,7 +3324,10 @@ window.TRIP = {
    "stay": "stay-phl",
    "items": [
     {
-     "time": "09:15–10:00",
+     "time": {
+      "zh": "早上",
+      "en": "Morning"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -2893,7 +3340,11 @@ window.TRIP = {
      },
      "from": "stay-phl",
      "to": "barnes",
-     "mode": "bus"
+     "mode": "bus",
+     "bike": {
+      "zh": "Indego，約 20–25 分鐘：Pine St 自行車道西行 → 22nd St 一帶北行，還在 Barnes Foundation 站（館旁）。一般車單次約 $4.50／30 分鐘，價格以 App 為準。",
+      "en": "Indego, about 20–25 min: Pine St bike lane west, then north around 22nd St; dock at the Barnes Foundation station beside the museum. About $4.50 per 30-min classic ride; confirm in the app."
+     }
     },
     {
      "time": "10:00–12:00",
@@ -3043,7 +3494,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "19:00–19:30",
+     "time": {
+      "zh": "晚上",
+      "en": "Evening"
+     },
      "type": "transit",
      "art": "walk",
      "title": {
@@ -3245,7 +3699,11 @@ window.TRIP = {
       "en": "Venue photo"
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "費城 6／-1°C，晴（12/25 趨勢預報，出發前再查）",
+    "en": "Philadelphia 6 / -1°C, clear (long-range outlook of 25 Dec; check again)"
+   }
   },
   {
    "n": 11,
@@ -3337,8 +3795,8 @@ window.TRIP = {
     },
     {
      "time": {
-      "zh": "約 12:00–13:00",
-      "en": "Approx. 12:00–13:00"
+      "zh": "下午",
+      "en": "Afternoon"
      },
      "type": "transit",
      "art": "bus",
@@ -3384,8 +3842,8 @@ window.TRIP = {
     },
     {
      "time": {
-      "zh": "約 15:00–16:30",
-      "en": "Approx. 15:00–16:30"
+      "zh": "下午",
+      "en": "Afternoon"
      },
      "type": "transit",
      "art": "bus",
@@ -3400,8 +3858,8 @@ window.TRIP = {
     },
     {
      "time": {
-      "zh": "16:30 前後入住",
-      "en": "Check-in ~16:30"
+      "zh": "入住",
+      "en": "Check-in"
      },
      "type": "stay",
      "art": "stay",
@@ -3410,8 +3868,8 @@ window.TRIP = {
       "en": "Stay · Upper West Side, Manhattan"
      },
      "desc": {
-      "zh": "上午費城退房，16:30 前後入住 · 5 夜（1/4–1/9）。",
-      "en": "Morning check-out in Philadelphia; check in around 16:30 · 5 nights (1/4–1/9)."
+      "zh": "入住 · 5 夜（1/4–1/9）。",
+      "en": "Check-in · 5 nights (1/4–1/9)."
      },
      "tags": [
       "booked"
@@ -3422,8 +3880,8 @@ window.TRIP = {
     },
     {
      "time": {
-      "zh": "約 16:30–17:30",
-      "en": "Approx. 16:30–17:30"
+      "zh": "下午",
+      "en": "Afternoon"
      },
      "type": "transit",
      "art": "bus",
@@ -3568,7 +4026,11 @@ window.TRIP = {
       "lic": "CC BY-SA 2.5"
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "費城 9／1°C、紐約 7／0°C，乾燥；紐約陣風約 65 km/h（12/25 趨勢預報，出發前再查）",
+    "en": "Philadelphia 9 / 1°C, New York 7 / 0°C, dry; New York gusts near 65 km/h (long-range outlook of 25 Dec; check again)"
+   }
   },
   {
    "n": 12,
@@ -3587,7 +4049,10 @@ window.TRIP = {
    "stay": "stay-nyc",
    "items": [
     {
-     "time": "08:00–10:00",
+     "time": {
+      "zh": "早上",
+      "en": "Morning"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -3984,7 +4449,11 @@ window.TRIP = {
       "lic": "Public domain"
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "紐約 9／2°C，多雲，陣風約 65 km/h（12/25 趨勢預報，出發前再查）",
+    "en": "New York 9 / 2°C, cloudy, gusts near 65 km/h (long-range outlook of 25 Dec; check again)"
+   }
   },
   {
    "n": 13,
@@ -4003,7 +4472,10 @@ window.TRIP = {
    "stay": "stay-nyc",
    "items": [
     {
-     "time": "09:00–10:30",
+     "time": {
+      "zh": "早上",
+      "en": "Morning"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -4016,7 +4488,11 @@ window.TRIP = {
      },
      "from": "stay-nyc",
      "to": "moma",
-     "mode": "bus"
+     "mode": "bus",
+     "bike": {
+      "zh": "Citi Bike，約 25–30 分鐘：中央公園 West Drive 順向南行，還在 W 54 St & 6 Ave（MoMA 旁）。一般車 $4.99／30 分鐘，超時每分鐘 $0.41；電動車約 $15–17。",
+      "en": "Citi Bike, about 25–30 min: south with traffic on Central Park West Drive; dock at W 54 St & 6 Ave beside MoMA. Classic $4.99 per 30 min, then $0.41/min; ebike about $15–17."
+     }
     },
     {
      "time": "10:30–16:30",
@@ -4363,7 +4839,11 @@ window.TRIP = {
       "lic": "CC BY 2.0"
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "紐約 6／3°C，多雲，風較小（12/25 趨勢預報，出發前再查）",
+    "en": "New York 6 / 3°C, cloudy, lighter wind (long-range outlook of 25 Dec; check again)"
+   }
   },
   {
    "n": 14,
@@ -4398,7 +4878,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "10:45–12:15",
+     "time": {
+      "zh": "早上",
+      "en": "Morning"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -4424,10 +4907,6 @@ window.TRIP = {
      "desc": {
       "zh": "室內公寓導覽，相隔約一百年的兩個移民家庭：1870 年代德裔猶太 Gumpertz 家（97 Orchard St），與 1960–70 年代在成衣業工作的華裔 Wong 家。導覽長度以票面為準。",
       "en": "Indoor apartment tour of two immigrant families about a century apart: the German-Jewish Gumpertzes of the 1870s (97 Orchard St) and the Chinese-American Wongs, garment workers in the 1960s–70s. Check your ticket for length."
-     },
-     "price": {
-      "zh": "已購票",
-      "en": "Booked"
      },
      "places": [
       "tenement"
@@ -4518,10 +4997,6 @@ window.TRIP = {
      "desc": {
       "zh": "室內公寓導覽（103 Orchard St）：二戰後從納粹占領下波蘭逃出的猶太難民 Epstein 家，與從波多黎各遷來的 Saez Velez 家，看兩家人怎麼在紐約重新安頓。",
       "en": "Indoor apartment tour at 103 Orchard St: the Epsteins, Jewish refugees from Nazi-occupied Poland, and the Saez Velez family from Puerto Rico, making new homes after WWII."
-     },
-     "price": {
-      "zh": "已購票",
-      "en": "Booked"
      },
      "places": [
       "tenement"
@@ -4685,7 +5160,11 @@ window.TRIP = {
       "en": "A Puerto Rican family who arrived as US citizens; the living room uses objects donated by the family."
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "紐約 5／2°C，多雲，降雨機率約 40%（12/25 趨勢預報，出發前再查）",
+    "en": "New York 5 / 2°C, cloudy, about 40% chance of rain (long-range outlook of 25 Dec; check again)"
+   }
   },
   {
    "n": 15,
@@ -4704,7 +5183,10 @@ window.TRIP = {
    "stay": "stay-nyc",
    "items": [
     {
-     "time": "08:00–10:00",
+     "time": {
+      "zh": "早上",
+      "en": "Morning"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -4835,8 +5317,8 @@ window.TRIP = {
      "art": "lobster",
      "title": "Burger & Lobster Bryant Park",
      "desc": {
-      "zh": "地址以官網 132 W 43rd St 為準，從圖書館估步行 10–15 分鐘，原 2 分鐘估計不適用。單人點餐先詢問能否單點半隻清蒸／烤龍蝦，以及當日價格；現行官網菜單未列半隻，不能保證供應。替代方案：龍蝦堡 $40，請店家少放或另放薯條。完整保留兩小時（含候位、點餐、上菜、結帳）；建議事先訂位。",
-      "en": "Use the official address, 132 W 43rd St; allow 10–15 minutes from the library, replacing the old two-minute estimate. For one person, ask whether half a steamed/grilled lobster can be ordered on its own and confirm the price; the current official menu does not list it, so availability is unconfirmed. Alternative: a $40 lobster roll, asking for fewer fries or fries on the side. Allow two hours including queuing, ordering and paying; booking advised."
+      "zh": "地址以官網 132 W 43rd St 為準，從圖書館估步行 10–15 分鐘，原 2 分鐘估計不適用。先詢問能否單點半隻清蒸／烤龍蝦，以及當日價格；現行官網菜單未列半隻，不能保證供應。替代方案：龍蝦堡 $40，請店家少放或另放薯條。完整保留兩小時（含候位、點餐、上菜、結帳）；建議事先訂位。",
+      "en": "Use the official address, 132 W 43rd St; allow 10–15 minutes from the library, replacing the old two-minute estimate. Ask whether half a steamed/grilled lobster can be ordered on its own and confirm the price; the current official menu does not list it, so availability is unconfirmed. Alternative: a $40 lobster roll, asking for fewer fries or fries on the side. Allow two hours including queuing, ordering and paying; booking advised."
      },
      "price": {
       "zh": "整隻 $50／堡 $40，未含稅小費",
@@ -5086,7 +5568,11 @@ window.TRIP = {
       "lic": "CC BY-SA 2.0"
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "紐約 7／3°C，多雲，降雨機率約 40%，陣風約 50 km/h（12/25 趨勢預報，出發前再查）",
+    "en": "New York 7 / 3°C, cloudy, about 40% chance of rain, gusts near 50 km/h (long-range outlook of 25 Dec; check again)"
+   }
   },
   {
    "n": 16,
@@ -5107,8 +5593,8 @@ window.TRIP = {
    "items": [
     {
      "time": {
-      "zh": "約 09:30–10:00",
-      "en": "Approx. 09:30–10:00"
+      "zh": "早上",
+      "en": "Morning"
      },
      "type": "transit",
      "art": "walk",
@@ -5149,8 +5635,8 @@ window.TRIP = {
     },
     {
      "time": {
-      "zh": "約 10:30–11:00",
-      "en": "Approx. 10:30–11:00"
+      "zh": "早上",
+      "en": "Morning"
      },
      "type": "transit",
      "art": "walk",
@@ -5168,8 +5654,8 @@ window.TRIP = {
     },
     {
      "time": {
-      "zh": "約 12:00–13:00",
-      "en": "Approx. 12:00–13:00"
+      "zh": "下午",
+      "en": "Afternoon"
      },
      "type": "transit",
      "art": "bus",
@@ -5215,8 +5701,8 @@ window.TRIP = {
     },
     {
      "time": {
-      "zh": "約 18:30–19:30",
-      "en": "Approx. 18:30–19:30"
+      "zh": "傍晚",
+      "en": "Early evening"
      },
      "type": "transit",
      "art": "walk",
@@ -5231,8 +5717,8 @@ window.TRIP = {
     },
     {
      "time": {
-      "zh": "19:30 前後入住",
-      "en": "Check-in ~19:30"
+      "zh": "入住",
+      "en": "Check-in"
      },
      "type": "stay",
      "art": "stay",
@@ -5241,8 +5727,8 @@ window.TRIP = {
       "en": "Stay · Chinatown, Boston"
      },
      "desc": {
-      "zh": "上午紐約退房，19:30 前後入住 · 4 夜（1/9–1/13）。",
-      "en": "Morning check-out in NYC; check in around 19:30 · 4 nights (1/9–1/13)."
+      "zh": "入住 · 4 夜（1/9–1/13）。",
+      "en": "Check-in · 4 nights (1/9–1/13)."
      },
      "tags": [
       "booked"
@@ -5253,8 +5739,8 @@ window.TRIP = {
     },
     {
      "time": {
-      "zh": "約 19:30",
-      "en": "Approx. 19:30"
+      "zh": "晚上",
+      "en": "Evening"
      },
      "type": "transit",
      "art": "walk",
@@ -5301,8 +5787,8 @@ window.TRIP = {
     },
     {
      "time": {
-      "zh": "約 20:30",
-      "en": "Approx. 20:30"
+      "zh": "晚上",
+      "en": "Evening"
      },
      "type": "transit",
      "art": "walk",
@@ -5318,7 +5804,11 @@ window.TRIP = {
      "to": "stay-bos",
      "mode": "walk"
     }
-   ]
+   ],
+   "weather": {
+    "zh": "波士頓 5／2°C，陰，可能有小雨（12/25 趨勢預報，出發前再查）",
+    "en": "Boston 5 / 2°C, overcast, light rain possible (long-range outlook of 25 Dec; check again)"
+   }
   },
   {
    "n": 17,
@@ -5337,7 +5827,10 @@ window.TRIP = {
    "stay": "stay-bos",
    "items": [
     {
-     "time": "09:00–10:00",
+     "time": {
+      "zh": "早上",
+      "en": "Morning"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -5350,7 +5843,11 @@ window.TRIP = {
      },
      "from": "stay-bos",
      "to": "mfa",
-     "mode": "bus"
+     "mode": "bus",
+     "bike": {
+      "zh": "Bluebikes，約 15–20 分鐘：Southwest Corridor Park 自行車道，還在 Fenway at Museum Rd。一般車 $3／30 分鐘，電動車約 $8–10（$3＋每分鐘 $0.33）。下雪或結冰不騎。",
+      "en": "Bluebikes, about 15–20 min on the Southwest Corridor Park path; dock at Fenway at Museum Rd. Classic $3 per 30 min, ebike about $8–10 ($3 + $0.33/min). Skip in snow or ice."
+     }
     },
     {
      "time": "10:00–17:00",
@@ -5415,7 +5912,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "17:00–18:00",
+     "time": {
+      "zh": "傍晚",
+      "en": "Early evening"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -5431,58 +5931,71 @@ window.TRIP = {
      "mode": "bus"
     },
     {
-     "time": "18:00–18:10",
+     "time": {
+      "zh": "傍晚",
+      "en": "Early evening"
+     },
      "type": "transit",
      "art": "walk",
      "title": {
-      "zh": "Chinatown → Taiwan Cafe",
-      "en": "Chinatown → Taiwan Cafe"
+      "zh": "Chinatown → 晚餐餐廳",
+      "en": "Chinatown → dinner"
      },
      "desc": {
-      "zh": "下公車後在住宿附近出發，步行估 5–10 分鐘；不把這段算成已坐下用餐。",
-      "en": "From the lodging area after the bus, allow 5–10 minutes walking before the meal."
+      "zh": "Taiwan Cafe／Pho Pasteur／Gaga 均為 Chinatown 候選，依實際選店步行估 5–10 分鐘；主路線圖以 Taiwan Cafe 表示。",
+      "en": "Taiwan Cafe / Pho Pasteur / Gaga are Chinatown alternatives; allow 5–10 minutes to the chosen restaurant. The default map uses Taiwan Cafe."
      },
      "from": "stay-bos",
      "to": "taiwancafe",
      "mode": "walk"
     },
     {
-     "time": "18:10–20:00",
+     "time": "18:10–20:10",
      "type": "food",
-     "art": "cafe",
-     "title": "Taiwan Cafe",
+     "art": "lobster",
+     "title": "Taiwan Cafe / Pho Pasteur / Gaga Seafood",
      "desc": {
-      "zh": "台式原塊肉、炒青菜、白飯。",
-      "en": "Taiwanese braised pork, stir-fried greens and rice."
+      "zh": "三選一：Taiwan Cafe 台式原塊肉、炒青菜、白飯；Pho Pasteur 河粉（1/9 晚餐已安排，可避開重複）；Gaga 薑蔥龍蝦需另詢價。時段已留足龍蝦所需的兩小時。",
+      "en": "Choose one: Taiwan Cafe for Taiwanese braised pork, stir-fried greens and rice; Pho Pasteur for pho (already planned for dinner on Jan 9); or Gaga's ginger-scallion lobster — ask the price. The window allows the two hours lobster needs."
      },
      "price": {
-      "zh": "約 $18–28",
-      "en": "About $18–28"
+      "zh": "約 $15–28；龍蝦時價",
+      "en": "About $15–28; lobster at market price"
      },
      "places": [
-      "taiwancafe"
+      "taiwancafe",
+      "phopasteur",
+      "gaga"
      ],
      "links": [
       {
-       "label": {
-        "zh": "菜單",
-        "en": "Menu"
-       },
+       "label": "Taiwan Cafe",
        "url": "https://ordertaiwancafe.com/taiwanese-food-chinatown-leather-district"
+      },
+      {
+       "label": "Pho",
+       "url": "https://phopasteurboston.net/menu-boston.html"
+      },
+      {
+       "label": "Gaga",
+       "url": "https://order.gagaseafood.com/"
       }
      ]
     },
     {
-     "time": "20:00–20:10",
+     "time": {
+      "zh": "晚上",
+      "en": "Evening"
+     },
      "type": "transit",
      "art": "walk",
      "title": {
-      "zh": "Taiwan Cafe → 返回住宿",
-      "en": "Taiwan Cafe → lodging"
+      "zh": "晚餐 → 返回住宿",
+      "en": "Dinner → lodging"
      },
      "desc": {
-      "zh": "步行與路口等候時間為規劃估算，依當日入口及天候調整。",
-      "en": "Planning allowance for walking and crossings; adjust for the actual entrance and weather."
+      "zh": "依實際餐廳步行估 5–10 分鐘；一般晚餐不需兩小時，可提早返回。",
+      "en": "Allow 5–10 minutes from the chosen restaurant; an ordinary dinner will finish earlier."
      },
      "from": "taiwancafe",
      "to": "stay-bos",
@@ -5666,7 +6179,11 @@ window.TRIP = {
       "lic": "CC BY-SA 3.0"
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "波士頓一月均溫約 3／-5°C；尚無預報，出發前再查",
+    "en": "Boston January average about 3 / -5°C; no forecast yet, check closer to the day"
+   }
   },
   {
    "n": 18,
@@ -5685,7 +6202,10 @@ window.TRIP = {
    "stay": "stay-bos",
    "items": [
     {
-     "time": "10:00–10:45",
+     "time": {
+      "zh": "早上",
+      "en": "Morning"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -5763,7 +6283,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "17:00–18:00",
+     "time": {
+      "zh": "傍晚",
+      "en": "Early evening"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -5771,77 +6294,20 @@ window.TRIP = {
       "en": "Back to Chinatown"
      },
      "desc": {
-      "zh": "39 公車，晚餐選台式／越南／海鮮。",
-      "en": "Bus 39; Taiwanese, Vietnamese or seafood for dinner."
+      "zh": "39 公車。",
+      "en": "Bus 39."
      },
      "from": "gardner",
      "to": "stay-bos",
      "mode": "bus"
     },
     {
-     "time": "18:00–18:10",
-     "type": "transit",
-     "art": "walk",
+     "time": "18:00–19:40",
+     "type": "private",
      "title": {
-      "zh": "Chinatown → 晚餐餐廳",
-      "en": "Chinatown → dinner"
-     },
-     "desc": {
-      "zh": "Taiwan Cafe／Pho Pasteur／Gaga 均為 Chinatown 候選，依實際選店步行估 5–10 分鐘；主路線圖以 Taiwan Cafe 表示。",
-      "en": "Taiwan Cafe / Pho Pasteur / Gaga are Chinatown alternatives; allow 5–10 minutes to the chosen restaurant. The default map uses Taiwan Cafe."
-     },
-     "from": "stay-bos",
-     "to": "taiwancafe",
-     "mode": "walk"
-    },
-    {
-     "time": "18:10–19:30",
-     "type": "food",
-     "art": "lobster",
-     "title": "Taiwan Cafe / Pho Pasteur / Gaga Seafood",
-     "desc": {
-      "zh": "台式青菜肉類或河粉；Gaga 薑蔥龍蝦需另詢價、另留兩小時。",
-      "en": "Taiwanese greens and meat, or pho; Gaga's ginger-scallion lobster — ask the price and allow two hours."
-     },
-     "price": {
-      "zh": "約 $15–28；龍蝦時價",
-      "en": "About $15–28; lobster at market price"
-     },
-     "places": [
-      "taiwancafe",
-      "phopasteur",
-      "gaga"
-     ],
-     "links": [
-      {
-       "label": "Taiwan Cafe",
-       "url": "https://ordertaiwancafe.com/taiwanese-food-chinatown-leather-district"
-      },
-      {
-       "label": "Pho",
-       "url": "https://phopasteurboston.net/menu-boston.html"
-      },
-      {
-       "label": "Gaga",
-       "url": "https://order.gagaseafood.com/"
-      }
-     ]
-    },
-    {
-     "time": "19:30–19:40",
-     "type": "transit",
-     "art": "walk",
-     "title": {
-      "zh": "晚餐 → 返回住宿",
-      "en": "Dinner → lodging"
-     },
-     "desc": {
-      "zh": "依實際餐廳步行估 5–10 分鐘。若點 Gaga 龍蝦需兩小時，用餐改到 20:10、回程 20:10–20:20，不沿用此早回時間。",
-      "en": "Allow 5–10 minutes from the chosen restaurant. Gaga lobster needs two hours: dinner ends 20:10 and the return walk is 20:10–20:20 instead."
-     },
-     "from": "taiwancafe",
-     "to": "stay-bos",
-     "mode": "walk"
+      "zh": "私人行程",
+      "en": "Private plans"
+     }
     }
    ],
    "guide": [
@@ -6067,7 +6533,11 @@ window.TRIP = {
       "lic": "CC BY-SA 4.0"
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "波士頓一月均溫約 3／-5°C；尚無預報，出發前再查",
+    "en": "Boston January average about 3 / -5°C; no forecast yet, check closer to the day"
+   }
   },
   {
    "n": 19,
@@ -6086,7 +6556,10 @@ window.TRIP = {
    "stay": "stay-bos",
    "items": [
     {
-     "time": "08:00–10:00",
+     "time": {
+      "zh": "早上",
+      "en": "Morning"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -6261,8 +6734,8 @@ window.TRIP = {
       "en": "Andris Nelsons conducts Tchaikovsky's Symphonies No. 1 (Winter Daydreams) and No. 6 (Pathétique) at Symphony Hall. Anyone joining can try the Under 40 offer: enter promo code \"under40\" before choosing seats — $30 for select concerts, proof of age required; otherwise regular tickets from about $53."
      },
      "price": {
-      "zh": "已購票（$40.25）",
-      "en": "Booked ($40.25)"
+      "zh": "Under 40 $30（精選場次）／一般約 $53 起",
+      "en": "Under 40 $30 (select concerts) / regular from about $53"
      },
      "places": [
       "symphony"
@@ -6491,7 +6964,11 @@ window.TRIP = {
       "lic": "Public domain"
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "波士頓一月均溫約 3／-5°C；尚無預報，出發前再查",
+    "en": "Boston January average about 3 / -5°C; no forecast yet, check closer to the day"
+   }
   },
   {
    "n": 20,
@@ -6511,8 +6988,8 @@ window.TRIP = {
    "items": [
     {
      "time": {
-      "zh": "08:15–08:45 退房",
-      "en": "Check-out 08:15–08:45"
+      "zh": "退房",
+      "en": "Check-out"
      },
      "type": "stay",
      "art": "stay",
@@ -6521,8 +6998,8 @@ window.TRIP = {
       "en": "Stay · Chinatown, Boston"
      },
      "desc": {
-      "zh": "退房並寄存行李，16:00 回來取。",
-      "en": "Check out and store luggage; collect at 16:00."
+      "zh": "退房並寄存行李。",
+      "en": "Check out and store luggage."
      },
      "tags": [
       "booked"
@@ -6532,7 +7009,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "09:15–09:50",
+     "time": {
+      "zh": "早上",
+      "en": "Morning"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -6548,7 +7028,10 @@ window.TRIP = {
      "mode": "bus"
     },
     {
-     "time": "10:00–11:15",
+     "time": {
+      "zh": "約 10:00–11:00",
+      "en": "Approx. 10:00–11:00"
+     },
      "type": "maps",
      "art": "globe",
      "title": {
@@ -6577,7 +7060,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "11:15–12:00",
+     "time": {
+      "zh": "約 11:00–12:00",
+      "en": "Approx. 11:00–12:00"
+     },
      "type": "transit",
      "art": "bus",
      "title": {
@@ -6593,7 +7079,10 @@ window.TRIP = {
      "mode": "bus"
     },
     {
-     "time": "12:00–13:15",
+     "time": {
+      "zh": "約 12:00–13:00",
+      "en": "Approx. 12:00–13:00"
+     },
      "type": "food",
      "art": "lobster",
      "title": {
@@ -6601,8 +7090,8 @@ window.TRIP = {
       "en": "Luke's Lobster / James Hook / Red's Best"
      },
      "desc": {
-      "zh": "選擇龍蝦堡午餐：優先 Luke’s Lobster（290 Washington St），單人點一般份、不升級 Jumbo；James Hook 可點 Regular，Red’s Best 菜單為 6 oz 龍蝦肉。三家未查到半隻熟龍蝦選項。留足點餐、候位與用餐時間；若排隊太久，替代方案為附近簡餐。 主方案抵 Luke’s 的下車步行已含在 11:15–12:00 交通。若改 James Hook 或 Red’s Best，需在出發前把導航終點改成所選店，預留到店 10–15 分鐘步行緩衝，勿先去 Luke’s 再繞。午餐後到 Old South 的步行另列。",
-      "en": "Lobster-roll lunch, preferably Luke’s Lobster (290 Washington St): choose the regular size, not Jumbo. James Hook offers Regular rolls; Red’s Best lists 6 oz lobster meat. No half cooked lobster option was found for these three. Allow time to queue, order and eat; a simple nearby lunch is the alternative if the wait is long. The final walk to Luke’s is included in the 11:15–12:00 transfer. For James Hook or Red’s Best, change the destination before leaving and allow a 10–15 minute walking buffer; do not detour via Luke’s. The post-lunch walk to Old South is separate."
+      "zh": "選擇龍蝦堡午餐：優先 Luke’s Lobster（290 Washington St），點一般份、不升級 Jumbo；James Hook 可點 Regular，Red’s Best 菜單為 6 oz 龍蝦肉。三家未查到半隻熟龍蝦選項。留足點餐、候位與用餐時間；若排隊太久，替代方案為附近簡餐。 主方案抵 Luke’s 的下車步行已含在約 11:00–12:00 交通。若改 James Hook 或 Red’s Best，需在出發前把導航終點改成所選店，預留到店 10–15 分鐘步行緩衝，勿先去 Luke’s 再繞。午餐後到 Old South 的步行另列。",
+      "en": "Lobster-roll lunch, preferably Luke’s Lobster (290 Washington St): choose the regular size, not Jumbo. James Hook offers Regular rolls; Red’s Best lists 6 oz lobster meat. No half cooked lobster option was found for these three. Allow time to queue, order and eat; a simple nearby lunch is the alternative if the wait is long. The final walk to Luke’s is included in the approx. 11:00–12:00 transfer. For James Hook or Red’s Best, change the destination before leaving and allow a 10–15 minute walking buffer; do not detour via Luke’s. The post-lunch walk to Old South is separate."
      },
      "price": {
       "zh": "龍蝦堡約 $29–40",
@@ -6629,7 +7118,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "13:15–13:30",
+     "time": {
+      "zh": "約 13:00–13:30",
+      "en": "Approx. 13:00–13:30"
+     },
      "type": "transit",
      "art": "walk",
      "title": {
@@ -6637,8 +7129,8 @@ window.TRIP = {
       "en": "Lobster lunch → Old South Meeting House"
      },
      "desc": {
-      "zh": "Luke’s 起步行估 5–10 分鐘；James Hook／Red’s Best 起估 10–15 分鐘，三選一，13:30 入館。若排隊延誤，縮短第二館，不動機場時間。",
-      "en": "Estimated 5–10 minutes from Luke’s or 10–15 from James Hook / Red’s Best: choose one origin and enter at 13:30. Shorten the second museum if queues run late; keep airport time."
+      "zh": "Luke’s 起步行估 5–10 分鐘；James Hook／Red’s Best 起估 10–15 分鐘，三選一，13:30 入館。若排隊延誤，縮短第二館。",
+      "en": "Estimated 5–10 minutes from Luke’s or 10–15 from James Hook / Red’s Best: choose one origin and enter at 13:30. Shorten the second museum if queues run late."
      },
      "from": "lukes",
      "to": "oldsouth",
@@ -6650,8 +7142,8 @@ window.TRIP = {
      "art": "history",
      "title": "Old South Meeting House + Old State House",
      "desc": {
-      "zh": "先 Old South Meeting House，再步行往 Old State House；兩館合留兩小時（含移動）。以重點展品為主，15:30 結束；若午餐延誤，縮短第二館，不壓縮取行李與機場時間。 兩館間步行估 5–10 分鐘，已含在 13:30–15:30，並非兩小時都在展廳。",
-      "en": "Visit Old South Meeting House, then walk to Old State House; allow two hours including the walk. Focus on highlights and finish by 15:30. If lunch runs late, shorten the second museum rather than luggage or airport time. The 5–10 minute walk between the museums is included in 13:30–15:30; it is not two full hours inside galleries."
+      "zh": "先 Old South Meeting House，再步行往 Old State House；兩館合留兩小時（含移動）。以重點展品為主，15:30 結束；若午餐延誤，縮短第二館。 兩館間步行估 5–10 分鐘，已含在 13:30–15:30，並非兩小時都在展廳。",
+      "en": "Visit Old South Meeting House, then walk to Old State House; allow two hours including the walk. Focus on highlights and finish by 15:30. If lunch runs late, shorten the second museum. The 5–10 minute walk between the museums is included in 13:30–15:30; it is not two full hours inside galleries."
      },
      "price": {
       "zh": "兩館 $18",
@@ -6672,7 +7164,10 @@ window.TRIP = {
      ]
     },
     {
-     "time": "15:30–16:15",
+     "time": {
+      "zh": "下午",
+      "en": "Afternoon"
+     },
      "type": "transit",
      "art": "walk",
      "title": {
@@ -6680,15 +7175,18 @@ window.TRIP = {
       "en": "Back to the lodging for luggage"
      },
      "desc": {
-      "zh": "從歷史館區返回住宿取寄存行李，預留交通及櫃台等候；16:15 前完成，16:30 出發去機場。",
-      "en": "Return from the historic museums and collect stored luggage, allowing for travel and desk queues. Finish by 16:15 and leave for the airport at 16:30."
+      "zh": "從歷史館區返回住宿取寄存行李，預留交通及櫃台等候。",
+      "en": "Return from the historic museums and collect stored luggage, allowing for travel and desk queues."
      },
      "from": "oldstate",
      "to": "stay-bos",
      "mode": "walk"
     },
     {
-     "time": "16:30",
+     "time": {
+      "zh": "下午",
+      "en": "Afternoon"
+     },
      "type": "transit",
      "art": "globe",
      "title": {
@@ -6774,7 +7272,11 @@ window.TRIP = {
       "lic": "CC BY 2.0"
      }
     }
-   ]
+   ],
+   "weather": {
+    "zh": "波士頓一月均溫約 3／-5°C；尚無預報，出發前再查",
+    "en": "Boston January average about 3 / -5°C; no forecast yet, check closer to the day"
+   }
   }
  ],
  "homeLabel": {

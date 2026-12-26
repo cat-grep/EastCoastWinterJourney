@@ -181,6 +181,8 @@ section.block { padding: 44px 0 8px; }
 .activity .thumb { aspect-ratio: 4/3; width: 128px; align-self: start; }
 .activity h3 { margin: 0 0 3px; font-size: 17px; letter-spacing: -.02em; line-height: 1.25; }
 .activity p { margin: 0; font-size: 14px; }
+.stay-line + .stay-line { margin-top: 5px; }
+.alt-bike b { font-size: 11px; border: 1px solid currentColor; padding: 0 5px; margin-right: 4px; }
 .price { font-size: 12.5px; font-weight: 700; margin-top: 4px; }
 .activity.transit { grid-template-columns: 112px 128px minmax(0, 1fr); padding-top: 7px; padding-bottom: 7px; color: #3a3a36; }
 .activity.transit .time span { font-weight: 400; font-size: 12.5px; }

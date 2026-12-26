@@ -1081,5 +1081,53 @@ window.PLACES = {
   "city": "dc",
   "kind": "place",
   "q": "restaurants near Harman Hall, 610 F St NW, Washington, DC"
+ },
+ "reren": {
+  "name": "Reren (Chinatown; provisional branch)",
+  "city": "dc",
+  "kind": "place",
+  "q": "Reren, 817 7th St NW, Washington, DC"
+ },
+ "postal": {
+  "name": "National Postal Museum",
+  "city": "dc",
+  "kind": "place",
+  "q": "National Postal Museum, 2 Massachusetts Ave NE, Washington, DC"
+ },
+ "ebbitt": {
+  "name": "Old Ebbitt Grill",
+  "city": "dc",
+  "kind": "place",
+  "q": "Old Ebbitt Grill, 675 15th Street NW, Washington, DC"
+ },
+ "lyceum": {
+  "name": "The Lyceum, Alexandria History Museum",
+  "city": "dc",
+  "kind": "place",
+  "q": "The Lyceum, 201 S Washington St, Alexandria, VA"
+ },
+ "oldtown_rest": {
+  "name": "Old Town indoor rest venue (pending)",
+  "city": "dc",
+  "kind": "place",
+  "q": "cafes near The Lyceum, 201 S Washington St, Alexandria, VA"
+ },
+ "alx_waterfront": {
+  "name": "Waterfront Park, Alexandria",
+  "city": "dc",
+  "kind": "place",
+  "q": "Waterfront Park, 1 Prince St, Alexandria, VA"
+ },
+ "gallery_metro": {
+  "name": "Gallery Pl–Chinatown Metrorail station",
+  "city": "dc",
+  "kind": "place",
+  "q": "Gallery Place Chinatown Metro Station, Washington, DC"
+ },
+ "king_metro": {
+  "name": "King St–Old Town Metrorail station",
+  "city": "dc",
+  "kind": "place",
+  "q": "King Street Old Town Metro Station, Alexandria, VA"
  }
 };

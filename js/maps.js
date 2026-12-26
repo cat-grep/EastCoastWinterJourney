@@ -4,6 +4,7 @@
   const P = window.PLACES;
   const ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/';
   const ROUTE_STYLE = {
+    metro: { color: '#c49a00', weight: 4 },
     walk:  { color: '#151515', weight: 3, dashArray: '1 7', lineCap: 'round' },
     bus:   { color: '#2344ba', weight: 3, dashArray: '8 6' },
     train: { color: '#dc2520', weight: 4 },
